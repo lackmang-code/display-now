@@ -1,0 +1,68 @@
+<svg viewBox="0 0 1000 660" xmlns="http://www.w3.org/2000/svg" font-family="'IBM Plex Sans KR', Inter, system-ui, sans-serif">
+<rect width="1000" height="660" fill="#fff"/>
+<text x="40.0" y="48.0" font-size="27" fill="#151a22" text-anchor="start" font-weight="700">Heat spreading and the folding area</text>
+<text x="40.0" y="80.0" font-size="16" fill="#5b6474" text-anchor="start" font-weight="400">Schematic, folded state seen from the side. Heat source in housing 1. Red arrows: heat flow.</text>
+<path d="M 40 234 L 220 234 A 36 36 0 0 1 220 306 L 40 306" stroke="#f7cf9a" stroke-width="12" fill="none"/>
+<path d="M 40 220 L 214 220" stroke="#2b2f36" stroke-width="8" fill="none"/>
+<path d="M 40 320 L 214 320" stroke="#2b2f36" stroke-width="8" fill="none"/>
+<rect x="40.0" y="164.0" width="164.0" height="44.0" fill="#eef1f4" stroke="#c9ced6" stroke-width="1" opacity="1"/>
+<rect x="40.0" y="332.0" width="164.0" height="44.0" fill="#eef1f4" stroke="#c9ced6" stroke-width="1" opacity="1"/>
+<text x="48.0" y="198.0" font-size="14" fill="#5b6474" text-anchor="start" font-weight="400">Housing 1</text>
+<text x="48.0" y="368.0" font-size="14" fill="#5b6474" text-anchor="start" font-weight="400">Housing 2</text>
+<rect x="120.0" y="170.0" width="60.0" height="26.0" fill="#e8a3a3" stroke="#b3261e" stroke-width="1.4" opacity="1"/>
+<text x="150.0" y="188.0" font-size="13" fill="#151a22" text-anchor="middle" font-weight="400">CPU</text>
+<line x1="150.0" y1="196.0" x2="150.0" y2="215.0" stroke="#b3261e" stroke-width="2.6"/>
+<polygon points="150.0,215.0 144.0,203.0 156.0,203.0" fill="#b3261e"/>
+<line x1="150.0" y1="220.0" x2="56.0" y2="220.0" stroke="#e2574c" stroke-width="2.6"/>
+<polygon points="56.0,220.0 68.0,214.0 68.0,226.0" fill="#e2574c"/>
+<line x1="150.0" y1="220.0" x2="206.0" y2="220.0" stroke="#e2574c" stroke-width="2.6"/>
+<polygon points="206.0,220.0 194.0,226.0 194.0,214.0" fill="#e2574c"/>
+<line x1="274.0" y1="244.0" x2="274.0" y2="296.0" stroke="#c9ced6" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="282.0" y="275.0" font-size="14" fill="#b3261e" text-anchor="start" font-weight="600">no sheet</text>
+<text x="40.0" y="440.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="700">(a) Folding area left empty</text>
+<text x="40.0" y="462.0" font-size="15" fill="#9a6b00" text-anchor="start" font-weight="600">heat stays in housing 1</text>
+<path d="M 360 234 L 540 234 A 36 36 0 0 1 540 306 L 360 306" stroke="#f7cf9a" stroke-width="12" fill="none"/>
+<path d="M 360 220 L 540 220" stroke="#2b2f36" stroke-width="8" fill="none"/>
+<path d="M 360 320 L 540 320" stroke="#2b2f36" stroke-width="8" fill="none"/>
+<path d="M 540 220 A 50 50 0 0 1 540 320" stroke="#2b2f36" stroke-width="8" fill="none" stroke-dasharray="7 3"/>
+<rect x="360.0" y="164.0" width="164.0" height="44.0" fill="#eef1f4" stroke="#c9ced6" stroke-width="1" opacity="1"/>
+<rect x="360.0" y="332.0" width="164.0" height="44.0" fill="#eef1f4" stroke="#c9ced6" stroke-width="1" opacity="1"/>
+<text x="368.0" y="198.0" font-size="14" fill="#5b6474" text-anchor="start" font-weight="400">Housing 1</text>
+<text x="368.0" y="368.0" font-size="14" fill="#5b6474" text-anchor="start" font-weight="400">Housing 2</text>
+<rect x="440.0" y="170.0" width="60.0" height="26.0" fill="#e8a3a3" stroke="#b3261e" stroke-width="1.4" opacity="1"/>
+<text x="470.0" y="188.0" font-size="13" fill="#151a22" text-anchor="middle" font-weight="400">CPU</text>
+<line x1="470.0" y1="196.0" x2="470.0" y2="215.0" stroke="#b3261e" stroke-width="2.6"/>
+<polygon points="470.0,215.0 464.0,203.0 476.0,203.0" fill="#b3261e"/>
+<line x1="470.0" y1="220.0" x2="540.0" y2="220.0" stroke="#e2574c" stroke-width="2.6"/>
+<path d="M 540 220 A 50 50 0 0 1 540 320" stroke="#e2574c" stroke-width="2.6" fill="none"/>
+<line x1="540.0" y1="320.0" x2="400.0" y2="320.0" stroke="#e2574c" stroke-width="2.6"/>
+<polygon points="400.0,320.0 412.0,314.0 412.0,326.0" fill="#e2574c"/>
+<text x="602.0" y="266.0" font-size="14" fill="#5b6474" text-anchor="start" font-weight="400">slit sheet</text>
+<text x="602.0" y="284.0" font-size="14" fill="#5b6474" text-anchor="start" font-weight="400">bends</text>
+<text x="360.0" y="440.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="700">(b) Bendable sheet across the fold</text>
+<text x="360.0" y="462.0" font-size="15" fill="#9a6b00" text-anchor="start" font-weight="600">heat crosses the bend</text>
+<path d="M 680 234 L 860 234 A 36 36 0 0 1 860 306 L 680 306" stroke="#f7cf9a" stroke-width="12" fill="none"/>
+<path d="M 680 220 L 854 220" stroke="#2b2f36" stroke-width="8" fill="none"/>
+<path d="M 680 320 L 854 320" stroke="#2b2f36" stroke-width="8" fill="none"/>
+<rect x="680.0" y="164.0" width="164.0" height="44.0" fill="#eef1f4" stroke="#c9ced6" stroke-width="1" opacity="1"/>
+<rect x="680.0" y="332.0" width="164.0" height="44.0" fill="#eef1f4" stroke="#c9ced6" stroke-width="1" opacity="1"/>
+<text x="688.0" y="198.0" font-size="14" fill="#5b6474" text-anchor="start" font-weight="400">Housing 1</text>
+<text x="688.0" y="368.0" font-size="14" fill="#5b6474" text-anchor="start" font-weight="400">Housing 2</text>
+<rect x="760.0" y="170.0" width="60.0" height="26.0" fill="#e8a3a3" stroke="#b3261e" stroke-width="1.4" opacity="1"/>
+<text x="790.0" y="188.0" font-size="13" fill="#151a22" text-anchor="middle" font-weight="400">CPU</text>
+<line x1="790.0" y1="196.0" x2="790.0" y2="215.0" stroke="#b3261e" stroke-width="2.6"/>
+<polygon points="790.0,215.0 784.0,203.0 796.0,203.0" fill="#b3261e"/>
+<rect x="918.0" y="214.0" width="24.0" height="112.0" fill="#c9ced6" stroke="#151a22" stroke-width="1.2" opacity="1"/>
+<text x="948.0" y="275.0" font-size="14" fill="#5b6474" text-anchor="start" font-weight="400">hinge</text>
+<line x1="790.0" y1="220.0" x2="854.0" y2="220.0" stroke="#e2574c" stroke-width="2.6"/>
+<line x1="854.0" y1="220.0" x2="922.0" y2="228.0" stroke="#e2574c" stroke-width="2.6"/>
+<line x1="930.0" y1="234.0" x2="930.0" y2="306.0" stroke="#e2574c" stroke-width="2.6"/>
+<line x1="922.0" y1="312.0" x2="854.0" y2="320.0" stroke="#e2574c" stroke-width="2.6"/>
+<line x1="854.0" y1="320.0" x2="720.0" y2="320.0" stroke="#e2574c" stroke-width="2.6"/>
+<polygon points="720.0,320.0 732.0,314.0 732.0,326.0" fill="#e2574c"/>
+<text x="680.0" y="440.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="700">(c) Path through the hinge</text>
+<text x="680.0" y="462.0" font-size="15" fill="#9a6b00" text-anchor="start" font-weight="600">heat crosses through the hinge</text>
+<text x="40.0" y="530.0" font-size="15" fill="#151a22" text-anchor="start" font-weight="400">Graphite conducts heat far better along the sheet than through it, so the sheet spreads heat sideways.</text>
+<text x="40.0" y="554.0" font-size="15" fill="#151a22" text-anchor="start" font-weight="400">The heat source sits in one housing; reaching the other housing means crossing the folding area.</text>
+<text x="40.0" y="590.0" font-size="14" fill="#5b6474" text-anchor="start" font-weight="400">In (c) the thermal contact at the hinge can be made to depend on the folding state.</text>
+</svg>

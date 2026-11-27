@@ -1,0 +1,153 @@
+<svg viewBox="0 0 1000 900" xmlns="http://www.w3.org/2000/svg" font-family="'IBM Plex Sans KR', Inter, system-ui, sans-serif">
+<rect width="1000" height="900" fill="#fff"/>
+<text x="40.0" y="48.0" font-size="27" fill="#151a22" text-anchor="start" font-weight="700">Rear stack of a foldable panel and its folding area</text>
+<text x="40.0" y="80.0" font-size="16" fill="#5b6474" text-anchor="start" font-weight="400">Schematic, in-folding type. Layer order and heights are not to scale and differ between products.</text>
+<text x="40.0" y="128.0" font-size="20" fill="#151a22" text-anchor="start" font-weight="700">(a) Unfolded: treatment of each layer in the folding area</text>
+<rect x="40.0" y="192.0" width="600.0" height="16.0" fill="#cfe0f2" stroke="#c9ced6" stroke-width="1" opacity="1"/>
+<rect x="40.0" y="208.0" width="600.0" height="18.0" fill="#f7cf9a" stroke="#c9ced6" stroke-width="1" opacity="1"/>
+<rect x="40.0" y="226.0" width="600.0" height="10.0" fill="#d5dbe2" stroke="#c9ced6" stroke-width="1" opacity="1"/>
+<rect x="40.0" y="236.0" width="230.0" height="18.0" fill="#8e959f" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="410.0" y="236.0" width="230.0" height="18.0" fill="#8e959f" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="273.0" y="236.0" width="9.6" height="18.0" fill="#8e959f" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="288.5" y="236.0" width="9.6" height="18.0" fill="#8e959f" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="304.1" y="236.0" width="9.6" height="18.0" fill="#8e959f" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="319.6" y="236.0" width="9.6" height="18.0" fill="#8e959f" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="335.2" y="236.0" width="9.6" height="18.0" fill="#8e959f" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="350.7" y="236.0" width="9.6" height="18.0" fill="#8e959f" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="366.3" y="236.0" width="9.6" height="18.0" fill="#8e959f" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="381.8" y="236.0" width="9.6" height="18.0" fill="#8e959f" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="397.4" y="236.0" width="9.6" height="18.0" fill="#8e959f" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="40.0" y="254.0" width="291.0" height="16.0" fill="#7fbf95" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="349.0" y="254.0" width="291.0" height="16.0" fill="#7fbf95" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="50.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="78.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="106.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="134.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="162.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="190.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="218.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="246.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="274.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="302.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="358.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="386.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="414.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="442.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="470.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="498.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="526.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="554.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="582.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="610.0" y="258.0" width="16.0" height="8.0" fill="none" stroke="#fff" stroke-width="1.4" opacity="1"/>
+<rect x="40.0" y="270.0" width="230.0" height="9.0" fill="#5d6470" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="410.0" y="270.0" width="230.0" height="9.0" fill="#5d6470" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="275.0" y="270.0" width="10.0" height="9.0" fill="#5d6470" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="295.0" y="270.0" width="10.0" height="9.0" fill="#5d6470" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="315.0" y="270.0" width="10.0" height="9.0" fill="#5d6470" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="335.0" y="270.0" width="10.0" height="9.0" fill="#5d6470" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="355.0" y="270.0" width="10.0" height="9.0" fill="#5d6470" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="375.0" y="270.0" width="10.0" height="9.0" fill="#5d6470" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="395.0" y="270.0" width="10.0" height="9.0" fill="#5d6470" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="40.0" y="279.0" width="255.0" height="22.0" fill="#e9dcb4" stroke="#c9ced6" stroke-width="1" opacity="1"/>
+<rect x="385.0" y="279.0" width="255.0" height="22.0" fill="#e9dcb4" stroke="#c9ced6" stroke-width="1" opacity="1"/>
+<circle cx="48" cy="285" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="91" cy="292" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="134" cy="287" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="177" cy="294" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="220" cy="289" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="263" cy="296" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="392" cy="293" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="435" cy="288" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="478" cy="295" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="521" cy="290" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="564" cy="285" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="607" cy="292" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="66" cy="287" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="109" cy="294" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="152" cy="289" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="195" cy="296" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="238" cy="291" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="281" cy="286" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="410" cy="295" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="453" cy="290" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="496" cy="285" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="539" cy="292" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="582" cy="287" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="625" cy="294" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="84" cy="289" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="127" cy="296" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="170" cy="291" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="213" cy="286" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="256" cy="293" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="428" cy="285" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="471" cy="292" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="514" cy="287" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<circle cx="557" cy="294" r="2.6" fill="none" stroke="#b9a66a" stroke-width="1"/>
+<rect x="40.0" y="301.0" width="230.0" height="9.0" fill="#2b2f36" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="410.0" y="301.0" width="230.0" height="9.0" fill="#2b2f36" stroke="none" stroke-width="1.2" opacity="1"/>
+<rect x="270.0" y="174.0" width="140.0" height="150.0" fill="#ffd36b" stroke="#c98f00" stroke-width="1.6" opacity="0.18"/>
+<rect x="270.0" y="174.0" width="140.0" height="150.0" fill="none" stroke="#c98f00" stroke-width="1.6" opacity="1" stroke-dasharray="6 5"/>
+<text x="340.0" y="167.0" font-size="16" fill="#9a6b00" text-anchor="middle" font-weight="700">Folding area</text>
+<line x1="642.0" y1="200.0" x2="658.0" y2="185.0" stroke="#c9ced6" stroke-width="1"/>
+<text x="662.0" y="190.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="400">Cover window</text>
+<text x="840.0" y="190.0" font-size="15" fill="#5b6474" text-anchor="start" font-weight="400">continuous</text>
+<line x1="642.0" y1="217.0" x2="658.0" y2="207.0" stroke="#c9ced6" stroke-width="1"/>
+<text x="662.0" y="212.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="400">OLED display panel</text>
+<text x="840.0" y="212.0" font-size="15" fill="#5b6474" text-anchor="start" font-weight="400">continuous</text>
+<line x1="642.0" y1="231.0" x2="658.0" y2="229.0" stroke="#c9ced6" stroke-width="1"/>
+<text x="662.0" y="234.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="400">Panel protection film</text>
+<text x="840.0" y="234.0" font-size="15" fill="#5b6474" text-anchor="start" font-weight="400">continuous</text>
+<line x1="642.0" y1="245.0" x2="658.0" y2="251.0" stroke="#c9ced6" stroke-width="1"/>
+<text x="662.0" y="256.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="400">Support plate</text>
+<text x="840.0" y="256.0" font-size="15" fill="#9a6b00" text-anchor="start" font-weight="600">lattice openings</text>
+<line x1="642.0" y1="262.0" x2="658.0" y2="273.0" stroke="#c9ced6" stroke-width="1"/>
+<text x="662.0" y="278.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="400">Digitizer</text>
+<text x="840.0" y="278.0" font-size="15" fill="#9a6b00" text-anchor="start" font-weight="600">split into two parts</text>
+<line x1="642.0" y1="274.5" x2="658.0" y2="295.0" stroke="#c9ced6" stroke-width="1"/>
+<text x="662.0" y="300.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="400">Shielding layer</text>
+<text x="840.0" y="300.0" font-size="15" fill="#9a6b00" text-anchor="start" font-weight="600">slit openings</text>
+<line x1="642.0" y1="290.0" x2="658.0" y2="317.0" stroke="#c9ced6" stroke-width="1"/>
+<text x="662.0" y="322.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="400">Cushion</text>
+<text x="840.0" y="322.0" font-size="15" fill="#9a6b00" text-anchor="start" font-weight="600">cushion hole</text>
+<line x1="642.0" y1="305.5" x2="658.0" y2="339.0" stroke="#c9ced6" stroke-width="1"/>
+<text x="662.0" y="344.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="400">Heat spreading sheet</text>
+<text x="840.0" y="344.0" font-size="15" fill="#9a6b00" text-anchor="start" font-weight="600">no sheet</text>
+<text x="40.0" y="380.0" font-size="20" fill="#151a22" text-anchor="start" font-weight="700">(b) Folded: what happens to each layer in the bend</text>
+<path d="M 60 562.0 L 470 562.0" stroke="#cfe0f2" stroke-width="16" fill="none"/>
+<path d="M 60 638.0 L 470 638.0" stroke="#cfe0f2" stroke-width="16" fill="none"/>
+<path d="M 470 562.0 A 38.0 38.0 0 0 1 470 638.0" stroke="#cfe0f2" stroke-width="16" fill="none"/>
+<path d="M 60 545.0 L 470 545.0" stroke="#f7cf9a" stroke-width="18" fill="none"/>
+<path d="M 60 655.0 L 470 655.0" stroke="#f7cf9a" stroke-width="18" fill="none"/>
+<path d="M 470 545.0 A 55.0 55.0 0 0 1 470 655.0" stroke="#f7cf9a" stroke-width="18" fill="none"/>
+<path d="M 60 531.0 L 470 531.0" stroke="#d5dbe2" stroke-width="10" fill="none"/>
+<path d="M 60 669.0 L 470 669.0" stroke="#d5dbe2" stroke-width="10" fill="none"/>
+<path d="M 470 531.0 A 69.0 69.0 0 0 1 470 669.0" stroke="#d5dbe2" stroke-width="10" fill="none"/>
+<path d="M 60 517.0 L 470 517.0" stroke="#8e959f" stroke-width="18" fill="none"/>
+<path d="M 60 683.0 L 470 683.0" stroke="#8e959f" stroke-width="18" fill="none"/>
+<path d="M 470 517.0 A 83.0 83.0 0 0 1 470 683.0" stroke="#8e959f" stroke-width="18" fill="none" stroke-dasharray="5 5"/>
+<path d="M 60 500.0 L 456 500.0" stroke="#7fbf95" stroke-width="16" fill="none"/>
+<path d="M 60 700.0 L 456 700.0" stroke="#7fbf95" stroke-width="16" fill="none"/>
+<path d="M 60 487.5 L 470 487.5" stroke="#5d6470" stroke-width="9" fill="none"/>
+<path d="M 60 712.5 L 470 712.5" stroke="#5d6470" stroke-width="9" fill="none"/>
+<path d="M 470 487.5 A 112.5 112.5 0 0 1 470 712.5" stroke="#5d6470" stroke-width="9" fill="none" stroke-dasharray="3 6"/>
+<path d="M 60 472.0 L 436 472.0" stroke="#e9dcb4" stroke-width="22" fill="none"/>
+<path d="M 60 728.0 L 436 728.0" stroke="#e9dcb4" stroke-width="22" fill="none"/>
+<path d="M 60 456.5 L 466 456.5" stroke="#2b2f36" stroke-width="9" fill="none"/>
+<path d="M 60 743.5 L 466 743.5" stroke="#2b2f36" stroke-width="9" fill="none"/>
+<line x1="470.0" y1="432.0" x2="470.0" y2="768.0" stroke="#9a6b00" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="470.0" y="424.0" font-size="14" fill="#9a6b00" text-anchor="middle" font-weight="400">start of bend</text>
+<text x="658.0" y="450.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="400">Window, panel, protection film</text>
+<text x="658.0" y="470.0" font-size="15" fill="#9a6b00" text-anchor="start" font-weight="600">bend as one piece</text>
+<text x="658.0" y="530.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="400">Support plate, shielding layer</text>
+<text x="658.0" y="550.0" font-size="15" fill="#9a6b00" text-anchor="start" font-weight="600">bend through their openings</text>
+<text x="658.0" y="610.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="400">Digitizer parts</text>
+<text x="658.0" y="630.0" font-size="15" fill="#9a6b00" text-anchor="start" font-weight="600">end before the bend</text>
+<text x="658.0" y="690.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="400">Cushion, heat spreading sheet</text>
+<text x="658.0" y="710.0" font-size="15" fill="#9a6b00" text-anchor="start" font-weight="600">absent in the bend</text>
+<line x1="652.0" y1="445.0" x2="505.4" y2="557.9" stroke="#5b6474" stroke-width="1"/>
+<line x1="652.0" y1="525.0" x2="548.0" y2="571.6" stroke="#5b6474" stroke-width="1"/>
+<line x1="652.0" y1="605.0" x2="446.0" y2="700.0" stroke="#5b6474" stroke-width="1"/>
+<line x1="652.0" y1="685.0" x2="426.0" y2="728.0" stroke="#5b6474" stroke-width="1"/>
+<text x="40.0" y="818.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="400">In the folding area each rear layer is either made bendable (lattice or slit openings)</text>
+<text x="40.0" y="842.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="400">or removed (split digitizer, cushion hole, no heat sheet).</text>
+</svg>
