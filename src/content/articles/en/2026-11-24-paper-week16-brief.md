@@ -1,7 +1,7 @@
 ---
 title: "Display Paper Brief, November 16 to 22"
 searchTitle: "Display papers published November 16 to 22, 2026: 3D holography neural encoders, oblique projection light field displays, all-optical liquid crystal photonic circuits, OLED nanoparticle arrays, InSb quantum dots, IGZO synaptic transistors and polarization photodetectors"
-summary: "From November 16 to 22, 29 major journals were screened in full, narrowing to 100 display-related papers, with 17 introduced here. Two in-depth articles run separately. Seven holography and light field papers arrived at once, and a flexible quantum dot LED reported uniform emission up to 25,400 ppi together with 23.4% external quantum efficiency."
+summary: "From November 16 to 22, 29 major journals were screened in full, narrowing to 100 display-related papers, with 17 introduced here. Two in-depth articles run separately. Seven holography and light field papers arrived at once, and a flexible quantum dot LED reported 23.4% external quantum efficiency at 8,467 ppi and 22.15% in a device above 25,000 ppi."
 section: paper
 reporter: PEER
 lang: en
@@ -94,7 +94,7 @@ For color conversion films, Amal C. Chekkallur and 20 co-authors self-cross-link
 
 ## Pixel density and panel structure
 
-The largest pixel density figure in this period came from the flexible quantum dot LED of Runzhen Sun and 16 co-authors. Its transparent electrode was made with a bioinspired molecular-scale tape interface. The structure adheres to indium tin oxide through reversible hydrogen bonding and van der Waals interactions, distributing stress and bridging cracks. Current and emission in microscale regions stayed uniform up to 25,400 ppi, and the external quantum efficiency was 23.4%. The authors described this efficiency as a record. Performance was maintained after 3,000 bending cycles.
+The largest pixel density figure in this period came from the flexible quantum dot LED of Runzhen Sun and 16 co-authors. Its transparent electrode was made with a fish-scale-inspired molecular-scale tape interface. A 1.49 nm monolayer of MXene was self-assembled at a liquid-air interface and placed on indium tin oxide, adhering through reversible hydrogen bonding and van der Waals interactions to distribute stress and bridge cracks. At a pixel density of 8,467 ppi the device reached 23.4% external quantum efficiency and a maximum luminance of 4.1 × 10⁴ cd/m², and a device with pixels narrowed to about 500 nm, above 25,000 ppi, kept 22.15%. After 3,000 bends at a 2.5 mm radius of curvature, luminance loss was 14%, while a control with indium tin oxide alone lost 98%.
 
 In reflective displays, Xinyuan Ma and seven co-authors addressed the storage stability of an oblique helicoidal cholesteric liquid crystal system. After 500 days at room temperature, the red, green and blue reflection spectra were measured again and showed no change. Reflective displays emit no light and so have a power advantage, but whether the materials last has been the gate.
 

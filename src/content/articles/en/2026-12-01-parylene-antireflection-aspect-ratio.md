@@ -8,7 +8,7 @@ lang: en
 translationOf: 2026-12-01-parylene-antireflection-aspect-ratio
 publishedAt: 2026-12-01
 collectWeekStart: '2026-11-23'
-readingMinutes: 4
+readingMinutes: 5
 tags: [OLED, antireflection, nanostructures, parylene, angular color shift]
 sources:
   - type: paper
@@ -31,7 +31,9 @@ The researchers varied the pore diameter and depth of anodic aluminum oxide temp
   <figcaption>Figure 1. Fabrication of nanostructured parylene-C films using an anodic aluminum oxide template. <span class="src">Advanced Electronic Materials (2026) Figure 1, CC BY 4.0</span></figcaption>
 </figure>
 
-The resulting structures fell into three stages by aspect ratio. At an aspect ratio of 2, the nanopillars stood vertically and separately. At 20, the pillars tilted but kept their shape. At 200, the pillars clumped together.
+The resulting structures fell into three stages by aspect ratio. With a template of 100 nm pore diameter and 0.2 µm depth, the nanopillars stood vertically and separately (aspect ratio 2). With 200 nm and 4 µm, the pillars tilted but kept their shape (aspect ratio 20). With 70 nm and 70 µm, the pillars clumped together.
+
+The third did not come out at its nominal aspect ratio. The template's nominal aspect ratio was 1000, but the replicated pillars were about 14 µm tall, giving a measured aspect ratio of about 200. The researchers offered two possibilities: parylene-C vapor may not have reached that deep into the pores, or the pillars may have deformed or broken while the template was dissolved and the film dried. They stated that electron microscopy alone cannot distinguish the two.
 
 <figure class="fig-single">
   <img src="/articles/2026-12-01-parylene-antireflection-aspect-ratio/sem-morphology.webp" style="max-width:500px;width:100%;margin:0 auto;" alt="Field emission scanning electron microscope images of nanostructured parylene-C films made with three aspect ratios, placed side by side" />
@@ -49,7 +51,11 @@ Reflectance did not keep falling as the aspect ratio increased. It was lowest at
   <figcaption>Figure 3. (a) Specular reflectance spectra, (b) effective refractive index gradient of the aspect ratio 20 structure. <span class="src">Advanced Electronic Materials (2026) Figure 3, CC BY 4.0</span></figcaption>
 </figure>
 
-The best point was an aspect ratio of 20. Specular reflectance stayed below 2% across 400 nm to 700 nm and was 0.98% at 550 nm. Below 2% across the visible range and below 1% at the center wavelength is low enough for an antireflection film.
+Placing the three values side by side shows the turn. Specular reflectance at 550 nm was 6.6% at aspect ratio 2, 0.98% at 20 and 1.7% at 200. Aspect ratio 20 stayed below 2% across 400 nm to 700 nm.
+
+Aspect ratio 2 is highest because the distance over which the refractive index can change is short. With pillars only 0.2 µm tall, the transition from air to parylene-C is abrupt. At aspect ratio 200, the clumped bundles disturb the volume fraction distribution and break the continuity of the gradient. Structure remaining near the surface still forms a partial gradient, which kept reflectance at 1.7%.
+
+The researchers built a depth-dependent refractive index profile with effective medium theory and calculated reflectance with the transfer matrix method. The results, 5.5%, 0.88% and 1.9%, matched the measured 6.6%, 0.98% and 1.7% in both order and magnitude. The refractive index of parylene-C was taken as 1.64 and that of air as 1.00.
 
 The researchers chose this structure and examined it with wavelength-resolved finite-difference time-domain calculations. These calculations show how light emitted from the device is divided among optical modes.
 
@@ -62,7 +68,9 @@ The share of the air mode rose from 18.8% to 19.6%, and the substrate mode trapp
 
 ## Efficiency nearly unchanged, color shift halved
 
-Measured in devices, the gain was small. Compared with the reference device, normal-direction current efficiency was 5% to 6% higher, and external quantum efficiency integrated over the full hemisphere was similar. The authors also stated that the efficiency gain is small.
+Measured in devices, the gain was small. Normal-direction current efficiency rose from 24.7 cd/A to 26.0 cd/A at 4.0 V, 5% to 6% higher across the measured range of 3.1~4.6 V. External quantum efficiency integrated over the full hemisphere was between 5.9% and 6.4% for both devices, with a relative difference within 1%. The authors also stated that the efficiency gain is small.
+
+The angular data make clear what happened. The coated device was about 6% brighter in the normal direction and slightly dimmer between 40 and 50 degrees. The total amount of light did not increase; its exit direction turned slightly toward the normal.
 
 <figure class="fig-single">
   <img src="/articles/2026-12-01-parylene-antireflection-aspect-ratio/oled-performance.webp" style="max-width:500px;width:100%;margin:0 auto;" alt="Graph panels comparing the current density-voltage-luminance characteristics and optical characteristics of an OLED covered with the aspect ratio 20 nanostructured parylene-C film and an uncovered reference OLED" />
@@ -79,6 +87,8 @@ What this study offers is less a single optimum than the fact that the optimum l
 
 Parylene-C is already a material applied by chemical vapor deposition, and anodic aluminum oxide templates are not new. The work is therefore closer to finding a process window than to developing a material. Even so, the step of dissolving away the template would need its own validation before entering a large-area panel line.
 
-The numbers should be read under narrow conditions. The color shift from 0.044 to 0.023 comes from measuring a single device set, and the authors also noted that more devices should be examined. The 5% to 6% efficiency gain is likewise a single condition in the normal direction.
+On efficiency alone, this paper trails earlier work. A previous study of low-aspect-ratio (5 or below) moth-eye parylene-C films reported a 40% gain in electroluminescence and a 27% gain in current efficiency, far from this paper's 5% to 6%. What this study offers instead is the extension to aspect ratio 200 and the location of the turning point; the earlier study did not examine the regime where clumping and collapse occur.
+
+The numbers should be read under narrow conditions. The color shift from 0.044 to 0.023 comes from measuring a single device set, and the authors also noted that more devices should be examined. The 5% to 6% efficiency gain is likewise a single condition in the normal direction. The authors also stated limits on the measurement side. Only specular reflectance was measured; total reflectance, diffuse reflectance and haze were not addressed. Because the angle of incidence was not separately verified, the contribution of reflection from the back of the film could not be separated.
 
 The direction is still clear. Ambient contrast and angular color shift are items on panel specification sheets, and this film addresses both while leaving emission efficiency nearly untouched. It is a tool used at a different place from approaches such as light extraction films that change the inside of the device.
