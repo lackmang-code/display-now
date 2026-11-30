@@ -90,6 +90,27 @@ export const SHOW_PUBLISH_DATE = false;
 
 export const ISSUES: IssueMeta[] = [
   {
+    no: 16,
+    publishedAt: '2026-12-01',
+    weekStart: '2026-11-23',
+    // 헤드는 데스크 ams OSRAM 편이다. 표지는 우리 ams 롱폼 전편(33zdSIN3BOY, 7:38, 11/26 공개).
+    // 헤드라인은 유튜브 제목에서 따온다(11/30 대표 「응 진행해」 — 15호와 같은 규칙). 기사 제목은 대표가 정한 질문형 그대로.
+    headline: '전구 회사 오스람에 삼성디스플레이가 투자하는 이유',
+    deck: '삼성디스플레이가 약 2억 1,000만 유로에 ams OSRAM 신주를 인수하기로 했고, 거래가 끝나면 최대주주가 된다고 발표했습니다. 마무리는 2027년 초 예정입니다. 전구 상표로 시작한 이 회사가 무엇을 만들고, 왜 마이크로LED 공장을 함께 쓰게 됐는지 공시로 정리했습니다.',
+    coverVideo: {
+      youtubeId: '33zdSIN3BOY',
+      poster: '/videos/ams-osram-samsung.webp',
+      title: '전구 회사 오스람에 삼성디스플레이가 투자하는 이유',
+    },
+    coverNote: 'ams OSRAM의 내력과 이번 계약, 마이크로LED 두 방식을 그림으로 푼 DISPLAY NOW 영상입니다(7분 38초, 데스크 편). 수치는 ams OSRAM 공시와 삼성디스플레이 발표에서 가져왔습니다.',
+    headSlug: '2026-12-01-ams-osram-samsung-display',
+    // 영문 호 표지는 영상 0:08 장면(전구 + €210M · ≈9.1%, 글자가 전부 영어). 위 「재연」 표기 줄은 잘라냈다.
+    coverImage: '/videos/ams-osram-0m08-en.webp',
+    headlineEn: 'Why Samsung Display Is Investing in Bulb Maker OSRAM',
+    deckEn: 'Samsung Display has agreed to buy about EUR 210 million of new ams OSRAM shares and says it will become the largest shareholder once the deal closes, expected in early 2027. We used company filings to trace what this former light bulb brand makes today and why it will share its microLED fab with Samsung Display.',
+    coverNoteEn: "A frame from our DISPLAY NOW video on ams OSRAM, the deal and two kinds of microLED (7:38, Desk's piece; Korean narration with English subtitles). Figures are from ams OSRAM filings and Samsung Display's announcement.",
+  },
+  {
     no: 15,
     publishedAt: '2026-11-24',
     weekStart: '2026-11-16',

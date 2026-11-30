@@ -1,0 +1,53 @@
+<svg viewBox="0 0 900 520" xmlns="http://www.w3.org/2000/svg" font-family="'IBM Plex Sans KR', Inter, system-ui, sans-serif">
+<defs>
+<linearGradient id="gTop" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4fbfe"/><stop offset="1" stop-color="#cfe7f2"/></linearGradient>
+<linearGradient id="gFront" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cde8f3"/><stop offset="1" stop-color="#a9d2e4"/></linearGradient>
+<linearGradient id="gSide" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#86b6cc"/><stop offset="1" stop-color="#5f93ab"/></linearGradient>
+<linearGradient id="gComp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f86f7"/><stop offset="1" stop-color="#2459d6"/></linearGradient>
+<linearGradient id="gTens" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7b3a3"/><stop offset="0.5" stop-color="#fbd3c8"/><stop offset="1" stop-color="#f7b3a3"/></linearGradient>
+<linearGradient id="gSalt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd27a"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+<radialGradient id="sK" cx="0.35" cy="0.32" r="0.75"><stop offset="0" stop-color="#d9c6ff"/><stop offset="0.45" stop-color="#8b5cf6"/><stop offset="1" stop-color="#4c1d95"/></radialGradient>
+<radialGradient id="sNa" cx="0.35" cy="0.32" r="0.75"><stop offset="0" stop-color="#fff1c2"/><stop offset="0.45" stop-color="#fbbf24"/><stop offset="1" stop-color="#b45309"/></radialGradient>
+<radialGradient id="sSi" cx="0.35" cy="0.32" r="0.8"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#9aa3b2"/></radialGradient>
+<filter id="sh" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#0b1220" flood-opacity="0.18"/></filter>
+
+<linearGradient id="rod" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5b6472"/><stop offset="0.45" stop-color="#c9d1dc"/><stop offset="1" stop-color="#4a525e"/></linearGradient>
+<linearGradient id="mold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b7686"/><stop offset="1" stop-color="#3b4452"/></linearGradient>
+<linearGradient id="pc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbd38d"/><stop offset="1" stop-color="#e8a33d"/></linearGradient>
+</defs>
+<rect x="0.5" y="0.5" width="899" height="519" fill="#ffffff" stroke="#d9dde3"/>
+<text x="32" y="46" font-size="27" font-weight="700" fill="#151a22" letter-spacing="-0.3">Fragments after the glass breaks</text>
+<text x="32" y="76" font-size="17" fill="#5b6474">70 μm glass, Schott patent. Count per 20 mm width; weight lost after a 6 g pen from 10 cm</text>
+<text x="290.0" y="124.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="700" >Fragments &lt; 5 mm, inward fold</text>
+<text x="620.0" y="124.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="700" >Weight loss, pen drop</text>
+<text x="32.0" y="174.0" font-size="17" fill="#151a22" text-anchor="start" font-weight="700" >Glass only</text>
+<rect x="290.0" y="156.0" width="270.0" height="26.0" fill="#f1f5f9" rx="4"/>
+<rect x="290.0" y="156.0" width="270.0" height="26.0" fill="#e5482a" rx="4"/>
+<text x="550.0" y="175.0" font-size="16" fill="#ffffff" text-anchor="end" font-weight="700" >>100</text>
+<rect x="620.0" y="156.0" width="240.0" height="26.0" fill="#f1f5f9" rx="4"/>
+<rect x="620.0" y="156.0" width="216.0" height="26.0" fill="#e5482a" rx="4"/>
+<text x="826.0" y="175.0" font-size="16" fill="#ffffff" text-anchor="end" font-weight="700" >45%</text>
+<text x="32.0" y="236.0" font-size="17" fill="#151a22" text-anchor="start" font-weight="600" >+ HC + OCA + PET</text>
+<rect x="290.0" y="218.0" width="270.0" height="26.0" fill="#f1f5f9" rx="4"/>
+<text x="300.0" y="237.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="700" >0</text>
+<rect x="620.0" y="218.0" width="240.0" height="26.0" fill="#f1f5f9" rx="4"/>
+<text x="630.0" y="237.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="700" >0%</text>
+<text x="32.0" y="298.0" font-size="17" fill="#151a22" text-anchor="start" font-weight="600" >+ HC + PSA + PET</text>
+<rect x="290.0" y="280.0" width="270.0" height="26.0" fill="#f1f5f9" rx="4"/>
+<rect x="290.0" y="280.0" width="32.4" height="26.0" fill="#c2410c" rx="4"/>
+<text x="332.4" y="299.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="700" >12</text>
+<rect x="620.0" y="280.0" width="240.0" height="26.0" fill="#f1f5f9" rx="4"/>
+<text x="630.0" y="299.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="700" >0%</text>
+<text x="32.0" y="360.0" font-size="17" fill="#151a22" text-anchor="start" font-weight="600" >Thinned glass + CPI</text>
+<rect x="290.0" y="342.0" width="270.0" height="26.0" fill="#f1f5f9" rx="4"/>
+<rect x="290.0" y="342.0" width="35.1" height="26.0" fill="#c2410c" rx="4"/>
+<text x="335.1" y="361.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="700" >13</text>
+<rect x="620.0" y="342.0" width="240.0" height="26.0" fill="#f1f5f9" rx="4"/>
+<text x="630.0" y="361.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="700" >0%</text>
+<text x="32.0" y="422.0" font-size="17" fill="#151a22" text-anchor="start" font-weight="600" >Glass wrapped in CPI</text>
+<rect x="290.0" y="404.0" width="270.0" height="26.0" fill="#f1f5f9" rx="4"/>
+<text x="300.0" y="423.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="700" >0</text>
+<rect x="620.0" y="404.0" width="240.0" height="26.0" fill="#f1f5f9" rx="4"/>
+<text x="630.0" y="423.0" font-size="16" fill="#151a22" text-anchor="start" font-weight="700" >0%</text>
+<text x="32.0" y="490.0" font-size="15" fill="#5b6474" text-anchor="start" font-weight="500" >Values marked about in the patent table are shown as read.</text>
+</svg>
