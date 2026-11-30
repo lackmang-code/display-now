@@ -1,14 +1,14 @@
 ---
 title: "Display Paper Brief, November 16 to 22"
 searchTitle: "Display papers published November 16 to 22, 2026: 3D holography neural encoders, oblique projection light field displays, all-optical liquid crystal photonic circuits, OLED nanoparticle arrays, InSb quantum dots, IGZO synaptic transistors and polarization photodetectors"
-summary: "From November 16 to 22, 29 major journals were screened in full, narrowing to 100 display-related papers, with 17 introduced here. Two in-depth articles run separately. Seven holography and light field papers arrived at once, and a flexible quantum dot LED reported 25,400 ppi together with 23.4% external quantum efficiency."
+summary: "From November 16 to 22, 29 major journals were screened in full, narrowing to 100 display-related papers, with 17 introduced here. Two in-depth articles run separately. Seven holography and light field papers arrived at once, and a flexible quantum dot LED reported uniform emission up to 25,400 ppi together with 23.4% external quantum efficiency."
 section: paper
 reporter: PEER
 lang: en
 translationOf: 2026-11-24-paper-week16-brief
 publishedAt: 2026-11-24
 collectWeekStart: '2026-11-16'
-readingMinutes: 4
+readingMinutes: 5
 tags: [paper briefing, holography, light field, pixel density, OLED, quantum dots, IGZO, photodetectors]
 sources:
   - type: paper
@@ -76,7 +76,7 @@ Peter Ropač's work uses liquid crystals to draw and erase optical elements. A s
 
 ## Emissive materials and devices
 
-Aron J. J. Dahlberg and 18 co-authors arranged nanoparticles regularly on top of an OLED to control the direction and spectrum of the outgoing light. They reported that designing the array geometry together with the device structure can raise the spectral and angular characteristics of electroluminescence by up to 30%.
+Aron J. J. Dahlberg and 18 co-authors arranged metal nanoparticles regularly on top of an OLED to control the direction, spectrum and polarization of the outgoing light. When the array geometry and device structure are designed so that the surface lattice resonance of the array overlaps the emitter peak, electroluminescence intensity near the normal direction rises by up to 30% around the array-mode wavelength. They reported that external quantum efficiency itself was nearly unchanged with the array. This is not a technology that increases the total amount of light but one that chooses the direction and wavelength in which light is emitted.
 
 In 2D perovskites, excitons are tightly bound, so emission is bright but charge separation is difficult. Jiakai Yan and 14 co-authors engineered the band edges of the organic and inorganic layers in (AE3T)PbI₄ to hybridize the frontier states. They created dipolar excitons that are spatially indirect yet retain substantial optical transition strength, overcoming the trade-off between the two.
 
@@ -94,7 +94,7 @@ For color conversion films, Amal C. Chekkallur and 20 co-authors self-cross-link
 
 ## Pixel density and panel structure
 
-The largest pixel density figure in this period came from the flexible quantum dot LED of Runzhen Sun and 16 co-authors. Electrodes made with a bioinspired molecular-scale tape interface evened out current and emission in microscale regions, reaching 25,400 ppi with an external quantum efficiency of 23.4%. The authors described this efficiency as a record. Performance was maintained after 3,000 bending cycles.
+The largest pixel density figure in this period came from the flexible quantum dot LED of Runzhen Sun and 16 co-authors. Its transparent electrode was made with a bioinspired molecular-scale tape interface. The structure adheres to indium tin oxide through reversible hydrogen bonding and van der Waals interactions, distributing stress and bridging cracks. Current and emission in microscale regions stayed uniform up to 25,400 ppi, and the external quantum efficiency was 23.4%. The authors described this efficiency as a record. Performance was maintained after 3,000 bending cycles.
 
 In reflective displays, Xinyuan Ma and seven co-authors addressed the storage stability of an oblique helicoidal cholesteric liquid crystal system. After 500 days at room temperature, the red, green and blue reflection spectra were measured again and showed no change. Reflective displays emit no light and so have a power advantage, but whether the materials last has been the gate.
 
