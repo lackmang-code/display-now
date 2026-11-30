@@ -104,8 +104,8 @@ export const ISSUES: IssueMeta[] = [
     },
     coverNote: 'ams OSRAM의 내력과 이번 계약, 마이크로LED 두 방식을 그림으로 푼 DISPLAY NOW 영상입니다(7분 38초, 데스크 편). 수치는 ams OSRAM 공시와 삼성디스플레이 발표에서 가져왔습니다.',
     headSlug: '2026-12-01-ams-osram-samsung-display',
-    // 영문 호 표지는 영상 0:08 장면(전구 + €210M · ≈9.1%, 글자가 전부 영어). 위 「재연」 표기 줄은 잘라냈다.
-    coverImage: '/videos/ams-osram-0m08-en.webp',
+    // 영문 호 표지는 유튜브 썸네일(ams_D)의 영어판이다(11/30 대표 「그걸로 바꿔」 — 15호와 같은 방식).
+    coverImage: '/videos/ams-osram-cover-en.webp',
     headlineEn: 'Why Samsung Display Is Investing in Bulb Maker OSRAM',
     deckEn: 'Samsung Display has agreed to buy about EUR 210 million of new ams OSRAM shares and says it will become the largest shareholder once the deal closes, expected in early 2027. We used company filings to trace what this former light bulb brand makes today and why it will share its microLED fab with Samsung Display.',
     coverNoteEn: "A frame from our DISPLAY NOW video on ams OSRAM, the deal and two kinds of microLED (7:38, Desk's piece; Korean narration with English subtitles). Figures are from ams OSRAM filings and Samsung Display's announcement.",
