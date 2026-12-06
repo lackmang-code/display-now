@@ -30,6 +30,14 @@ export const CHANNEL_URL = 'https://www.youtube.com/@displaynowtv';
 
 export const VIDEOS: Video[] = [
   {
+    id: 'OP6wGFPJqWg',
+    title: '디스플레이 없는 삼성 AI 안경, 왜? | 12월 10일 출시, 화면은 언제 들어갈까',
+    duration: '5:35',
+    date: '2026-12-06',
+    thumb: '/videos/ai-glasses-no-display.webp',
+    titleEn: "Samsung's AI Glasses Have No Display. Why? | Launching Dec 10",
+  },
+  {
     id: '33zdSIN3BOY',
     title: '전구 회사 오스람에 삼성디스플레이가 투자하는 이유',
     duration: '7:38',

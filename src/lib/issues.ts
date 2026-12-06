@@ -90,6 +90,33 @@ export const SHOW_PUBLISH_DATE = false;
 
 export const ISSUES: IssueMeta[] = [
   {
+    no: 17,
+    publishedAt: '2026-12-08',
+    weekStart: '2026-11-30',
+    // 헤드는 데스크 삼성 AI 안경 편이다(12/5 대표 「AI안경을 주요기사로」). 표지는 우리 AI 안경 롱폼 전편(OP6wGFPJqWg, 5:35, 12/6 공개).
+    // 헤드라인 = 대표가 정한 기사 제목(12/6 「디스플레이 없는 삼성 AI 안경 출시」).
+    // UDC 기사(2026-12-08-udc-tcl-csot-phosphorescent)는 대표 「일단 키핑」(12/6) — 같은 수집 구간이라 자동 편성에 끼지 않게 수록 기사를 직접 지정한다.
+    headline: '디스플레이 없는 삼성 AI 안경 출시',
+    deck: '12월 10일 출시를 앞둔 삼성의 첫 AI 안경에는 렌즈 디스플레이가 없습니다. 메타의 두 안경이 보여 준 무게, 배터리, 값의 차이와 삼성이 찾는 것으로 보도된 0.2인치 패널을 공개 자료로 정리했습니다.',
+    coverVideo: {
+      youtubeId: 'OP6wGFPJqWg',
+      poster: '/videos/ai-glasses-no-display.webp',
+      title: '디스플레이 없는 삼성 AI 안경, 왜? | 12월 10일 출시, 화면은 언제 들어갈까',
+    },
+    coverNote: '삼성 AI 안경 속 부품과 화면을 넣으면 생기는 일, 렌즈에 글자가 뜨는 원리를 그림으로 푼 DISPLAY NOW 영상입니다(5분 35초, 데스크 편). 수치는 삼성·메타 발표와 언론 보도, 계산값이며 부품 배치는 개념도입니다.',
+    headSlug: '2026-12-08-samsung-ai-glasses-no-display',
+    // 헤드 다음은 증강현실 줄기(도파관 논문 → HUD 윈도) → 다중 접기 → 메타표면, 브리핑은 맨 뒤(관례).
+    // 도파관 기사 끝이 브리핑 머리(적색 InGaN 마이크로디스플레이)를 가리킨다(피어 12/6).
+    slugs: [
+      '2026-12-08-samsung-ai-glasses-no-display',
+      '2026-12-08-ar-waveguide-pupil-expansion',
+      '2026-12-08-hud-window',
+      '2026-12-08-foldable-multi-fold',
+      '2026-12-08-dimer-metasurface-color-gamut',
+      '2026-12-08-paper-week18-brief',
+    ],
+  },
+  {
     no: 16,
     publishedAt: '2026-12-01',
     weekStart: '2026-11-23',

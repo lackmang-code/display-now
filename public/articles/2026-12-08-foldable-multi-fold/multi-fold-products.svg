@@ -1,0 +1,38 @@
+<svg viewBox="0 0 1000 700" xmlns="http://www.w3.org/2000/svg" font-family="'IBM Plex Sans KR', Inter, system-ui, sans-serif">
+<rect width="1000" height="700" fill="#fff"/>
+<text x="40.0" y="48.0" font-size="28" fill="#151a22" text-anchor="start" font-weight="700">(a) Galaxy Z TriFold</text>
+<text x="40.0" y="84.0" font-size="23" fill="#5b6474" text-anchor="start" font-weight="400">2025, both folds inward</text>
+<text x="40.0" y="146.0" font-size="23" fill="#151a22" text-anchor="start" font-weight="600">Unfolded</text>
+<rect x="172.0" y="210.0" width="30.0" height="52.0" fill="#eef0f3" stroke="none" stroke-width="1.2"/>
+<rect x="294.0" y="210.0" width="30.0" height="52.0" fill="#eef0f3" stroke="none" stroke-width="1.2"/>
+<rect x="80.0" y="236.0" width="336.0" height="9.0" fill="#8e959f" stroke="none" stroke-width="1.2"/>
+<rect x="80.0" y="232.0" width="336.0" height="4.0" fill="#d9822b" stroke="none" stroke-width="1.2"/>
+<text x="187.0" y="200.0" font-size="24" fill="#151a22" text-anchor="middle" font-weight="600">in</text>
+<text x="309.0" y="200.0" font-size="24" fill="#151a22" text-anchor="middle" font-weight="600">in</text>
+<text x="40.0" y="336.0" font-size="23" fill="#151a22" text-anchor="start" font-weight="600">Folded (side view)</text>
+<path d="M360,442 L120,442 A14 14 0 0 0 120 470 L380,470 A30 30 0 0 0 380 410 L120,410" stroke="#8e959f" stroke-width="9" fill="none" stroke-linecap="butt"/>
+<path d="M360,445.5 L120,445.5 A10.5 10.5 0 0 0 120 466.5 L380,466.5 A26.5 26.5 0 0 0 380 413.5 L120,413.5" stroke="#d9822b" stroke-width="3" fill="none" stroke-linecap="butt"/>
+<text x="90.0" y="464.0" font-size="24" fill="#151a22" text-anchor="end" font-weight="600">in</text>
+<text x="424.0" y="448.0" font-size="24" fill="#151a22" text-anchor="start" font-weight="600">in</text>
+<text x="40.0" y="594.0" font-size="22" fill="#5b6474" text-anchor="start" font-weight="400">unfolded 10.0 in</text>
+<text x="540.0" y="48.0" font-size="28" fill="#151a22" text-anchor="start" font-weight="700">(b) Huawei Mate XT</text>
+<text x="540.0" y="84.0" font-size="23" fill="#5b6474" text-anchor="start" font-weight="400">2024, inward and outward</text>
+<text x="540.0" y="146.0" font-size="23" fill="#151a22" text-anchor="start" font-weight="600">Unfolded</text>
+<rect x="672.0" y="210.0" width="30.0" height="52.0" fill="#eef0f3" stroke="none" stroke-width="1.2"/>
+<rect x="794.0" y="210.0" width="30.0" height="52.0" fill="#eef0f3" stroke="none" stroke-width="1.2"/>
+<rect x="580.0" y="236.0" width="336.0" height="9.0" fill="#8e959f" stroke="none" stroke-width="1.2"/>
+<rect x="580.0" y="232.0" width="336.0" height="4.0" fill="#d9822b" stroke="none" stroke-width="1.2"/>
+<text x="687.0" y="200.0" font-size="24" fill="#151a22" text-anchor="middle" font-weight="600">in</text>
+<text x="809.0" y="200.0" font-size="24" fill="#151a22" text-anchor="middle" font-weight="600">out</text>
+<text x="540.0" y="336.0" font-size="23" fill="#151a22" text-anchor="start" font-weight="600">Folded (side view)</text>
+<path d="M860,442 L620,442 A14 14 0 0 0 620 470 L880,470 A24 24 0 0 1 880 518 L620,518" stroke="#8e959f" stroke-width="9" fill="none" stroke-linecap="butt"/>
+<path d="M860,445.5 L620,445.5 A10.5 10.5 0 0 0 620 466.5 L880,466.5 A27.5 27.5 0 0 1 880 521.5 L620,521.5" stroke="#d9822b" stroke-width="3" fill="none" stroke-linecap="butt"/>
+<text x="590.0" y="464.0" font-size="24" fill="#151a22" text-anchor="end" font-weight="600">in</text>
+<text x="924.0" y="502.0" font-size="24" fill="#151a22" text-anchor="start" font-weight="600">out</text>
+<text x="540.0" y="594.0" font-size="22" fill="#5b6474" text-anchor="start" font-weight="400">6.4 / 7.9 / 10.2 in</text>
+<line x1="500.0" y1="24.0" x2="500.0" y2="610.0" stroke="#c9ced6" stroke-width="1.2"/>
+<rect x="300.0" y="656.0" width="34.0" height="4.0" fill="#d9822b" stroke="none" stroke-width="1.2"/>
+<text x="344.0" y="664.0" font-size="22" fill="#5b6474" text-anchor="start" font-weight="400">display face</text>
+<rect x="560.0" y="652.0" width="34.0" height="9.0" fill="#8e959f" stroke="none" stroke-width="1.2"/>
+<text x="604.0" y="664.0" font-size="22" fill="#5b6474" text-anchor="start" font-weight="400">panel back</text>
+</svg>

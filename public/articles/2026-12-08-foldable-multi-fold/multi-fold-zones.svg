@@ -1,0 +1,42 @@
+<svg viewBox="0 0 1000 790" xmlns="http://www.w3.org/2000/svg" font-family="'IBM Plex Sans KR', Inter, system-ui, sans-serif">
+<rect width="1000" height="790" fill="#fff"/>
+<text x="40.0" y="48.0" font-size="27" fill="#151a22" text-anchor="start" font-weight="700">A panel with two folding areas</text>
+<text x="40.0" y="80.0" font-size="16" fill="#5b6474" text-anchor="start" font-weight="400">Schematic. Widths, radii and thickness are not to scale.</text>
+<text x="40.0" y="132.0" font-size="20" fill="#151a22" text-anchor="start" font-weight="700">(a) Unfolded: three non-folding areas and two folding areas</text>
+<rect x="40.0" y="190.0" width="230.0" height="34.0" fill="#f7cf9a" stroke="#7a6040" stroke-width="1.2"/>
+<text x="155.0" y="213.0" font-size="17" fill="#151a22" text-anchor="middle" font-weight="400">NFA1</text>
+<rect x="270.0" y="190.0" width="90.0" height="34.0" fill="#fbe6c8" stroke="#7a6040" stroke-width="1.2"/>
+<text x="315.0" y="213.0" font-size="17" fill="#151a22" text-anchor="middle" font-weight="700">FA1</text>
+<rect x="360.0" y="190.0" width="230.0" height="34.0" fill="#f7cf9a" stroke="#7a6040" stroke-width="1.2"/>
+<text x="475.0" y="213.0" font-size="17" fill="#151a22" text-anchor="middle" font-weight="400">NFA2</text>
+<rect x="590.0" y="190.0" width="140.0" height="34.0" fill="#fbe6c8" stroke="#7a6040" stroke-width="1.2"/>
+<text x="660.0" y="213.0" font-size="17" fill="#151a22" text-anchor="middle" font-weight="700">FA2</text>
+<rect x="730.0" y="190.0" width="230.0" height="34.0" fill="#f7cf9a" stroke="#7a6040" stroke-width="1.2"/>
+<text x="845.0" y="213.0" font-size="17" fill="#151a22" text-anchor="middle" font-weight="400">NFA3</text>
+<line x1="40.0" y1="184.0" x2="960.0" y2="184.0" stroke="#d9822b" stroke-width="5"/>
+<text x="40.0" y="174.0" font-size="16" fill="#d9822b" text-anchor="start" font-weight="400">Display surface (top)</text>
+<text x="315.0" y="254.0" font-size="16" fill="#b3261e" text-anchor="middle" font-weight="400">folds inward</text>
+<text x="660.0" y="254.0" font-size="16" fill="#1f5fa8" text-anchor="middle" font-weight="400">folds outward</text>
+<text x="40.0" y="320.0" font-size="20" fill="#151a22" text-anchor="start" font-weight="700">(b) Folded: in-folding at FA1, out-folding at FA2</text>
+<path d="M90,650 L760,650 A46,46 0 0 0 760,558 L300,558 A82,82 0 0 1 300,394 L930,394" stroke="#e9b77a" stroke-width="20" fill="none" stroke-linecap="butt"/>
+<path d="M90,650 L760,650 A46,46 0 0 0 760,558 L300,558 A82,82 0 0 1 300,394 L930,394" stroke="#f7cf9a" stroke-width="16" fill="none" stroke-linecap="butt"/>
+<path d="M90,641 L760,641 A37,37 0 0 0 760,567 L300,567 A91,91 0 0 1 300,385 L930,385" stroke="#d9822b" stroke-width="5" fill="none" stroke-linecap="butt"/>
+<path d="M90,659 L760,659 A55,55 0 0 0 760,549 L300,549 A73,73 0 0 1 300,403 L930,403" stroke="#8e959f" stroke-width="3" fill="none" stroke-linecap="butt"/>
+<text x="430.0" y="690.0" font-size="17" fill="#151a22" text-anchor="middle" font-weight="400">NFA1</text>
+<text x="540.0" y="536.0" font-size="17" fill="#151a22" text-anchor="middle" font-weight="400">NFA2</text>
+<text x="620.0" y="372.0" font-size="17" fill="#151a22" text-anchor="middle" font-weight="400">NFA3 (faces the user)</text>
+<line x1="760.0" y1="604.0" x2="786.2" y2="630.2" stroke="#b3261e" stroke-width="2"/>
+<polygon points="786.2,630.2 774.5,626.3 782.3,618.5" fill="#b3261e"/>
+<text x="830.0" y="598.0" font-size="18" fill="#b3261e" text-anchor="start" font-weight="700">FA1 in-folding</text>
+<text x="830.0" y="622.0" font-size="16" fill="#b3261e" text-anchor="start" font-weight="400">display surface inside</text>
+<text x="830.0" y="644.0" font-size="16" fill="#b3261e" text-anchor="start" font-weight="400">small radius R_in</text>
+<line x1="300.0" y1="476.0" x2="235.7" y2="540.3" stroke="#1f5fa8" stroke-width="2"/>
+<polygon points="235.7,540.3 239.5,528.7 247.3,536.5" fill="#1f5fa8"/>
+<text x="194.0" y="470.0" font-size="18" fill="#1f5fa8" text-anchor="end" font-weight="700">FA2 out-folding</text>
+<text x="194.0" y="494.0" font-size="16" fill="#1f5fa8" text-anchor="end" font-weight="400">display surface outside</text>
+<text x="194.0" y="516.0" font-size="16" fill="#1f5fa8" text-anchor="end" font-weight="400">larger radius R_out</text>
+<line x1="560.0" y1="750.0" x2="600.0" y2="750.0" stroke="#d9822b" stroke-width="5"/>
+<text x="610.0" y="756.0" font-size="16" fill="#5b6474" text-anchor="start" font-weight="400">display surface</text>
+<line x1="760.0" y1="750.0" x2="800.0" y2="750.0" stroke="#8e959f" stroke-width="3"/>
+<text x="810.0" y="756.0" font-size="16" fill="#5b6474" text-anchor="start" font-weight="400">rear surface</text>
+</svg>
