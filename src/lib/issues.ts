@@ -105,6 +105,11 @@ export const ISSUES: IssueMeta[] = [
     },
     coverNote: '삼성 AI 안경 속 부품과 화면을 넣으면 생기는 일, 렌즈에 글자가 뜨는 원리를 그림으로 푼 DISPLAY NOW 영상입니다(5분 35초, 데스크 편). 수치는 삼성·메타 발표와 언론 보도, 계산값이며 부품 배치는 개념도입니다.',
     headSlug: '2026-12-08-samsung-ai-glasses-no-display',
+    // 영문 호 표지는 유튜브 썸네일 J의 영어판(16호와 같은 방식).
+    coverImage: '/videos/ai-glasses-cover-en.webp',
+    headlineEn: "Samsung's First AI Glasses Launch Without a Display",
+    deckEn: "Samsung's first AI glasses, due on December 10, have no display in the lens. Using public sources, we compare the weight, battery and price gap between Meta's two glasses and look at the 0.2-inch panel Samsung is reportedly seeking.",
+    coverNoteEn: "From our DISPLAY NOW video on the parts inside Samsung's AI glasses, what changes when a display is added, and how text appears on a lens (5:35, Desk's piece; Korean narration with English subtitles). Figures come from Samsung and Meta announcements, press reports and our own calculations; the part layout is a concept drawing.",
     // 헤드 다음은 증강현실 줄기(도파관 논문 → HUD 윈도) → 다중 접기 → 메타표면, 브리핑은 맨 뒤(관례).
     // 도파관 기사 끝이 브리핑 머리(적색 InGaN 마이크로디스플레이)를 가리킨다(피어 12/6).
     slugs: [
