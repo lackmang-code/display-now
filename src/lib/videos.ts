@@ -30,6 +30,14 @@ export const CHANNEL_URL = 'https://www.youtube.com/@displaynowtv';
 
 export const VIDEOS: Video[] = [
   {
+    id: 'jBJJWFL1vxo',
+    title: '삼성·LG 로봇 얼굴, 지금 어디까지 왔나?',
+    duration: '6:45',
+    date: '2026-12-12',
+    thumb: '/videos/humanoid-robot-face.webp',
+    titleEn: 'Samsung & LG Robot Faces: How Far Have They Come?',
+  },
+  {
     id: 'OP6wGFPJqWg',
     title: '디스플레이 없는 삼성 AI 안경, 왜? | 12월 10일 출시, 화면은 언제 들어갈까',
     duration: '5:35',

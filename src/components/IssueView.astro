@@ -77,7 +77,9 @@ const altHref = en
     ? `/en/issue/${issue.no}`
     : undefined;
 
-const grouped = SECTION_ORDER.map((key) => ({
+// 호 목차는 데스크(이슈)가 맨 위 → 테커 → 클레임 → 피어(12/14 대표). 머리·바닥 메뉴의 SECTION_ORDER와는 따로 둔다.
+const ISSUE_TOC_ORDER: typeof SECTION_ORDER = ['issue', 'tech-note', 'patent', 'paper'];
+const grouped = ISSUE_TOC_ORDER.map((key) => ({
   key,
   list: rest.filter((a) => a.data.section === key),
 })).filter((g) => g.list.length > 0);

@@ -68,6 +68,26 @@ const siblings =
   series && entry.data.series ? episodesOfPart(all, series.id, entry.data.series.part) : [];
 const hasSeriesNav = siblings.length > 1;
 
+// 수집 기간 — 피어(논문)·데스크(이슈)만. 제목에 넣으면 2줄로 꺾여 꼭지 줄에 붙인다(12/13 대표 승인).
+const collectRange = (() => {
+  const ws = entry.data.collectWeekStart;
+  if (!ws || !['paper', 'issue'].includes(entry.data.section)) return null;
+  const [y, m, d] = ws.split('-').map(Number);
+  // 제목에 이미 기간이 있으면(피어 브리핑·데스크 주간이슈 브리핑) 같은 말을 두 번 쓰지 않는다.
+  const FULL = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+  const tt = entry.data.title;
+  if (tt.includes(m + '월 ' + d + '일') || tt.includes(m + '/' + d) || tt.includes(FULL[m - 1] + ' ' + d)) return null;
+  const s0 = new Date(Date.UTC(y, m - 1, d)), e0 = new Date(Date.UTC(y, m - 1, d + 6));
+  const M = (x: Date) => x.getUTCMonth() + 1, D = (x: Date) => x.getUTCDate();
+  const MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  if (lang === 'en') {
+    const r = M(s0) === M(e0) ? `${MON[M(s0)-1]} ${D(s0)}–${D(e0)}` : `${MON[M(s0)-1]} ${D(s0)}–${MON[M(e0)-1]} ${D(e0)}`;
+    return entry.data.section === 'paper' ? `Papers out ${r}` : `News of ${r}`;
+  }
+  const r = M(s0) === M(e0) ? `${M(s0)}월 ${D(s0)}일~${D(e0)}일` : `${M(s0)}월 ${D(s0)}일~${M(e0)}월 ${D(e0)}일`;
+  return entry.data.section === 'paper' ? `${r} 공개 논문` : `${r} 수집`;
+})();
+
 // 연재 편이면 "다른 글" 자리를 연재 목차가 대신한다. 같은 목록을 두 번 보여줄 이유가 없다.
 const related = hasSeriesNav
   ? []
@@ -169,6 +189,7 @@ const articleLd = {
           <div class="top-meta">
             <a href={sectionListHref} style={`border-bottom-color:${color};`}>{sectionLabel}</a>
             <span>{dateLabel(entry)} · {ui.readingTime(entry.data.readingMinutes)}</span>
+            {collectRange && <span class="collect-range">{collectRange}</span>}
           </div>
 
           {
@@ -475,12 +496,17 @@ const articleLd = {
   }
   .top-meta {
     display: flex;
+    flex-wrap: wrap;
+    row-gap: 4px;
     gap: 14px;
     align-items: center;
     font-family: var(--font-mono);
     font-size: 14px;
     color: var(--meta-soft);
     letter-spacing: 0.05em;
+  }
+  .collect-range {
+    color: var(--section-color, var(--meta-soft));
   }
   .top-meta a {
     color: var(--ink);

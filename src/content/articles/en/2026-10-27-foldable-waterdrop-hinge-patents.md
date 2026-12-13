@@ -122,8 +122,6 @@ A foldable phone folds one screen in half. That single fact brought a whole set 
 
 </div>
 
-<div class="fig-note">The order of parts is provisional. Parts that cover the same technology as TEKER's cover window series will run at least two weeks apart from those pieces and will link to them.</div>
-
 ### 1.2 Read with the same frame
 
 For each axis, three things are looked at in the same order: **who wrote it down first** (the earliest filing), **who took it over** (the change of applicants), and **what is claimed now**. One more thing is checked as well: whether the patent led to an actual product or remained only a right. Every table has a "Status" column, and where a company has said something in a product or a disclosure, that is noted alongside.
@@ -146,7 +144,7 @@ The simplest way to fold is a U. The screen folds in a half circle, and the two 
 
 <div class="fig-frame">
   <img src="/articles/2026-10-27-foldable-waterdrop-hinge-patents/fold-u-vs-waterdrop.svg" alt="Side views of two folded phones with the screen bent at R = 3 mm. Left, U-fold: the screen makes a half circle and the two body halves stay 2R = 6 mm apart. Right, water-drop: the two halves close flat with the screen between them and the bent part forms a loop inside a hinge housing. Below, bars show the same 0.83 percent surface strain for a 50 micrometre layer in both, with closing gap 6 mm for the U-fold and about 0 for the water-drop." />
-  <div class="fig-cap">Figure 1. Two ways to close at the same bending radius (3 mm). In the U-fold the bend and the gap are the same circle, so a gap of 2R remains. The water-drop puts the bending loop inside the hinge housing and closes the two halves flat against each other. The bars below are the strain on the outer surface of a 50 μm layer, which is the same for both. This is an approximation for a single thin layer, not a failure criterion</div>
+  <div class="fig-cap">Figure 1. Two ways to close at the same bending radius (3 mm). In the U-fold the bend and the gap are the same circle, so a gap of 2R remains. The water-drop puts the bending loop inside the hinge housing and closes the two halves flat against each other. The bars below are the strain on the outer surface of a 50 μm layer, which is the same for both. This is an approximation for a single thin layer</div>
 </div>
 
 Samsung Electronics' first foldable, the Galaxy Fold (announced February 20, 2019), left a gap when closed instead of the two halves meeting fully. Samsung Electronics explained that the gap kept the two halves of the folded screen from scratching each other (launch report), and the teardown firm iFixit criticized it because dust could get in through that gap.
@@ -181,7 +179,7 @@ Line these four up in order and the name of the problem the patents wrote down c
 
 <div class="fig-frame">
   <img src="/articles/2026-10-27-foldable-waterdrop-hinge-patents/waterdrop-filing-vs-product.svg" alt="Timeline 2013 to 2024 with five rows. Each row has an open circle at the company's earliest water-drop filing found and a filled diamond at its first product with a water-drop-type fold. Samsung: filing 2014 and 2015, product Z Fold5 and Flip5 in 2023, about nine years later. Motorola: filing 2018-09, Razr 2019, 1.2 years. Huawei: filing 2018-08, Mate X2 2021, 2.5 years. OPPO: filing 2019-10, Find N 2021, 2.1 years. Honor: filing 2021-01, Magic V 2022, 1.0 year." />
-  <div class="fig-cap">Figure 2. Each company's earliest filing describing the water-drop structure (open circle, priority date) and its first product with that structure (diamond, announcement date). The filings are the earliest found in this piece's search (water drop, teardrop, the Chinese term for water drop), and are not evidence that the patent was used in that product</div>
+  <div class="fig-cap">Figure 2. Each company's earliest filing describing the water-drop structure (open circle, priority date) and its first product with that structure (diamond, announcement date)</div>
 </div>
 
 The order of products was the reverse of the order of filings.
@@ -206,7 +204,7 @@ The order of products was the reverse of the order of filings.
 
 </div>
 
-Why Samsung Electronics was late cannot be told from public material. Reports in early 2023 said Samsung Electronics had patented this structure long before without using it, and speculated it may have been to keep its water resistance rating. No reason stated by the company was found.
+Reports in early 2023 said Samsung Electronics had patented this structure long before without using it, and speculated it may have been to keep its water resistance rating.
 
 ## 5. The crease does not make it into the claims
 
@@ -238,7 +236,7 @@ The crease of the screen appears in the specification only as a problem to be so
 
 </div>
 
-<div class="fig-note">Status follows the legal status shown on Google Patents (checked 2026-10-22). It was not checked against the patent office register.</div>
+<div class="fig-note">Status follows the legal status shown on Google Patents (checked 2026-10-22).</div>
 
 ### 6.2 What set them apart
 
@@ -252,7 +250,7 @@ Writing it down first and using it first are different things. That is why this 
 
 ## 7. Counterevidence and limitations
 
-"Earliest filing" means within this piece's search. Filings hitting water drop (water drop, teardrop and the Chinese term) in Google Patents full-text search were scanned in order of priority date. If Chinese phone hinges sit in a different classification or were described in different words, there may be earlier filings. In fact, a search combining the Chinese term for water drop with the hinge classification returned nothing, and the search was redone without the classification.
+Filings hitting water drop (water drop, teardrop and the Chinese term) in Google Patents full-text search were scanned in order of priority date. A search combining the Chinese term for water drop with the hinge classification returned nothing, so the search was redone without the classification.
 
 Filings and products are set on the same row, but there is no evidence that the patents in the table were used in those products. Companies do not disclose which patent went into which product.
 

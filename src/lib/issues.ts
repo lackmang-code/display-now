@@ -90,6 +90,36 @@ export const SHOW_PUBLISH_DATE = false;
 
 export const ISSUES: IssueMeta[] = [
   {
+    no: 18,
+    publishedAt: '2026-12-15',
+    weekStart: '2026-12-07',
+    // 헤드는 데스크 휴머노이드 얼굴 편(12/13 데스크 인계). 표지는 우리 롱폼 전편(jBJJWFL1vxo, 6:45, 12/12 공개) — 헤드 기사 내용 전체라 전편을 건다.
+    // UDC 기사(2026-12-08-udc-tcl-csot-phosphorescent)는 여전히 「키핑」이라 수록 기사를 직접 지정한다.
+    headline: '삼성·LG 휴머노이드 얼굴 디스플레이의 설계 조건',
+    deck: '삼성은 파란 원, LG는 하트 눈을 로봇 얼굴 화면에 올렸습니다. 두 회사가 공개한 화면과 로봇 얼굴 연구가 말하는 눈·입·시선·형상의 조건을 공개 자료로 정리했습니다.',
+    coverVideo: {
+      youtubeId: 'jBJJWFL1vxo',
+      poster: '/videos/humanoid-robot-face.webp',
+      title: '삼성·LG 로봇 얼굴, 지금 어디까지 왔나?',
+    },
+    coverNote: '삼성·LG의 휴머노이드 얼굴 화면과 로봇 얼굴 연구를 그림으로 푼 DISPLAY NOW 영상입니다(6분 45초, 데스크 편). 일부 장면은 AI로 만든 영상이며 화면에 표시해 두었습니다.',
+    headSlug: '2026-12-15-samsung-humanoid-oled-face',
+    // 영문 호 표지는 유튜브 썸네일의 영어판(디플영상/롱폼_편/휴머노이드_얼굴/썸네일_en.html).
+    coverImage: '/videos/humanoid-cover-en.webp',
+    headlineEn: 'Design Requirements for Samsung and LG Humanoid Face Displays',
+    deckEn: 'Samsung put a blue circle and LG put heart eyes on the face screens of humanoid robots. Using public sources, we set out what the two companies have shown and what robot-face research says about eyes, mouth, gaze and form.',
+    coverNoteEn: 'From our DISPLAY NOW video on the humanoid face screens of Samsung and LG and on robot-face research (6:45, Desk\'s piece; Korean narration with English subtitles). Some scenes are AI-generated and are labeled on screen.',
+    // 맨 위는 데스크 두 편(12/14 대표 「특별한 지시가 없으면 항상」) → 테커 → 클레임 → 피어 심층 → 브리핑.
+    slugs: [
+      '2026-12-15-samsung-humanoid-oled-face',
+      '2026-12-15-desk-weekly-roundup',
+      '2026-12-15-holographic-hud-window',
+      '2026-12-15-foldable-cover-window',
+      '2026-12-15-blue-single-layer-oled-barrier-free',
+      '2026-12-15-paper-week19-brief',
+    ],
+  },
+  {
     no: 17,
     publishedAt: '2026-12-08',
     weekStart: '2026-11-30',

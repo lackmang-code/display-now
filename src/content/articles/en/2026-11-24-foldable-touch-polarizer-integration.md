@@ -112,7 +112,7 @@ In the pre-integration structure, a touch sensor film and a circular polarizer w
 
 <div class="fig-frame">
   <img src="/articles/2026-11-24-foldable-touch-polarizer-integration/stack-before-after.svg" alt="Schematic of a foldable OLED stack before and after integration. Before: polyimide substrate, TFT layer, OLED layer, thin-film encapsulation, PSA, touch sensor film, PSA, circular polarizer, OCA and cover window. After: polyimide substrate, TFT layer, OLED layer, thin-film encapsulation, touch electrodes, colour filter with black matrix, OCA and cover window. The polarizer film, touch base film and two adhesive layers are removed." loading="lazy" />
-  <div class="fig-cap">Figure 1. Concept diagram of the foldable OLED stack before and after touch and polarizer integration. Before integration, a touch sensor film and a circular polarizer are attached on the encapsulation with adhesive layers (PSA and OCA); after integration, touch electrodes and a color filter with black matrix are formed directly on the encapsulation. Layer thickness ratios differ from reality</div>
+  <div class="fig-cap">Figure 1. Concept diagram of the foldable OLED stack before and after touch and polarizer integration. Before integration, a touch sensor film and a circular polarizer are attached on the encapsulation with adhesive layers (PSA and OCA); after integration, touch electrodes and a color filter with black matrix are formed directly on the encapsulation.</div>
 </div>
 
 ### 2.2 Two ways to reduce ambient light reflection: circular polarizers and color filters
@@ -163,7 +163,7 @@ The touch function went through three steps. A 2015 Dongwoo Fine-Chem applicatio
 
 <div class="fig-frame">
   <img src="/articles/2026-11-24-foldable-touch-polarizer-integration/thickness-ladder.svg" alt="Two horizontal bar charts on one micrometre scale. Polarizing function: circular polarizer about 150 to 200, thin linear polarizer 100 or less, coated anti-reflection panel 31, colour filter 2 to 4 plus adhesive 5 to 15. Touch function: film touch sensor up to 500, thin touch sensor panel 33 plus adhesive 25, touch electrodes formed directly on the encapsulation with no film or adhesive." loading="lazy" />
-  <div class="fig-cap">Figure 4. Thickness of the polarizing and touch functions. Bars are example or claimed values from each application. The thickness of the second flexible substrate at the color filter step is not in the specification and is not included in the bar. Measurement scope differs by application, so the bars cannot be compared precisely</div>
+  <div class="fig-cap">Figure 4. Thickness of the polarizing and touch functions. Bars are example or claimed values from each application. The thickness of the second flexible substrate at the color filter step is not in the specification and is not included in the bar.</div>
 </div>
 
 ## 4. Types and counts of touch and polarizer integration patents
@@ -343,10 +343,10 @@ Subsequent claims dealt with problems arising in the thinned structure. As the e
 
 ## 8. Limitations and conclusion
 
-The earliest applications are patent search results; there may be earlier disclosures in applications worded outside the search terms or in papers. Thickness figures differ in measurement scope by application. The 150 to 200 µm of the circular polarizer is for the standalone polarizer, the 30 µm range of the coated anti-reflection panel is for that layer alone, and the color filter application gives only the thicknesses of the color filter layer and adhesive layer, not of the second flexible substrate. No application in this search gave a figure for the total thickness of color filters formed directly on the encapsulation (CoE) and the touch electrode layer. The film touch sensor values are examples from materials companies and may differ from the films actually used by panel makers.
+Thickness figures differ in measurement scope by application. The 150 to 200 µm of the circular polarizer is for the standalone polarizer, the 30 µm range of the coated anti-reflection panel is for that layer alone, and the color filter application gives only the thicknesses of the color filter layer and adhesive layer, not of the second flexible substrate. No application in this search gave a figure for the total thickness of color filters formed directly on the encapsulation (CoE) and the touch electrode layer. The film touch sensor values are examples from materials companies.
 
-All three foldable color filter applications claiming folding-area conditions are under examination. The key patent for polarizer replacement claims a flexible rather than a foldable display device. Which application was used in which product cannot be confirmed from patents.
+All three foldable color filter applications claiming folding-area conditions are under examination. The key patent for polarizer replacement claims a flexible rather than a foldable display device.
 
 Touch and polarizer integration is a technology for reducing the thickness of the foldable stack. A circular polarizer of about 150 µm and a film touch sensor (a 33 µm thin panel plus a 25 µm adhesive layer) were replaced by color filters and directly formed touch electrodes on the encapsulation. In this survey, the earliest applications are US9400576B2 (2011) for touch film replacement and KR20040049459A (2002) for polarizer replacement, and the key patents are KR102604284B1 (2018) and KR102214977B1 (2014). Claims after thickness reduction moved to touch noise from thin encapsulation, breakage of wiring crossing the folding axis and peeling of folding-area color filters.
 
-The next part reads the components below this stack: back-side parts such as the digitizer, heat dissipation sheet, cushion layer and shielding layer. The order of parts may change as the series proceeds.
+The next part reads the components below this stack: back-side parts such as the digitizer, heat dissipation sheet, cushion layer and shielding layer.

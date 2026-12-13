@@ -96,7 +96,7 @@ Why not make the whole plate solid metal? The support plate given as an embodime
 
 <div class="fig-frame">
   <img src="/articles/2026-11-03-foldable-support-plate-patents/solid-plate-strain.svg" alt="Left, a grey metal plate bent into a U at radius R, with the outer face marked red as stretching and the inner face blue as compressing. Right, a log-scale graph of surface strain against plate thickness from 0 to 150 micrometres for bend radii 1.5, 3 and 5 mm. Two grey dashed lines mark the yield strain of annealed 304 stainless steel, about 0.11 percent, and full-hard 301, about 0.5 percent. Most of each curve lies above both lines." />
-  <div class="fig-cap">Figure 2. How much does the outer surface stretch when a solid metal plate is bent? At right, outer-surface strain versus plate thickness (single thin plate approximation, t / 2R); the grey dashed lines are the yield strains of stainless steel (ASTM A240 304 minimum yield strength 205 MPa and ASTM A666 301 full-hard 965 MPa, divided by a modulus of 193 GPa). Above the dashed lines, the plate keeps its bent shape even when straightened. Not a measured plate</div>
+  <div class="fig-cap">Figure 2. How much does the outer surface stretch when a solid metal plate is bent? At right, outer-surface strain versus plate thickness (single thin plate approximation, t / 2R); the grey dashed lines are the yield strains of stainless steel (ASTM A240 304 minimum yield strength 205 MPa and ASTM A666 301 full-hard 965 MPa, divided by a modulus of 193 GPa). Above the dashed lines, the plate keeps its bent shape even when straightened.</div>
 </div>
 
 The answer the patents found was to cut holes only in the folding band of the plate. The non-folding parts stay solid, and in the folding band elongated holes are cut in a staggered pattern along the fold line. The thin bridges left between holes twist and bend so that the whole plate curves smoothly. The bridges are thin. In the embodiment of the 2020 filing above, the holes are 5.35 mm long and 0.15 mm wide, the bridges between holes are 0.10 mm, and the bridges at hole ends are 0.20 mm. **The holes are wider than the remaining metal.** About thirty-six rows of holes fit in a lattice band 8.65~9.65 mm wide. Samsung Display's 2019 filing (KR102671010B1) described the effect as the hole shape allowing the support member to deform in the length direction rather than the depth direction (paraphrased). In other words, it takes up the fold by stretching sideways rather than letting the screen sag downward.
@@ -204,7 +204,7 @@ The results split. All five with outer-ply fibers across the folding axis failed
 
 ### 4.1 Problems left by the holes more than by the crease
 
-One or two citations cannot establish a trend. So the full specifications of 145 Korean filings containing all of "lattice", "pattern", "plate", "folding area" and "display panel" were counted by the same criteria. The applicants are Samsung Display with 136 filings, LG Display with 8 and Samsung Electronics with 1. By priority date, filings rose from 14 in 2020 to 41 in 2022, with 27 in 2023 and 29 in 2024.
+The full specifications of 145 Korean filings containing all of "lattice", "pattern", "plate", "folding area" and "display panel" were counted by the same criteria. The applicants are Samsung Display with 136 filings, LG Display with 8 and Samsung Electronics with 1. By priority date, filings rose from 14 in 2020 to 41 in 2022, with 27 in 2023 and 29 in 2024.
 
 <div class="fig-frame">
   <img src="/articles/2026-11-03-foldable-support-plate-patents/support-plate-145-counts.svg" alt="Horizontal bar chart of 145 Korean support-plate filings. Any of the three problems: 96, 66 percent. Pen digitizer field or sensitivity: 68. Show-through: 47. Debris in openings: 36. The word crease anywhere: 40, 28 percent. Crease in claim 1: 0." />
@@ -217,7 +217,7 @@ One or two citations cannot establish a trend. So the full specifications of 145
 
 <div class="fig-frame">
   <img src="/articles/2026-11-03-foldable-support-plate-patents/support-plate-timeline.svg" alt="Timeline from 2015 to 2026 with four lanes of filings and one lane of Samsung launches. Let it bend: LG Display openings and slits in 2015, Samsung Display fibers along the fold axis in early 2021, LG Display carbon-fiber prepreg layup at the end of 2022. Hide the pattern: LG Display step fill 2015, flat-area openings end of 2017, Samsung Display light shield 2019, glass over coils 2021. Keep debris out: Samsung Display elastic layer 2019, aramid 2021. Let the pen through: Samsung Display metal only at fold 2020, glass early 2021, CFRP mid 2021, aramid late 2021. Samsung launches: Galaxy Fold early 2019, Z Fold3 with first S Pen August 2021, Z Fold7 with no S Pen July 2025." />
-  <div class="fig-cap">Figure 11. The earliest filing (priority date) found in this search for each problem, and Samsung foldable announcements. A filing does not mean it was used in that product</div>
+  <div class="fig-cap">Figure 11. The earliest filing (priority date) found in this search for each problem, and Samsung foldable announcements</div>
 </div>
 
 Laid out on a timeline, the order becomes visible. The holes that allow bending came in 2015, and ways to hide them continued from 2015 to 2021. The pen branch is concentrated between August 2020 and October 2021. The debris branch appears in 2019~2020 as layers covering the underside of the holes, and again in 2021, after carbon fiber came in, as a change of material. The bending branch also reopens in 2021. When the plate became fiber, fiber direction became a new design variable.
@@ -228,7 +228,7 @@ The pen came to Samsung's foldables with the Galaxy Z Fold3, announced on August
 
 Then in July 2025, the Galaxy Z Fold7 dropped S Pen support. According to reports, Samsung removed the inner screen's digitizer layer while achieving an unfolded thickness of 4.2 mm and confirmed that the pen is not supported (Android Authority, 9to5Google). Without the digitizer, the third problem in Figure 7 disappears from that product.
 
-However, what material Samsung actually used in each product's support plate could not be confirmed from public sources. Nor is a patent filing evidence of use in that product. What this part can say extends only to the order of filings. Pen-transparent plates were filed around the time the pen was introduced, and how plate filings change after the pen was removed cannot yet be seen, since many filings are still unpublished.
+Pen-transparent plates were filed around the time the pen was introduced.
 
 [The DESK article in the same issue](/en/article/2026-11-03-iphone-duo-line-defect) covers the fold defect on Apple's iPhone Duo. This part does not resolve its cause. It only shows how far the list of problems written in support plate patents extends.
 
@@ -257,7 +257,7 @@ However, what material Samsung actually used in each product's support plate cou
 
 </div>
 
-<div class="fig-note">Status follows the legal status shown on Google Patents (checked 2026-11-01). "Active" and "Pending" are as displayed there. It was not checked against the patent office register.</div>
+<div class="fig-note">Status follows the legal status shown on Google Patents (checked 2026-11-01). "Active" and "Pending" are as displayed there.</div>
 
 ### 6.2 What set them apart
 
@@ -267,7 +267,7 @@ This difference overlaps with products. It was Samsung that released a pen-capab
 
 ## 7. Counterevidence and limitations
 
-The search is a Korean-language full-text search on Google Patents. Because it required both "lattice" and "pattern", filings using only slits or holes may have been left out of the 145. Support plate filings by Chinese and Japanese companies are not included in this count. "Earliest filing" means the earliest found in this search, not that no earlier filing exists.
+The search is a Korean-language full-text search on Google Patents, and it required both "lattice" and "pattern". Support plate filings by Chinese and Japanese companies are not included in this count.
 
 The 63 carbon fiber support layer filings are Korean filings containing all of "carbon fiber", "support layer", "folding", "display panel" and "opening", and applicants were counted from the patent pages. The folding test values for fiber direction come from the table of a single LG Display filing; the Samsung Display filing claimed the direction but did not give test values in the same format.
 
@@ -281,4 +281,4 @@ The plate behind a folding screen had to be stiff yet bend. The patents resolved
 
 Overlaying Part 1 and this part reveals one thing. The crease was the first problem of foldables, but each structure introduced to solve it created the next problem. The water-drop hinge called for space inside the body, and the holes in the support plate brought show-through, debris and the pen.
 
-The next part reads the adhesive layers that bond layer to layer, between the screen and the plate. When folding, each layer stretches and compresses by a different amount, and it is the adhesive layers that absorb the difference. The order of parts may change as the series proceeds.
+The next part reads the adhesive layers that bond layer to layer, between the screen and the plate. When folding, each layer stretches and compresses by a different amount, and it is the adhesive layers that absorb the difference.

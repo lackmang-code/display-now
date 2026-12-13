@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="IBM Plex Sans, Arial, sans-serif">
+<rect width="100%" height="100%" fill="#fbfaf7"/>
+<text x="20" y="30" font-size="17" font-weight="700" fill="#1d1b17">Manufacturing cost of a 15.5-inch QHD monitor OLED panel (USD)</text>
+<text x="20" y="80" font-size="15" fill="#1d1b17">Samsung Display Gen 8.7 Oxide</text>
+<rect x="250" y="60" width="378" height="16" fill="#8f8a80" opacity="0.45"/>
+<text x="634" y="73" font-size="14" fill="#1d1b17">$246</text>
+<rect x="250" y="79" width="360" height="16" fill="#8f8a80"/>
+<text x="616" y="92" font-size="14" fill="#1d1b17">$234</text>
+<text x="20" y="136" font-size="15" fill="#1d1b17">LG Display Gen 8.5 Oxide/FLiPP</text>
+<rect x="250" y="116" width="309" height="16" fill="#6a3d8a" opacity="0.45"/>
+<text x="565" y="129" font-size="14" fill="#1d1b17">$201</text>
+<rect x="250" y="135" width="294" height="16" fill="#6a3d8a"/>
+<text x="550" y="148" font-size="14" fill="#1d1b17">$191</text>
+<text x="20" y="192" font-size="15" fill="#1d1b17">Visionox Gen 8.7 LTPO/ViP</text>
+<rect x="250" y="172" width="263" height="16" fill="#8f8a80" opacity="0.45"/>
+<text x="519" y="185" font-size="14" fill="#1d1b17">$171</text>
+<rect x="250" y="191" width="234" height="16" fill="#8f8a80"/>
+<text x="490" y="204" font-size="14" fill="#1d1b17">$152</text>
+<text x="20" y="248" font-size="15" fill="#1d1b17">BOE Gen 8.7 LTPO</text>
+<rect x="250" y="228" width="258" height="16" fill="#8f8a80" opacity="0.45"/>
+<text x="514" y="241" font-size="14" fill="#1d1b17">$168</text>
+<rect x="250" y="247" width="242" height="16" fill="#8f8a80"/>
+<text x="498" y="260" font-size="14" fill="#1d1b17">$157</text>
+<text x="20" y="304" font-size="15" fill="#1d1b17">CSOT Gen 8.7 Oxide/IJP</text>
+<rect x="250" y="284" width="237" height="16" fill="#8f8a80" opacity="0.45"/>
+<text x="493" y="297" font-size="14" fill="#1d1b17">$154</text>
+<rect x="250" y="303" width="212" height="16" fill="#8f8a80"/>
+<text x="468" y="316" font-size="14" fill="#1d1b17">$138</text>
+<rect x="20" y="344" width="14" height="14" fill="#8f8a80" opacity="0.45"/><text x="40" y="356" font-size="14" fill="#1d1b17">2028</text>
+<rect x="100" y="344" width="14" height="14" fill="#8f8a80"/><text x="120" y="356" font-size="14" fill="#1d1b17">2030</text>
+<text x="200" y="356" font-size="14" fill="#5a564e">Source: Counterpoint Research (2026-12-10). Approximate values.</text>
+</svg>

@@ -120,8 +120,6 @@ sources:
 
 </div>
 
-<div class="fig-note">편 순서는 잠정이다. 테커의 커버윈도 연재와 같은 기술을 다루는 편은 그 편에서 두 주 이상 띄워 싣고 서로 연결한다.</div>
-
 ### 1.2 같은 틀로 읽는다
 
 축마다 세 가지를 같은 순서로 본다. **누가 처음 적었나**(가장 이른 출원), **누가 이어받았나**(출원인의 교대), **지금 무엇을 청구하나**다. 그리고 하나를 더 본다. 그 특허가 실제 제품으로 이어졌는지, 아니면 권리로만 남았는지다. 표마다 「권리」 열을 두고, 회사가 제품이나 공시로 밝힌 것이 있으면 함께 적는다.
@@ -144,7 +142,7 @@ sources:
 
 <div class="fig-frame">
   <img src="/articles/2026-10-27-foldable-waterdrop-hinge-patents/fold-u-vs-waterdrop.svg" alt="Side views of two folded phones with the screen bent at R = 3 mm. Left, U-fold: the screen makes a half circle and the two body halves stay 2R = 6 mm apart. Right, water-drop: the two halves close flat with the screen between them and the bent part forms a loop inside a hinge housing. Below, bars show the same 0.83 percent surface strain for a 50 micrometre layer in both, with closing gap 6 mm for the U-fold and about 0 for the water-drop." />
-  <div class="fig-cap">그림 1. 같은 굽힘 반경(3 mm)에서 두 가지로 닫기. U자는 굽힘과 틈이 같은 원이라 틈이 2R로 남는다. 물방울은 굽는 고리를 힌지 덮개 안에 넣고 두 쪽을 붙여 닫는다. 아래 막대는 50 μm 층 바깥면의 변형률로, 두 방식이 같다. 얇은 층 하나의 근사값이며 파손 기준이 아니다</div>
+  <div class="fig-cap">그림 1. 같은 굽힘 반경(3 mm)에서 두 가지로 닫기. U자는 굽힘과 틈이 같은 원이라 틈이 2R로 남는다. 물방울은 굽는 고리를 힌지 덮개 안에 넣고 두 쪽을 붙여 닫는다. 아래 막대는 50 μm 층 바깥면의 변형률로, 두 방식이 같다. 얇은 층 하나의 근사값이다</div>
 </div>
 
 삼성의 첫 폴더블인 갤럭시 폴드(2019년 2월 20일 발표)는 접으면 두 쪽이 완전히 붙지 않고 틈이 남는 방식이었다. 삼성은 그 틈이 접힌 화면 두 쪽이 서로 긁히지 않게 하려는 것이라고 설명했고(발표 보도), 분해 업체 iFixit은 그 틈으로 먼지가 들어갈 수 있다고 비판했다.
@@ -179,7 +177,7 @@ U자에서 반지름을 3 mm에서 6 mm로 늘리면 변형률은 절반이 되�
 
 <div class="fig-frame">
   <img src="/articles/2026-10-27-foldable-waterdrop-hinge-patents/waterdrop-filing-vs-product.svg" alt="Timeline 2013 to 2024 with five rows. Each row has an open circle at the company's earliest water-drop filing found and a filled diamond at its first product with a water-drop-type fold. Samsung: filing 2014 and 2015, product Z Fold5 and Flip5 in 2023, about nine years later. Motorola: filing 2018-09, Razr 2019, 1.2 years. Huawei: filing 2018-08, Mate X2 2021, 2.5 years. OPPO: filing 2019-10, Find N 2021, 2.1 years. Honor: filing 2021-01, Magic V 2022, 1.0 year." />
-  <div class="fig-cap">그림 2. 회사별로 물방울 구조를 적은 가장 이른 출원(빈 원, 우선일)과 그 구조의 첫 제품(마름모, 발표일). 출원은 이 편의 검색(물방울·teardrop·水滴)에서 찾은 가장 이른 것이며, 그 특허가 해당 제품에 쓰였다는 근거는 아니다</div>
+  <div class="fig-cap">그림 2. 회사별로 물방울 구조를 적은 가장 이른 출원(빈 원, 우선일)과 그 구조의 첫 제품(마름모, 발표일)</div>
 </div>
 
 제품의 순서는 출원의 순서와 반대였다.
@@ -204,7 +202,7 @@ U자에서 반지름을 3 mm에서 6 mm로 늘리면 변형률은 절반이 되�
 
 </div>
 
-삼성이 왜 늦었는지는 공개 자료로 알 수 없다. 2023년 초 보도는 삼성이 이 구조를 오래전에 특허로 냈으면서도 쓰지 않았다고 전하며, 방수 등급을 지키기 위해서였을 수 있다고 추측했다. 회사가 밝힌 이유는 찾지 못했다.
+2023년 초 보도는 삼성이 이 구조를 오래전에 특허로 냈으면서도 쓰지 않았다고 전하며, 방수 등급을 지키기 위해서였을 수 있다고 추측했다.
 
 ## 5. 주름은 청구항에 들어가지 않는다
 
@@ -236,7 +234,7 @@ U자에서 반지름을 3 mm에서 6 mm로 늘리면 변형률은 절반이 되�
 
 </div>
 
-<div class="fig-note">권리는 구글특허의 법적 상태 표시(2026-10-22 조회)를 옮겼다. 특허청 원부와 대조하지는 않았다.</div>
+<div class="fig-note">권리는 구글특허의 법적 상태 표시(2026-10-22 조회)를 옮겼다.</div>
 
 ### 6.2 무엇이 갈랐나
 
@@ -250,7 +248,7 @@ U자에서 반지름을 3 mm에서 6 mm로 늘리면 변형률은 절반이 되�
 
 ## 7. 반증 및 한계
 
-「가장 이른 출원」은 이 편의 검색 범위 안에서다. 구글특허 전문 검색에서 물방울(water drop·teardrop·水滴)이 걸린 출원을 우선일 순으로 훑었다. 중국 휴대폰 힌지가 다른 분류에 들어가 있거나 다른 말로 쓰였다면 더 이른 출원이 있을 수 있다. 실제로 「水滴」을 힌지 분류와 함께 넣은 검색은 결과가 없었고, 분류를 빼고 다시 찾았다.
+구글특허 전문 검색에서 물방울(water drop·teardrop·水滴)이 걸린 출원을 우선일 순으로 훑었다. 「水滴」을 힌지 분류와 함께 넣은 검색은 결과가 없어 분류를 빼고 다시 찾았다.
 
 출원과 제품을 같은 줄에 놓았지만, 표의 특허가 해당 제품에 쓰였다는 근거는 없다. 회사가 어느 특허를 어느 제품에 썼는지는 공개하지 않는다.
 

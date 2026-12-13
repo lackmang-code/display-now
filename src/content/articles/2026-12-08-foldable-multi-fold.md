@@ -93,7 +93,7 @@ sources:
 
 <div class="fig-frame">
   <img src="/articles/2026-12-08-foldable-multi-fold/multi-fold-zones.svg" alt="Two schematics of a panel with two folding areas. (a) Unfolded: NFA1, FA1, NFA2, FA2 and NFA3 in a row with the display surface on top; FA1 folds inward and FA2 folds outward. (b) Folded side view: at FA1 the display surface is inside the bend with a small radius R_in; at FA2 the display surface is outside the bend with a larger radius R_out; NFA3 faces the user." loading="lazy" />
-  <div class="fig-cap">그림 2. 폴딩 영역이 둘인 패널의 개념도. (a) 펼친 상태에서 비폴딩 영역(NFA1~NFA3)과 폴딩 영역(FA1, FA2)의 배치. (b) FA1을 인폴딩, FA2를 아웃폴딩으로 접은 측면. 주황 선이 표시면이고, 인폴딩 영역에서는 굽힘 안쪽, 아웃폴딩 영역에서는 굽힘 바깥쪽에 있다. 너비·곡률 반경·두께의 비율은 실제와 다르다</div>
+  <div class="fig-cap">그림 2. 폴딩 영역이 둘인 패널의 개념도. (a) 펼친 상태에서 비폴딩 영역(NFA1~NFA3)과 폴딩 영역(FA1, FA2)의 배치. (b) FA1을 인폴딩, FA2를 아웃폴딩으로 접은 측면. 주황 선이 표시면이고, 인폴딩 영역에서는 굽힘 안쪽, 아웃폴딩 영역에서는 굽힘 바깥쪽에 있다. 개념도다.</div>
 </div>
 
 ### 2.2 중립면과 인장·압축의 방향
@@ -104,7 +104,7 @@ sources:
 
 <div class="fig-frame">
   <img src="/articles/2026-12-08-foldable-multi-fold/neutral-plane.svg" alt="Two schematic cross-sections with the display surface on top. Left, in-folding area FA1: the band bends with its concave side up, the display side above the dashed neutral plane is in compression and the rear side is in tension; the electrode layer lies on the display side of the neutral plane. Right, out-folding area FA2: the band bends with its convex side up, the display side is in tension and the rear side is in compression; the electrode layer lies on the rear side of the neutral plane." loading="lazy" />
-  <div class="fig-cap">그림 3. 인폴딩 영역과 아웃폴딩 영역의 굽힘 응력 개념도. 두 단면 모두 표시면(주황)을 위에 그렸다. 점선은 중립면이다. 인폴딩 영역에서는 표시면 쪽이 압축, 아웃폴딩 영역에서는 표시면 쪽이 인장을 받는다. 초록 띠는 전극층을 영역마다 압축 쪽에 둔 배치다. 비율은 실제와 다르다</div>
+  <div class="fig-cap">그림 3. 인폴딩 영역과 아웃폴딩 영역의 굽힘 응력 개념도. 두 단면 모두 표시면(주황)을 위에 그렸다. 점선은 중립면이다. 인폴딩 영역에서는 표시면 쪽이 압축, 아웃폴딩 영역에서는 표시면 쪽이 인장을 받는다. 초록 띠는 전극층을 영역마다 압축 쪽에 둔 배치다.</div>
 </div>
 
 ### 2.3 인폴딩과 아웃폴딩의 곡률 반경
@@ -132,7 +132,7 @@ sources:
 
 <div class="fig-note">검색어는 3단 접기 「foldable · first folding area · second folding area · display panel」, 인폴딩과 아웃폴딩 「in-folding · out-folding · second folding area · radius of curvature · display」, 교차 「foldable · first folding area · second folding area · crossing · second direction · display panel」이다. 두 번째 검색의 13건은 첫 번째 검색의 22건과 겹친다. 한 폴딩 영역 안의 양방향 접기는 첫 번째 검색의 22건 가운데 소수다.</div>
 
-다중 접기 출원은 삼성디스플레이 출원이 가장 많고, 우선일은 2019~2021년 출원이 가장 많다. 내용은 세 갈래다. 한 폴딩 영역을 두 방향으로 접는 양방향 접기, 평행한 두 폴딩 영역의 3단 접기, 서로 교차하는 두 폴딩 영역의 접기다. 3단 접기 출원은 두 폴딩 영역의 터치 전극, 디지타이저 전극, 지지판, 충격 흡수층, 커버 윈도우, 곡률 반경을 청구했다. 유형마다 세 가지를 짚는다. 이번 조사에서 그 원리를 청구항에 담은 우선일이 가장 앞선 선행 출원, 그 기술을 가장 자세히 적은 대표 특허, 그리고 제품 적용 여부는 확인되지 않았지만 원리가 새로운 주목할 특허다.
+다중 접기 출원은 삼성디스플레이 출원이 가장 많고, 우선일은 2019~2021년 출원이 가장 많다. 내용은 세 갈래다. 한 폴딩 영역을 두 방향으로 접는 양방향 접기, 평행한 두 폴딩 영역의 3단 접기, 서로 교차하는 두 폴딩 영역의 접기다. 3단 접기 출원은 두 폴딩 영역의 터치 전극, 디지타이저 전극, 지지판, 충격 흡수층, 커버 윈도우, 곡률 반경을 청구했다. 유형마다 세 가지를 짚는다. 이번 조사에서 그 원리를 청구항에 담은 우선일이 가장 앞선 선행 출원, 그 기술을 가장 자세히 적은 대표 특허, 그리고 원리가 새로운 주목할 특허다.
 
 ## 4. 한 폴딩 영역의 양방향 접기
 
@@ -220,7 +220,7 @@ sources:
 
 삼성디스플레이의 2021년 12월 출원(KR20230094203A, 심사 중)은 두 폴딩 영역의 곡률 반경을 청구항에 넣었다. 청구항 1은 제1 폴딩 영역을 제1 곡률반경으로 접고, 제2 폴딩 영역을 「상기 제1 곡률반경 보다 큰 제2 곡률반경」으로 접는다. 도 3b에서 제1 폴딩 영역(FA1)은 표시면이 안쪽에 오는 인폴딩으로 곡률 반경 R_IN, 제2 폴딩 영역(FA2)은 표시면이 바깥쪽에 오는 아웃폴딩으로 곡률 반경 R_OT를 갖는다.
 
-명세서는 실시예 값을 두 가지로 적었다. 「제1 곡률반경(RIN)은 약 2.5mm이고 제2 곡률반경(ROT)은 약 4.0mm일 수 있다」 다른 실시예는 「제1 곡률반경(RIN-a)은 약 1.5mm이고 제2 곡률반경(ROT)은 약 4.0mm일 수 있다」 아웃폴딩 곡률 반경이 인폴딩의 1.6~2.7배다. 2.3절에서 정리한 인장 쪽 표시면의 조건을 수치로 청구한 출원이다. 청구항에는 제1 비폴딩 영역 옆에 카메라 모듈과 구동 모듈을 둔 기능부도 함께 있다. 이번 표본에서 두 폴딩 영역의 곡률 반경 차이를 수치와 함께 청구한 출원은 이 출원뿐이었다. 제품 적용 여부는 특허로 확인되지 않는다.
+명세서는 실시예 값을 두 가지로 적었다. 「제1 곡률반경(RIN)은 약 2.5mm이고 제2 곡률반경(ROT)은 약 4.0mm일 수 있다」 다른 실시예는 「제1 곡률반경(RIN-a)은 약 1.5mm이고 제2 곡률반경(ROT)은 약 4.0mm일 수 있다」 아웃폴딩 곡률 반경이 인폴딩의 1.6~2.7배다. 2.3절에서 정리한 인장 쪽 표시면의 조건을 수치로 청구한 출원이다. 청구항에는 제1 비폴딩 영역 옆에 카메라 모듈과 구동 모듈을 둔 기능부도 함께 있다. 이번 표본에서 두 폴딩 영역의 곡률 반경 차이를 수치와 함께 청구한 출원은 이 출원뿐이었다.
 
 <div class="fig-frame">
   <img src="/articles/2026-12-08-foldable-multi-fold/kr20230094203a-radius.webp" alt="KR20230094203A FIG. 3B side view of the folded display part DSP: window WM, display module DM and lower part HAU fold inward at folding area FA1 around axis FX1 with radius R_IN and outward at folding area FA2 around axis FX2 with a larger radius R_OT; non-folding areas NFA1, NFA2 and NFA3, gap G_NF between NFA1 and NFA2, gap G_FP and upper and lower surfaces US and DS are marked." loading="lazy" />
@@ -284,13 +284,13 @@ sources:
 
 ## 8. 한계와 결론
 
-선행 출원은 특허 검색 결과로, 검색어 밖의 표현으로 쓴 출원이나 논문에 더 앞선 공개가 있을 수 있다. 3단 접기의 선행 출원(US20230200167A1)은 2014년 우선이지만 「두 번 접힘」은 2020년대의 미국 계속출원 청구항에 있고, 한국 패밀리는 단일 폴딩을 청구했다. 기기 단위로는 애플의 2011년 출원(KR20190033647A, 미국 패밀리 US8929085B2)이 하우징 셋을 두 폴딩축으로 접고 디스플레이를 세 하우징에 걸친 구조를 청구했다. 이 출원은 패널의 적층이 아니라 하우징과 접힘 감지를 청구했으므로 이번 편의 유형에서는 뺐다. 유형별 건수는 검색어마다 관련도순으로 읽은 표본의 값이라 전체 모집단의 건수가 아니다. 곡률 반경 출원(KR20230094203A)은 심사 중이다. 어떤 출원이 어떤 제품에 쓰였는지는 특허로 확인할 수 없다.
+3단 접기의 선행 출원(US20230200167A1)은 2014년 우선이지만 「두 번 접힘」은 2020년대의 미국 계속출원 청구항에 있고, 한국 패밀리는 단일 폴딩을 청구했다. 기기 단위로는 애플의 2011년 출원(KR20190033647A, 미국 패밀리 US8929085B2)이 하우징 셋을 두 폴딩축으로 접고 디스플레이를 세 하우징에 걸친 구조를 청구했다. 이 출원은 패널의 적층이 아니라 하우징과 접힘 감지를 청구했으므로 이번 편의 유형에서는 뺐다. 유형별 건수는 검색어마다 관련도순으로 읽은 표본의 값이다. 곡률 반경 출원(KR20230094203A)은 심사 중이다.
 
 제품 쪽 공개 사실을 덧붙인다(그림 10). 화웨이는 2024년 9월 세 면으로 접는 스마트폰 메이트 XT를 발표했고, 힌지 둘 가운데 하나는 안으로, 하나는 밖으로 접는다고 밝혔다. 5절에서 읽은, 인폴딩 영역과 아웃폴딩 영역을 함께 둔 3단 접기다. 삼성전자는 2025년 12월 한국에서 갤럭시 Z 트라이폴드를 출시했고, 메인 화면을 보호하는 인폴딩 설계라고 밝혔다. 두 폴딩 영역을 같은 방향으로 접는 3단 접기다. 이번 편의 3단 접기 출원은 2019~2021년 우선일이 가장 많다.
 
 <div class="fig-frame">
   <img src="/articles/2026-12-08-foldable-multi-fold/multi-fold-products.svg" alt="Fold directions of two tri-fold phones from the makers' public descriptions. (a) Galaxy Z TriFold (2025): both folds inward; folded, the display face is inside both bends; unfolded 10.0 in. (b) Huawei Mate XT (2024): one fold inward and one outward; folded, the display face is inside the first bend and outside the second; 6.4, 7.9 and 10.2 in screens." loading="lazy" />
-  <div class="fig-cap">그림 10. 세 면으로 접는 제품 두 가지의 접는 방향. 제조사가 밝힌 설명을 바탕으로 그린 개념도다. (a) 갤럭시 Z 트라이폴드는 두 폴딩 영역을 모두 안으로 접는다. (b) 화웨이 메이트 XT는 하나를 안으로, 하나를 밖으로 접는다. 주황 선이 표시면이다. 패널 길이·곡률 반경의 비율은 실제와 다르다</div>
+  <div class="fig-cap">그림 10. 세 면으로 접는 제품 두 가지의 접는 방향. 제조사가 밝힌 설명을 바탕으로 그린 개념도다. (a) 갤럭시 Z 트라이폴드는 두 폴딩 영역을 모두 안으로 접는다. (b) 화웨이 메이트 XT는 하나를 안으로, 하나를 밖으로 접는다. 주황 선이 표시면이다.</div>
 </div>
 
 화웨이는 두 폴딩 영역의 힌지도 다르게 만들었다고 밝혔다. 아웃폴딩 힌지는 일체형 링크 구조, 인폴딩 힌지는 내장형 슬라이드 레일 구조다(그림 11).
@@ -302,4 +302,4 @@ sources:
 
 다중 접기 패널의 두 폴딩 영역은 접는 방향이 다르면 같은 층에 반대 방향의 응력을 건다. 이번 조사에서 선행 출원은 양방향 접기 KR102471237B1(2015), 3단 접기 US20230200167A1(2014), 교차 축 접기 US11644864B2(2020)이고, 대표 특허는 KR102471237B1, KR102458892B1(2016), KR20220106888A(2021)이다. 3단 접기 특허는 터치 전극과 디지타이저 전극을 폴딩 영역마다 중립면 기준 압축 쪽에 두고, 아웃폴딩 영역의 곡률 반경을 인폴딩 영역보다 크게 청구했다.
 
-다음 편은 적층의 맨 위, 커버 윈도우를 읽는다. 편 순서는 연재 진행에 따라 바뀔 수 있다.
+다음 편은 적층의 맨 위, 커버 윈도우를 읽는다.

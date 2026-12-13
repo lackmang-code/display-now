@@ -167,7 +167,7 @@ An adhesive for a flat screen only had to hold the layers together. With multipl
 
 </div>
 
-<div class="fig-note">The table combines independent claims, dependent claims and preferred ranges from the specifications. Samples and measurement conditions differ between applications, so it does not mean that one material meets all six values.</div>
+<div class="fig-note">The table combines independent claims, dependent claims and preferred ranges from the specifications. Samples and measurement conditions differ from application to application for each value.</div>
 
 Requirements (1) and (2) are a pair. Lower the adhesive modulus on the right in the simulator above and the strain in the sheets falls, but the shear in the adhesive rises. In this model a 64 kPa adhesive sees more than 500 % shear at the edge of the fold. That is why Samsung Display measures stress relaxation at 300 % strain. Strain taken out of the sheets goes into the adhesive.
 
@@ -308,7 +308,7 @@ Second, divide across the plane. Dongwoo Fine-Chem's November 2021 application (
 
 <div class="fig-frame">
   <img src="/articles/2026-11-10-foldable-adhesive-low-temperature-modulus/adhesive-structures.webp" alt="Two 3D diagrams. Left: three exploded adhesive layers labelled soft, hard, soft, where soft layers relax stress and the hard layer pulls the stack back. Right: a mask with a central opening above an adhesive sheet, with ultraviolet arrows at 320 nanometres or shorter passing through to a central band that becomes softer than the two outer regions." loading="lazy" />
-  <div class="fig-cap">Figure 9. Two applications that used structure to split a contradiction one material could not resolve. (a) LG Chem KR20190098435A, (b) Dongwoo Fine-Chem KR20230063601A. Both are conceptual drawings, and the dimensional ratios of layers and bands are not to scale</div>
+  <div class="fig-cap">Figure 9. Two applications that used structure to split a contradiction one material could not resolve. (a) LG Chem KR20190098435A, (b) Dongwoo Fine-Chem KR20230063601A. Both are conceptual drawings</div>
 </div>
 
 Third, divide by speed. For a polymer, fast deformation is equivalent to low temperature. Mitsubishi Chemical's November 2019 application (KR20220103723A, withdrawn) says the adhesive sheet "needs to be soft at the folding speed (frequency)" and explains the low-temperature modulus through time-temperature superposition. Samsung Display's August 2021 application (KR20230020600A) pushes this axis toward impact. It measures the frequency in each layer during a pen drop test and claims a Tan δ of 1.7 to 2.5 at 30,000 to 100,000 Hz and 25 °C for the adhesive layer under the panel. At the slow folding speed of 1 Hz the layer must be soft, with a modulus at -25 °C of 0.3 MPa or less, while at the speed of a falling pen it must dissipate the impact as heat. Two speed requirements apply to the same layer.
@@ -338,7 +338,7 @@ Third, divide by speed. For a polymer, fast deformation is equivalent to low tem
 
 </div>
 
-<div class="fig-note">Status follows the legal status shown on Google Patents (checked 2026-11-09). "In force" corresponds to Active or Granted; "Pending" and "Withdrawn" are as shown there. It was not checked against the patent office register. The adhesive values combine independent and dependent claims and are not the scope of the rights as such.</div>
+<div class="fig-note">Status follows the legal status shown on Google Patents (checked 2026-11-09). "In force" corresponds to Active or Granted; "Pending" and "Withdrawn" are as shown there. The adhesive values combine independent and dependent claims.</div>
 
 ### 7.2 What set them apart
 
@@ -350,13 +350,13 @@ In time order it reads as four stages. In 2014 to 2015, low-temperature modulus 
 
 The search query includes "storage modulus." Applications that claim using some other metric instead of modulus lie outside the 100, so "40 versus 25" is a comparison within this sample. The 25 adhesion filings were counted by a text pattern in which adhesion or peel force appears close to a number in the claims, and should be read as an order of magnitude rather than an exact count. Of 45 filings with a sub-zero elastic condition, the 5 that gave only a value for a non-adhesive film or only a glass transition temperature were removed after reading the originals.
 
-Only Korean applications were examined. Japanese materials companies may have written more in their domestic or US filings. There were no 3M applications among these 100.
+Only Korean applications were examined. There were no 3M applications among these 100.
 
-The 42 neutral-plane filings catch only those that use the Korean term for "neutral plane." Filings that say neutral axis or neutral layer may be missing, and the statement that the first multiple-neutral-plane filing dates from 2017 holds only within this sample. Linking the 2017 shift to the 2019 fall in upper limits is the author's interpretation, not a causal claim made in the filings.
+The 42 neutral-plane filings are those that use the Korean term for "neutral plane."
 
-The comparisons in Sections 3.2 to 3.5 are among samples chosen by the applicants. Some of the applications cited in the table in Section 3.1 and in Section 3.5 have been rejected or withdrawn, so they should be read for technical content only. The explanations linking side-chain crystallization and chain-length distribution to high-temperature behavior are the author's interpretation based on general polymer knowledge; the patents mostly report only compositions and results.
+The comparisons in Sections 3.2 to 3.5 are among samples chosen by the applicants. Some of the applications cited in the table in Section 3.1 and in Section 3.5 have been rejected or withdrawn. The patents mostly report only compositions and results, and the explanations linking side-chain crystallization and chain-length distribution to high-temperature behavior are based on general polymer knowledge.
 
-Measurement conditions in Figure 7 differ between applications. Shear versus tension, frequency and sample thickness are not the same, so the values cannot be compared directly. The test results in the tables are for samples chosen by the applicants, and the properties of adhesive layers used in actual products are not public. Nor can patents tell which application went into which foldable.
+Measurement conditions in Figure 7 differ between applications. Shear versus tension, frequency and sample thickness are not the same, so the values cannot be compared directly. The test results in the tables are for samples chosen by the applicants, and the properties of adhesive layers used in actual products are not public.
 
 Figure 2 is a teaching model comparing the two extremes of free sliding and full bonding. Real adhesive layers lie between them, and the deformation of the adhesive itself is not included. For hysteresis and recovery data on adhesive layers, see [PEER's September 1 piece on OCA](/en/article/2026-09-01-isosorbide-oca-foldable).
 
@@ -366,4 +366,4 @@ A foldable's adhesive layer both bonds and separates. In 2017, applicants turned
 
 Lay Part 1's hinge, Part 2's support plate and this part's adhesive layer over one another and they have something in common. A foldable patent solves one folding motion, then the next claim records where that solution breaks under other conditions.
 
-The next part reads the panel itself beneath the adhesive layers: plastic substrates, thin-film transistors, wiring and pad bending. The order of parts may change as the series proceeds.
+The next part reads the panel itself beneath the adhesive layers: plastic substrates, thin-film transistors, wiring and pad bending.

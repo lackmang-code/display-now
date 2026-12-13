@@ -100,7 +100,7 @@ sources:
 
 <div class="fig-frame">
   <img src="/articles/2026-12-01-foldable-rear-components/rear-stack-render.webp" alt="Exploded view of nine thin sheets of a foldable display module, from top: protective film, ultra-thin glass (UTG), OLED panel, back film, support plate with a lattice band at the fold, digitizer split at the fold, EMI shielding split at the fold, heat-spreading sheet split at the fold, and one-piece cushion foam." loading="lazy" />
-  <div class="fig-cap">그림 1. 폴더블 디스플레이 모듈의 배면 부품 적층(S펜 디지타이저를 쓰는 세대 기준). 폴딩 영역에서 지지판은 격자로 뚫리고, 디지타이저·차폐층·방열 시트는 두 조각으로 나뉜다. 층 순서는 삼성전자 공개 단면, 분해 자료, Jang 외(2024)를 따랐다. 쿠션층과 방열 시트의 위아래 순서는 제품마다 다르고, 두께 비율과 색은 실제와 다르다. AI 생성 이미지에 편집부가 라벨을 넣었다</div>
+  <div class="fig-cap">그림 1. 폴더블 디스플레이 모듈의 배면 부품 적층(S펜 디지타이저를 쓰는 세대 기준). 폴딩 영역에서 지지판은 격자로 뚫리고, 디지타이저·차폐층·방열 시트는 두 조각으로 나뉜다. 층 순서는 삼성전자 공개 단면, 분해 자료, Jang 외(2024)를 따랐다. 쿠션층과 방열 시트의 위아래 순서는 제품마다 다르다. AI 생성 이미지에 편집부가 라벨을 넣었다</div>
 </div>
 
 폴더블에서 이 부품들이 문제가 되는 이유는 모두 패널과 함께 접혀야 하기 때문이다. 바(bar)형 휴대폰에서는 평평한 판 한 장이던 부품이 폴더블에서는 폴딩 영역(folding area)을 지날 때마다 굽힘 변형을 받는다. 금속이나 그라파이트처럼 모듈러스가 높고 두꺼운 층일수록 그 변형이 크다. 삼성디스플레이의 2015년 출원(KR102276380B1)은 이 문제를 방열 시트로 적었다. 「가요성 표시 패널의 전면에 방열 시트를 부착하게 되면, 접이식 표시 장치를 접었다 펼치는 동작을 반복하여 수행하는 경우에, 방열 시트의 접히는 부분이 부분적 또는 전체적으로 파손되는 문제가 발생한다.」
@@ -117,7 +117,7 @@ sources:
 
 <div class="fig-frame">
   <img src="/articles/2026-12-01-foldable-rear-components/rear-stack.svg" alt="Two schematics of the rear stack of an in-folding panel. (a) Unfolded: cover window, display panel and protection film are continuous; in the folding area the support plate has lattice openings, the digitizer is split into two parts, the shielding layer has slit openings, the cushion has a hole and the heat spreading sheet is absent. (b) Folded: window, panel and film bend as one piece, the support plate and shielding layer bend through their openings, the digitizer parts end before the bend, and the cushion and heat spreading sheet are absent in the bend." loading="lazy" />
-  <div class="fig-cap">그림 2. 인폴딩 패널의 배면 적층 개념도. (a) 펼친 단면에서 커버 윈도우·패널·보호 필름은 이어지고, 폴딩 영역에서 지지판은 격자 개구, 디지타이저는 두 부분으로 분리, 차폐층은 슬릿 개구, 쿠션은 쿠션홀, 방열 시트는 빈 구간이다. (b) 접힌 단면에서 개구가 있는 층은 굽힘부를 따라 굽고, 분리하거나 비운 층은 굽힘부 앞에서 끝난다. 층의 순서와 두께의 비율은 실제와 다르며 제품마다 다르다</div>
+  <div class="fig-cap">그림 2. 인폴딩 패널의 배면 적층 개념도. (a) 펼친 단면에서 커버 윈도우·패널·보호 필름은 이어지고, 폴딩 영역에서 지지판은 격자 개구, 디지타이저는 두 부분으로 분리, 차폐층은 슬릿 개구, 쿠션은 쿠션홀, 방열 시트는 빈 구간이다. (b) 접힌 단면에서 개구가 있는 층은 굽힘부를 따라 굽고, 분리하거나 비운 층은 굽힘부 앞에서 끝난다. 층의 순서는 제품마다 다르다</div>
 </div>
 
 ### 2.2 디지타이저의 전자기 공명 펜 입력
@@ -157,9 +157,9 @@ sources:
 
 </div>
 
-<div class="fig-note">검색어는 디지타이저 「foldable · digitizer · folding area · coil」, 방열 「foldable · folding area · graphite · heat dissipation」, 쿠션 「foldable · folding area · cushion layer · display panel」, 차폐 「foldable · folding area · shielding layer · digitizer · magnetic」이다. 검색어마다 결과의 관련도 순서가 달라 부품 사이의 건수는 같은 기준의 비교가 아니다.</div>
+<div class="fig-note">검색어는 디지타이저 「foldable · digitizer · folding area · coil」, 방열 「foldable · folding area · graphite · heat dissipation」, 쿠션 「foldable · folding area · cushion layer · display panel」, 차폐 「foldable · folding area · shielding layer · digitizer · magnetic」이다.</div>
 
-출원인 분포는 부품마다 다르다. 디지타이저·쿠션·차폐는 삼성디스플레이 출원이 대부분이고, 층의 형상과 개구를 청구한다. 방열은 세트 회사인 삼성전자 출원이 가장 많고, 패널 아래의 층보다 힌지와 하우징을 지나는 열 경로를 청구한 출원이 섞여 있다. 유형마다 세 가지를 짚는다. 이번 조사에서 그 원리를 청구항에 담은 우선일이 가장 앞선 선행 출원, 그 기술을 가장 자세히 적은 대표 특허, 그리고 제품 적용 여부는 확인되지 않았지만 원리가 새로운 주목할 특허다.
+출원인 분포는 부품마다 다르다. 디지타이저·쿠션·차폐는 삼성디스플레이 출원이 대부분이고, 층의 형상과 개구를 청구한다. 방열은 세트 회사인 삼성전자 출원이 가장 많고, 패널 아래의 층보다 힌지와 하우징을 지나는 열 경로를 청구한 출원이 섞여 있다. 유형마다 세 가지를 짚는다. 이번 조사에서 그 원리를 청구항에 담은 우선일이 가장 앞선 선행 출원, 그 기술을 가장 자세히 적은 대표 특허, 그리고 원리가 새로운 주목할 특허다.
 
 ## 4. 방열 시트의 폴딩 영역 처리
 
@@ -202,7 +202,7 @@ sources:
 
 삼성전자의 2019년 출원(KR102808639B1, 등록)은 패널 아래의 층이 아니라 힌지를 지나는 열 경로를 청구했다. 배경은 열원의 비대칭이다. 「상기 고온의 열이 상기 제1, 2 하우징 구조 중 하나의 하우징에 집중되어 머무르면, 전자 장치의 성능을 저하시킬 수 있다.」
 
-청구항 1에서 두 하우징에는 각각 열전달 부재가 있고, 힌지 공간의 두 체결 부재는 펼친 상태에서 맞물려 두 열전달 부재를 서로 눌러 접촉시킨다. 접힌 상태에서는 떨어진다. 「상기 접힌 상태(folded status)에서 상기 제1 열전달 부재 및 상기 제2 열전달 부재는 서로 분리되도록 구성된 전자 장치.」 열 경로를 폴딩 상태에 따라 잇고 끊는 구조로, 방열 시트가 폴딩 영역에서 굽지 않아도 펼친 상태에서는 열이 반대쪽 하우징으로 간다. 이번 표본에서 이 원리를 청구한 후속 출원은 찾지 못했다. 제품 적용 여부는 특허로 확인되지 않는다.
+청구항 1에서 두 하우징에는 각각 열전달 부재가 있고, 힌지 공간의 두 체결 부재는 펼친 상태에서 맞물려 두 열전달 부재를 서로 눌러 접촉시킨다. 접힌 상태에서는 떨어진다. 「상기 접힌 상태(folded status)에서 상기 제1 열전달 부재 및 상기 제2 열전달 부재는 서로 분리되도록 구성된 전자 장치.」 열 경로를 폴딩 상태에 따라 잇고 끊는 구조로, 방열 시트가 폴딩 영역에서 굽지 않아도 펼친 상태에서는 열이 반대쪽 하우징으로 간다. 이번 표본에서 이 원리를 청구한 후속 출원은 찾지 못했다.
 
 <div class="fig-frame">
   <img src="/articles/2026-12-01-foldable-rear-components/kr102808639b1-hinge-heat.webp" alt="KR102808639B1 FIG. 5B cross-section of the foldable device in the unfolded state: first heat transfer structure 580 in one housing and second heat transfer structure 590 in the other, fastening members 501 and 502 in the hinge space under hinge cover 565, arrows A1 and A2 showing heat moving from the element through the transfer structures across the hinge; enlarged circles show the layered transfer members." loading="lazy" />
@@ -266,7 +266,7 @@ sources:
 
 삼성디스플레이의 2019년 10월 출원(KR20210041664A, 구글특허 법적 상태 Ceased)은 쿠션층의 폴딩 영역에 홈을 냈다. 청구항 1은 「상기 쿠션층에는 상기 폴딩 영역에 중첩하고, 상기 제1 방향과 교차하는 제2 방향으로 연장된 적어도 하나의 홈이 정의되는 표시 장치.」 배경은 폴딩 영역의 변형이다. 「폴딩 표시 장치에서, 폴딩 영역의 변형 및 폴딩 영역의 소자들의 손상과 같은 기존에 예측하지 못한 문제들이 발생하여」.
 
-원리가 새로운 것은 실시예다. 같은 구조의 시험 모듈을 여러 번 접었다 편 뒤 생긴 변형을 재고, 쿠션층 윗면을 그 반대 형상으로 만든다. 「상기 폴딩 영역에 중첩하는 상기 쿠션층의 상면은, 상기 표시 모듈과 동일한 구조를 갖고 복수회 폴딩 및 언폴딩된 테스트 표시 모듈의 폴딩 영역의 변형 형상과 반대 형상을 갖는다.」 반복 접힘으로 생길 패널의 변형을 쿠션 형상으로 미리 상쇄하는 방식이다. 이번 표본에서 이 원리를 청구한 후속 출원은 찾지 못했다. 제품 적용 여부는 특허로 확인되지 않는다.
+원리가 새로운 것은 실시예다. 같은 구조의 시험 모듈을 여러 번 접었다 편 뒤 생긴 변형을 재고, 쿠션층 윗면을 그 반대 형상으로 만든다. 「상기 폴딩 영역에 중첩하는 상기 쿠션층의 상면은, 상기 표시 모듈과 동일한 구조를 갖고 복수회 폴딩 및 언폴딩된 테스트 표시 모듈의 폴딩 영역의 변형 형상과 반대 형상을 갖는다.」 반복 접힘으로 생길 패널의 변형을 쿠션 형상으로 미리 상쇄하는 방식이다. 이번 표본에서 이 원리를 청구한 후속 출원은 찾지 못했다.
 
 <div class="fig-frame">
   <img src="/articles/2026-12-01-foldable-rear-components/kr20210041664a-cushion-groove.webp" alt="KR20210041664A FIG. 11 side view after repeated folding: display module DM over cushion layer CSL over support SP split into SP1 and SP2 at the folding area FA; grooves G1 and G2 in the cushion layer and the corresponding deformation G' of the display module in the folding area." loading="lazy" style="max-width:600px;margin:0 auto" />
@@ -335,7 +335,7 @@ sources:
 
 삼성디스플레이의 2022년 1월 출원(KR20230111663A, 심사 중)은 디지타이저 기판 자체를 바꿨다. 청구항 1은 기판의 폴딩부에 복수의 개구부를 내고 「상기 기판은 강화 섬유를 포함하는 전자 장치」로 한정했다. 고분자 매트릭스 안에 서로 교차하는 두 방향의 강화 섬유를 넣고, 그런 서브 기판을 여러 장 쌓는다. 기판은 폴딩부와 그 양쪽의 제1·제2 지지부로 나뉜다.
 
-개구 크기에는 위아래 조건이 있다. 개구 하나의 길이는 0.05~0.2 mm이고, 위쪽 한계의 이유는 비침이다. 「제1 길이(WT1)가 0.2 mm 초과인 경우 복수의 개구부들(OP)에 의한 격자 패턴이 외부에서 시인되는 문제가 발생할 수 있다.」 [2편](/article/2026-11-03-foldable-support-plate-patents)에서 본 지지판 격자의 0.2 mm 비침 조건과 같은 값이다. 이 출원은 심사 중이며 제품 적용 여부는 특허로 확인되지 않는다.
+개구 크기에는 위아래 조건이 있다. 개구 하나의 길이는 0.05~0.2 mm이고, 위쪽 한계의 이유는 비침이다. 「제1 길이(WT1)가 0.2 mm 초과인 경우 복수의 개구부들(OP)에 의한 격자 패턴이 외부에서 시인되는 문제가 발생할 수 있다.」 [2편](/article/2026-11-03-foldable-support-plate-patents)에서 본 지지판 격자의 0.2 mm 비침 조건과 같은 값이다. 이 출원은 심사 중이다.
 
 ## 7. 차폐층의 폴딩 영역 처리
 
@@ -413,15 +413,15 @@ sources:
 
 ## 9. 한계와 결론
 
-선행 출원은 특허 검색 결과로, 검색어 밖의 표현으로 쓴 출원이나 논문에 더 앞선 공개가 있을 수 있다. 부품별 건수는 검색어마다 관련도 상위 100건을 읽은 값이라 전체 모집단의 건수가 아니고, 부품끼리 같은 기준으로 비교할 수 없다. 방열 시트의 재료와 열전도도는 2015년 출원의 실시예 값이고, 쿠션층과 디지타이저의 두께를 수치로 적은 출원은 이번 검색에서 찾지 못했다. 쿠션 주목할 특허(KR20210041664A)는 구글특허 법적 상태가 Ceased이고, 디지타이저 주목할 특허(KR20230111663A)는 심사 중이다. 어떤 출원이 어떤 제품에 쓰였는지는 특허로 확인할 수 없다.
+부품별 건수는 검색어마다 관련도 상위 100건을 읽은 값이다. 방열 시트의 재료와 열전도도는 2015년 출원의 실시예 값이고, 쿠션층과 디지타이저의 두께를 수치로 적은 출원은 이번 검색에서 찾지 못했다. 쿠션 주목할 특허(KR20210041664A)는 구글특허 법적 상태가 Ceased이고, 디지타이저 주목할 특허(KR20230111663A)는 심사 중이다.
 
 제품 쪽 공개 사실을 덧붙인다(그림 12). 삼성전자는 2021년 갤럭시 Z 폴드3에서 폴더블 화면의 S펜 입력을 지원했다. 삼성디스플레이 개발자는 이때 디지타이저가 작동하도록 화면 아래 지지판을 금속에서 탄소섬유로 바꿨다고 설명했다. 2025년 갤럭시 Z 폴드7에서는 디지타이저 층을 빼고 지지판을 티타늄 플레이트로 바꿨고, 2026년 폴드8에서는 패널 바로 아래의 고분자 필름을 티타늄 합금 필름으로 바꿨다. 이번 편의 디지타이저 출원은 2019~2023년 우선일이 가장 많다.
 
 <div class="fig-frame">
   <img src="/articles/2026-12-01-foldable-rear-components/fold-generations.svg" alt="Layers under the inner display panel of Galaxy Z Fold by generation, from public sources. Fold3 to Fold6 (2021 to 2024): UTG, OLED panel, carbon fiber support plate, S Pen digitizer; the metal plate was replaced for the digitizer. Fold7 (2025): thicker UTG, OLED panel, titanium plate with lattice openings in the folding area; digitizer layer removed. Fold8 (2026): UTG, OLED panel, titanium alloy film, perforated titanium plate." loading="lazy" />
-  <div class="fig-cap">그림 12. 갤럭시 Z 폴드 메인 화면 아래 층의 세대별 구성. 삼성전자·삼성디스플레이의 공개 자료와 분해 보고에 이름이 나온 층만 그렸다. 흰 개구는 폴딩 영역이다. 점착층·쿠션·방열 시트는 공개 자료에 없어 생략했고, 두께 비율은 실제와 다르다</div>
+  <div class="fig-cap">그림 12. 갤럭시 Z 폴드 메인 화면 아래 층의 세대별 구성. 삼성전자·삼성디스플레이의 공개 자료와 분해 보고에 이름이 나온 층만 그렸다. 흰 개구는 폴딩 영역이다. 점착층·쿠션·방열 시트는 공개 자료에 없어 생략했다.</div>
 </div>
 
 배면 부품은 패널과 함께 접히는 층이다. 이번 조사에서 선행 출원은 방열 시트 KR102276380B1(2015), 쿠션층 KR102836912B1(2019), 디지타이저 KR102639547B1(2019), 차폐층 KR102577249B1(2019)이고, 대표 특허는 KR102276380B1, KR20220030512A(2020), KR102880679B1(2020), KR102866077B1(2020)이다. 네 부품의 특허는 폴딩 영역을 비우고, 부품을 나누고, 폴딩 영역에만 개구를 냈다. 개구의 폭은 접힘 응력과 비침 사이에서 정해졌고, 빈 구간의 기능은 보상 영역과 구동, 힌지를 지나는 경로로 되찾았다.
 
-다음 편은 폴딩 영역이 둘인 패널, 다중 접기를 읽는다. 편 순서는 연재 진행에 따라 바뀔 수 있다.
+다음 편은 폴딩 영역이 둘인 패널, 다중 접기를 읽는다.

@@ -35,7 +35,7 @@ This device was not converted. It actually ran for 1,350 hours from an initial l
   <figcaption>Figure 1. Device structure and performance. In (e), the driving voltage at 1,000 candelas per square meter splits into 2.6 volts and 2.1 volts. The vertical dashed line in (h) marks 1,350 hours. <span class="src">Nature Communications (2026) Fig. 1, CC BY 4.0</span></figcaption>
 </figure>
 
-## Driving voltage pushed below the bandgap
+## Driving voltage lowered by a fluorinated SAM
 
 The tool is a fluorinated self-assembled monolayer. Its formal name is F-2PACz, a phosphonic acid with fluorine attached at the 3 and 6 positions of the carbazole core. It was inserted between nickel oxide and the polymer hole transport layer (PF8Cz).
 
@@ -50,7 +50,7 @@ With the barrier gone, charge injection became nearly ohmic. The current density
 
 In numbers, 2.6 volts became 2.1 volts at 1,000 candelas per square meter. At 1 candela per square meter the figure is 1.8 volts.
 
-## Why 2.1 volts matters
+## Suppressing ion migration at a voltage below the bandgap
 
 Expressed as a voltage, the bandgap of the perovskite is around 2.3 volts. A drive of 2.1 volts sits below that.
 
@@ -72,7 +72,7 @@ The second is the actual position of the ions. Time-of-flight secondary ion mass
   <figcaption>Figure 4. Aging mechanism. The voltage of the control device rises quickly during operation, while that of the F-2PACz device barely changes. Panels (g, h) show the depth profiles of cesium and formamidinium. <span class="src">Nature Communications (2026) Fig. 4, CC BY 4.0</span></figcaption>
 </figure>
 
-## Total light emitted over the lifetime
+## Integrated photon count over T50
 
 The paper counts one more quantity separately: the total number of photons a device emits up to T50.
 

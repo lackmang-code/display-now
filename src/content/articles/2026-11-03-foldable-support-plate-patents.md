@@ -94,7 +94,7 @@ sources:
 
 <div class="fig-frame">
   <img src="/articles/2026-11-03-foldable-support-plate-patents/solid-plate-strain.svg" alt="Left, a grey metal plate bent into a U at radius R, with the outer face marked red as stretching and the inner face blue as compressing. Right, a log-scale graph of surface strain against plate thickness from 0 to 150 micrometres for bend radii 1.5, 3 and 5 mm. Two grey dashed lines mark the yield strain of annealed 304 stainless steel, about 0.11 percent, and full-hard 301, about 0.5 percent. Most of each curve lies above both lines." />
-  <div class="fig-cap">그림 2. 통판 금속을 굽히면 바깥면이 얼마나 늘어나나. 오른쪽은 판 두께에 따른 바깥면 변형률(얇은 판 하나의 근사, t / 2R)이고, 회색 점선은 스테인리스강의 항복 변형률(ASTM A240 304 최소 항복강도 205 MPa, ASTM A666 301 풀하드 965 MPa를 탄성률 193 GPa로 나눈 값)이다. 점선 위에서는 판이 펴져도 굽은 모양이 남는다. 실측한 판이 아니다</div>
+  <div class="fig-cap">그림 2. 통판 금속을 굽히면 바깥면이 얼마나 늘어나나. 오른쪽은 판 두께에 따른 바깥면 변형률(얇은 판 하나의 근사, t / 2R)이고, 회색 점선은 스테인리스강의 항복 변형률(ASTM A240 304 최소 항복강도 205 MPa, ASTM A666 301 풀하드 965 MPa를 탄성률 193 GPa로 나눈 값)이다. 점선 위에서는 판이 펴져도 굽은 모양이 남는다.</div>
 </div>
 
 특허가 찾은 답은 판의 접히는 띠에만 구멍을 내는 것이었다. 접히지 않는 부분은 통판으로 두고, 접히는 띠에는 접는 선을 따라 길쭉한 구멍을 엇갈려 뚫는다. 구멍 사이에 남은 가는 다리들이 비틀리고 휘면서 판 전체가 부드럽게 굽는다. 다리는 가늘다. 앞의 2020년 출원 실시예에서 구멍은 길이 5.35 mm, 폭 0.15 mm이고, 구멍과 구멍 사이 다리는 0.10 mm, 구멍 끝의 다리는 0.20 mm다. **구멍이 남은 금속보다 넓다.** 폭 8.65~9.65 mm의 격자 띠에 구멍 줄이 서른여섯 줄쯤 들어간다. 삼성디스플레이의 2019년 출원(KR102671010B1)은 그 효과를, 구멍 모양 덕에 지지 부재가 깊이 방향이 아니라 길이 방향으로 변형된다고 적었다(요지). 화면을 아래로 꺼뜨리지 않고 옆으로 늘어나 접힘을 받는다는 뜻이다.
@@ -202,7 +202,7 @@ LG디스플레이는 2022년 12월 출원(KR20240106353A)에서 같은 답을 �
 
 ### 4.1 주름보다 구멍이 남긴 문제
 
-한두 건의 인용으로는 흐름을 말할 수 없다. 그래서 「격자」「패턴」「플레이트」「폴딩 영역」「표시 패널」을 모두 담은 한국 출원 145건의 명세서 전문을 같은 기준으로 셌다. 출원인은 삼성디스플레이 136건, LG디스플레이 8건, 삼성전자 1건이다. 우선일은 2020년 14건에서 2022년 41건으로 늘었고, 2023년 27건, 2024년 29건이다.
+「격자」「패턴」「플레이트」「폴딩 영역」「표시 패널」을 모두 담은 한국 출원 145건의 명세서 전문을 같은 기준으로 셌다. 출원인은 삼성디스플레이 136건, LG디스플레이 8건, 삼성전자 1건이다. 우선일은 2020년 14건에서 2022년 41건으로 늘었고, 2023년 27건, 2024년 29건이다.
 
 <div class="fig-frame">
   <img src="/articles/2026-11-03-foldable-support-plate-patents/support-plate-145-counts.svg" alt="Horizontal bar chart of 145 Korean support-plate filings. Any of the three problems: 96, 66 percent. Pen digitizer field or sensitivity: 68. Show-through: 47. Debris in openings: 36. The word crease anywhere: 40, 28 percent. Crease in claim 1: 0." />
@@ -215,7 +215,7 @@ LG디스플레이는 2022년 12월 출원(KR20240106353A)에서 같은 답을 �
 
 <div class="fig-frame">
   <img src="/articles/2026-11-03-foldable-support-plate-patents/support-plate-timeline.svg" alt="Timeline from 2015 to 2026 with four lanes of filings and one lane of Samsung launches. Let it bend: LG Display openings and slits in 2015, Samsung Display fibers along the fold axis in early 2021, LG Display carbon-fiber prepreg layup at the end of 2022. Hide the pattern: LG Display step fill 2015, flat-area openings end of 2017, Samsung Display light shield 2019, glass over coils 2021. Keep debris out: Samsung Display elastic layer 2019, aramid 2021. Let the pen through: Samsung Display metal only at fold 2020, glass early 2021, CFRP mid 2021, aramid late 2021. Samsung launches: Galaxy Fold early 2019, Z Fold3 with first S Pen August 2021, Z Fold7 with no S Pen July 2025." />
-  <div class="fig-cap">그림 11. 문제별로 이번 검색에서 찾은 가장 이른 출원(우선일)과 삼성 폴더블 발표. 출원이 곧 그 제품에 쓰였다는 뜻은 아니다</div>
+  <div class="fig-cap">그림 11. 문제별로 이번 검색에서 찾은 가장 이른 출원(우선일)과 삼성 폴더블 발표</div>
 </div>
 
 연표로 놓으면 순서가 보인다. 휘게 하는 구멍은 2015년에 나왔고, 감추는 방법은 2015년부터 2021년까지 이어졌다. 펜 갈래는 2020년 8월부터 2021년 10월 사이에 몰려 있다. 이물 갈래는 2019~2020년에 구멍 아래를 덮는 층으로 나오고, 탄소섬유가 들어온 뒤인 2021년에 재료를 바꾸는 방식으로 다시 나온다. 휘게 하는 갈래도 2021년에 다시 열린다. 판이 섬유로 바뀌자 섬유의 방향이 새 설계 변수가 됐다.
@@ -226,7 +226,7 @@ LG디스플레이는 2022년 12월 출원(KR20240106353A)에서 같은 답을 �
 
 그리고 2025년 7월, 갤럭시 Z 폴드7은 S펜 지원을 뺐다. 보도에 따르면 삼성은 펼친 두께 4.2 mm를 만들면서 안쪽 화면의 디지타이저층을 뺐고, 펜을 지원하지 않는다고 확인했다(Android Authority, 9to5Google). 디지타이저가 빠지면 그림 7의 세 번째 문제는 그 제품에서 사라진다.
 
-다만 삼성이 각 제품의 지지판에 실제로 어떤 재료를 썼는지는 공개 자료로 확인하지 못했다. 특허 출원이 그 제품에 쓰였다는 증거도 아니다. 이 편이 말할 수 있는 것은 출원의 순서까지다. 펜을 넣기 앞뒤로 펜이 통하는 판을 출원했고, 펜을 뺀 뒤 판 출원이 어떻게 바뀌는지는 아직 공개되지 않은 출원이 많아 볼 수 없다.
+펜을 넣기 앞뒤로 펜이 통하는 판을 출원했다.
 
 [같은 호의 데스크 기사](/article/2026-11-03-iphone-duo-line-defect)는 애플 아이폰 듀오의 접히는 부분 불량을 다룬다. 이 편은 그 원인을 풀지 않는다. 지지판 특허가 적은 문제 목록이 어디까지인지를 보여 줄 뿐이다.
 
@@ -255,7 +255,7 @@ LG디스플레이는 2022년 12월 출원(KR20240106353A)에서 같은 답을 �
 
 </div>
 
-<div class="fig-note">권리는 구글특허의 법적 상태 표시(2026-11-01 조회)를 옮겼다. 「유지」는 Active, 「심사 중」은 Pending이다. 특허청 원부와 대조하지는 않았다.</div>
+<div class="fig-note">권리는 구글특허의 법적 상태 표시(2026-11-01 조회)를 옮겼다. 「유지」는 Active, 「심사 중」은 Pending이다.</div>
 
 ### 6.2 무엇이 갈랐나
 
@@ -265,7 +265,7 @@ LG디스플레이는 2022년 12월 출원(KR20240106353A)에서 같은 답을 �
 
 ## 7. 반증 및 한계
 
-검색은 구글특허 한국어 전문 검색이다. 「격자」「패턴」을 함께 요구했으므로 슬릿이나 홀만 쓴 출원은 145건에서 빠졌을 수 있다. 중국·일본 회사의 지지판 출원은 이번 집계에 들어가지 않았다. 「가장 이른 출원」은 이번 검색에서 찾은 가장 이른 것이며, 더 이른 출원이 없다는 뜻이 아니다.
+검색은 구글특허 한국어 전문 검색이고, 「격자」「패턴」을 함께 요구했다. 중국·일본 회사의 지지판 출원은 이번 집계에 들어가지 않았다.
 
 탄소섬유 지지층 63건은 「탄소섬유」「지지층」「폴딩」「표시 패널」「개구」를 모두 담은 한국 출원이고, 출원인은 특허 페이지의 표시로 셌다. 섬유 방향의 접기 실험값은 LG디스플레이 출원 한 건의 표이며, 삼성디스플레이 출원은 방향을 청구했지만 같은 형식의 실험값을 적지는 않았다.
 
@@ -279,4 +279,4 @@ LG디스플레이는 2022년 12월 출원(KR20240106353A)에서 같은 답을 �
 
 1편과 이번 편을 겹쳐 보면 하나가 보인다. 주름은 폴더블의 첫 문제였지만, 주름을 풀려고 넣은 구조가 매번 다음 문제를 만들었다. 물방울 힌지는 몸체 안 공간을, 지지판의 구멍은 비침과 이물과 펜을 불렀다.
 
-다음 편은 화면과 판 사이, 층과 층을 붙이는 접착층을 읽는다. 접을 때 층마다 늘고 주는 양이 다르고, 그 차이를 받아 내는 것이 접착층이다. 편 순서는 연재 진행에 따라 바뀔 수 있다.
+다음 편은 화면과 판 사이, 층과 층을 붙이는 접착층을 읽는다. 접을 때 층마다 늘고 주는 양이 다르고, 그 차이를 받아 내는 것이 접착층이다.

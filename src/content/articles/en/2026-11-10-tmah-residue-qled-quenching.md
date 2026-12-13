@@ -94,7 +94,7 @@ Comparing two films shows how much was lost. A bilayer with zinc oxide treated a
 
 The devices make it clearer. In a device with zinc oxide treated at 120 degrees, external quantum efficiency fell 53.5 percent at a quantum dot anneal of 120 degrees.
 
-Under the same conditions, a device with zinc oxide pre-treated at 180 degrees fell only 5.4 percent. Whether one round of heat came first decided half of the efficiency.
+Under the same conditions, a device with zinc oxide pre-treated at 180 degrees fell only 5.4 percent. Whether the zinc oxide layer was first treated at 180 degrees decided half of the efficiency.
 
 ## Two ways to prevent it
 
