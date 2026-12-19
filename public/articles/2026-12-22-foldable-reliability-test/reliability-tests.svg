@@ -1,0 +1,70 @@
+<svg viewBox="0 0 1000 820" xmlns="http://www.w3.org/2000/svg" font-family="'IBM Plex Sans KR', Inter, system-ui, sans-serif">
+<rect width="1000" height="820" fill="#fff"/>
+<text x="40" y="46" font-size="26" fill="#151a22" text-anchor="start" font-weight="700">Four kinds of folding reliability test</text>
+<text x="40" y="76" font-size="15" fill="#5b6474" text-anchor="start" font-weight="400">Orange: display panel under test. Grey: test jig.</text>
+<text x="40" y="120" font-size="19" fill="#151a22" text-anchor="start" font-weight="700">(a) Dynamic folding</text>
+<text x="40" y="144" font-size="15" fill="#5b6474" text-anchor="start" font-weight="400">Fold to radius R and unfold, N cycles</text>
+<rect x="90" y="322" width="160" height="12" fill="#c7ccd4" stroke="none" stroke-width="1.2"/>
+<rect x="90" y="246" width="160" height="12" fill="#c7ccd4" stroke="none" stroke-width="1.2"/>
+<rect x="280" y="322" width="160" height="12" fill="none" stroke="#9aa1ac" stroke-width="1.4" stroke-dasharray="5 4"/>
+<path d="M90,318 H250 A28,28 0 0 0 250,262 H90" stroke="#d9822b" stroke-width="4" fill="none"/>
+<path d="M280,318 H440" stroke="#d9822b" stroke-width="2" fill="none" stroke-dasharray="6 5"/>
+<path d="M250,290 L278,290" stroke="#b3261e" stroke-width="1.4" fill="none"/>
+<text x="254" y="284" font-size="16" fill="#b3261e" text-anchor="start" font-weight="700">R</text>
+<path d="M425,306 A150,150 0 0 0 230,232" stroke="#b3261e" stroke-width="1.6" fill="none"/>
+<path d="M244,230 L228,232" stroke="#b3261e" stroke-width="1.6" fill="none"/>
+<polygon points="228,232 236.4,226.4 237.5,235.3" fill="#b3261e"/>
+<path d="M418,292 L426,308" stroke="#b3261e" stroke-width="1.6" fill="none"/>
+<polygon points="426,308 418.0,302.0 426.0,297.9" fill="#b3261e"/>
+<text x="370" y="195" font-size="15" fill="#b3261e" text-anchor="middle" font-weight="400">0° ↔ 180°, N cycles</text>
+<text x="70" y="380" font-size="15" fill="#151a22" text-anchor="start" font-weight="400">Count, radius, angle, in- or out-folding</text>
+<text x="540" y="120" font-size="19" fill="#151a22" text-anchor="start" font-weight="700">(b) Static folding</text>
+<text x="540" y="144" font-size="15" fill="#5b6474" text-anchor="start" font-weight="400">Hold folded in a chamber, then release</text>
+<rect x="560" y="170" width="380" height="190" fill="#f6f7f9" stroke="#c9ced6" stroke-width="1.2"/>
+<text x="930" y="192" font-size="14" fill="#5b6474" text-anchor="end" font-weight="400">Temperature, humidity, hours</text>
+<path d="M600,320 H740 A28,28 0 0 0 740,264 H600" stroke="#d9822b" stroke-width="4" fill="none"/>
+<rect x="600" y="324" width="140" height="12" fill="#c7ccd4" stroke="none" stroke-width="1.2"/>
+<rect x="600" y="248" width="140" height="12" fill="#c7ccd4" stroke="none" stroke-width="1.2"/>
+<path d="M800,320 H860 L915,268" stroke="#d9822b" stroke-width="4" fill="none"/>
+<path d="M860,320 A55,55 0 0 0 900,282" stroke="#b3261e" stroke-width="1.4" fill="none"/>
+<text x="905" y="318" font-size="18" fill="#b3261e" text-anchor="start" font-weight="700">θ</text>
+<text x="560" y="380" font-size="15" fill="#151a22" text-anchor="start" font-weight="400">Recovery angle θ and the crease after release</text>
+<text x="40" y="450" font-size="19" fill="#151a22" text-anchor="start" font-weight="700">(c) Two-plate bending</text>
+<text x="40" y="474" font-size="15" fill="#5b6474" text-anchor="start" font-weight="400">Close the gap D until the specimen fractures</text>
+<rect x="110" y="520" width="14" height="200" fill="#c7ccd4" stroke="none" stroke-width="1.2"/>
+<rect x="330" y="520" width="14" height="200" fill="#c7ccd4" stroke="none" stroke-width="1.2"/>
+<path d="M124,710 V612 A103,103 0 0 1 330,612 V710" stroke="#d9822b" stroke-width="4" fill="none"/>
+<path d="M80,650 L108,650" stroke="#b3261e" stroke-width="1.6" fill="none"/>
+<polygon points="108,650 99.0,654.5 99.0,645.5" fill="#b3261e"/>
+<path d="M374,650 L346,650" stroke="#b3261e" stroke-width="1.6" fill="none"/>
+<polygon points="346,650 355.0,645.5 355.0,654.5" fill="#b3261e"/>
+<path d="M124,735 H330" stroke="#b3261e" stroke-width="1.2" fill="none"/>
+<text x="227" y="755" font-size="16" fill="#b3261e" text-anchor="middle" font-weight="700">D (plate gap)</text>
+<text x="40" y="795" font-size="15" fill="#151a22" text-anchor="start" font-weight="400">D at fracture = critical diameter = 2 × critical radius</text>
+<text x="540" y="450" font-size="19" fill="#151a22" text-anchor="start" font-weight="700">(d) Measurements after folding</text>
+<text x="540" y="474" font-size="15" fill="#5b6474" text-anchor="start" font-weight="400">Crease after unfolding, repulsive force while folded</text>
+<text x="560" y="512" font-size="16" fill="#151a22" text-anchor="start" font-weight="700">Crease</text>
+<rect x="735" y="500" width="46" height="22" fill="#e9ecf1" stroke="#9aa1ac" stroke-width="1.2"/>
+<text x="790" y="516" font-size="14" fill="#5b6474" text-anchor="start" font-weight="400">optical or ultrasonic probe</text>
+<path d="M745,524 L740,560" stroke="#9aa1ac" stroke-width="1.2" fill="none" stroke-dasharray="4 3"/>
+<path d="M771,524 L776,560" stroke="#9aa1ac" stroke-width="1.2" fill="none" stroke-dasharray="4 3"/>
+<path d="M570,590 H700 C728,590 738,566 758,566 C778,566 788,590 816,590 H940" stroke="#d9822b" stroke-width="4" fill="none"/>
+<path d="M758,566 V590" stroke="#b3261e" stroke-width="1.2" fill="none"/>
+<path d="M748,566 H768" stroke="#b3261e" stroke-width="1.2" fill="none"/>
+<path d="M748,590 H768" stroke="#b3261e" stroke-width="1.2" fill="none" stroke-dasharray="3 3"/>
+<text x="800" y="576" font-size="16" fill="#b3261e" text-anchor="start" font-weight="700">h</text>
+<path d="M770,578 L794,574" stroke="#b3261e" stroke-width="1" fill="none"/>
+<text x="560" y="640" font-size="16" fill="#151a22" text-anchor="start" font-weight="700">Repulsive force</text>
+<circle cx="600" cy="742" r="6" fill="#9aa1ac"/>
+<rect x="600" y="748" width="220" height="12" fill="#c7ccd4" stroke="none" stroke-width="1.2"/>
+<path d="M600,736 L815,672" stroke="#c7ccd4" stroke-width="12" fill="none"/>
+<path d="M812,742 H650 Q622,742 622,728 Q622,716 646,709 L808,664" stroke="#d9822b" stroke-width="4" fill="none"/>
+<rect x="800" y="618" width="44" height="24" fill="#e9ecf1" stroke="#9aa1ac" stroke-width="1.2"/>
+<text x="852" y="634" font-size="14" fill="#5b6474" text-anchor="start" font-weight="400">force gauge</text>
+<path d="M818,643 L818,664" stroke="#b3261e" stroke-width="1.6" fill="none"/>
+<polygon points="818,664 813.5,655.0 822.5,655.0" fill="#b3261e"/>
+<path d="M836,712 L836,680" stroke="#1f5fa8" stroke-width="1.6" fill="none"/>
+<polygon points="836,680 840.5,689.0 831.5,689.0" fill="#1f5fa8"/>
+<text x="846" y="702" font-size="14" fill="#1f5fa8" text-anchor="start" font-weight="400">repulsive force</text>
+<text x="560" y="795" font-size="15" fill="#151a22" text-anchor="start" font-weight="400">Also measured: strain of the folded area, electrical output</text>
+</svg>
