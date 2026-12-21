@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 418" width="900" height="418" font-family="Pretendard, Arial, sans-serif">
+<rect x="0" y="0" width="900" height="418" rx="0" fill="#ffffff" stroke="none" />
+<text x="32" y="44" font-size="27" fill="#16161a" text-anchor="start" font-weight="700">Estimated cost of a 15.5 inch QHD OLED panel</text>
+<text x="32" y="70" font-size="17" fill="#55555f" text-anchor="start">Manufacturing cost per panel by fab configuration</text>
+<text x="300" y="128" font-size="15" fill="#16161a" text-anchor="end">TCL CSOT (oxide + inkjet)</text>
+<rect x="316" y="109" width="308" height="30" rx="4" fill="#139e57" stroke="none" />
+<text x="634" y="130" font-size="17" fill="#16161a" text-anchor="start" font-weight="700">$154</text>
+<text x="300" y="180" font-size="15" fill="#16161a" text-anchor="end">BOE (LTPO, mask)</text>
+<rect x="316" y="161" width="336" height="30" rx="4" fill="#1f6feb" stroke="none" />
+<text x="662" y="182" font-size="17" fill="#16161a" text-anchor="start" font-weight="700">$168</text>
+<text x="300" y="232" font-size="15" fill="#16161a" text-anchor="end">Visionox (LTPO + ViP)</text>
+<rect x="316" y="213" width="342" height="30" rx="4" fill="#f07a13" stroke="none" />
+<text x="668" y="234" font-size="17" fill="#16161a" text-anchor="start" font-weight="700">$171</text>
+<text x="300" y="284" font-size="15" fill="#16161a" text-anchor="end">LG Display (Gen 8.5 FLiPP)</text>
+<rect x="316" y="265" width="402" height="30" rx="4" fill="#f07a13" stroke="none" />
+<text x="728" y="286" font-size="17" fill="#16161a" text-anchor="start" font-weight="700">$201</text>
+<text x="300" y="336" font-size="15" fill="#16161a" text-anchor="end">Samsung Display (oxide, mask)</text>
+<rect x="316" y="317" width="492" height="30" rx="4" fill="#1f6feb" stroke="none" />
+<text x="818" y="338" font-size="17" fill="#16161a" text-anchor="start" font-weight="700">$246</text>
+<text x="60" y="395" font-size="15" fill="#55555f" text-anchor="start">Counterpoint estimate, 2028, about 80% utilisation, subsidies included. Not a measured cost.</text>
+</svg>

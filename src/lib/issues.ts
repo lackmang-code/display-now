@@ -90,6 +90,36 @@ export const SHOW_PUBLISH_DATE = false;
 
 export const ISSUES: IssueMeta[] = [
   {
+    no: 19,
+    publishedAt: '2026-12-22',
+    weekStart: '2026-12-14',
+    // 헤드는 데스크 노트북 OLED 편(12/21 데스크 인계). 표지는 디플 롱폼(dfo_r7rfRQs, 7:26, 12/20 공개) — 헤드 기사 내용 전체.
+    // 포스터는 12/21 대표 지시로 실사 썸네일(유튜브 A/B 테스트의 B안). 제목도 B안을 쓴다.
+    headline: '삼성 노트북 OLED를 추격하는 중국의 8.6세대 공정',
+    deck: '12월 20일 비전옥스가 마스크 없는 8.6세대 OLED 라인을 점등했습니다. 마스크 증착, 포토 패터닝, 잉크젯으로 갈린 한국·중국 다섯 회사의 투자와 생산능력, 추정 원가와 수율을 공개 자료로 비교했습니다.',
+    coverVideo: {
+      youtubeId: 'dfo_r7rfRQs',
+      poster: '/videos/laptop-oled-china.webp',
+      title: '노트북 OLED마저? 중국 디스플레이 3사의 대반격, 삼성은 버틸까',
+    },
+    coverNote: '노트북 OLED를 만드는 다섯 회사의 세 가지 공정을 그림으로 푼 DISPLAY NOW 영상입니다(7분 26초, 디플 편). 나레이션은 AI 합성 음성이고, 썸네일 배경은 AI로 만든 그림입니다.',
+    headSlug: '2026-12-22-it-oled-mask-routes',
+    // 영문 호 표지는 실사 썸네일의 영어판(12/21, 같은 배경에 영어 문구).
+    coverImage: '/videos/laptop-oled-cover-en.webp',
+    headlineEn: 'China\'s Gen 8.6 Processes Chasing Samsung\'s Laptop OLED',
+    deckEn: 'On December 20, Visionox lit up a maskless Gen 8.6 OLED line. Using public sources, we compare how five Korean and Chinese panel makers, split across mask evaporation, photo patterning and inkjet printing, stand on investment, capacity, estimated cost and yield.',
+    coverNoteEn: 'From our DISPLAY NOW video explaining the three processes the five laptop OLED makers use (7:26, DEEPLE\'s piece; Korean narration with English subtitles). The narration is an AI-synthesized voice and the thumbnail background is AI-generated.',
+    // 맨 위는 데스크 두 편 → 테커 → 클레임 → 피어 심층 → 브리핑.
+    slugs: [
+      '2026-12-22-it-oled-mask-routes',
+      '2026-12-22-desk-weekly-roundup',
+      '2026-12-22-yocta-structure',
+      '2026-12-22-foldable-reliability-test',
+      '2026-12-22-foldable-film-macrocyclic-buffering',
+      '2026-12-22-paper-week20-brief',
+    ],
+  },
+  {
     no: 18,
     publishedAt: '2026-12-15',
     weekStart: '2026-12-07',

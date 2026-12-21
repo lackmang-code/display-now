@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 455" width="900" height="455" font-family="Pretendard, Arial, sans-serif">
+<rect x="0" y="0" width="900" height="455" rx="0" fill="#ffffff" stroke="none" />
+<text x="32" y="44" font-size="27" fill="#16161a" text-anchor="start" font-weight="700">Three ways to define RGB pixels</text>
+<text x="32" y="70" font-size="17" fill="#55555f" text-anchor="start">Schematic process order for IT OLED panels</text>
+<rect x="30" y="95" width="260" height="66" rx="8" fill="#1f6feb" stroke="none" />
+<text x="160" y="123" font-size="19" fill="#ffffff" text-anchor="middle" font-weight="700">Mask evaporation</text>
+<text x="160" y="148" font-size="15" fill="#ffffff" text-anchor="middle">Samsung Display, BOE</text>
+<rect x="30" y="182" width="260" height="52" rx="8" fill="#f6f6f8" stroke="#c9c9d2" />
+<text x="160" y="213" font-size="15" fill="#16161a" text-anchor="middle">Hold metal mask under glass</text>
+<path d="M152 238 h16 l-8 14 z" fill="#1f6feb"/>
+<rect x="30" y="260" width="260" height="52" rx="8" fill="#f6f6f8" stroke="#c9c9d2" />
+<text x="160" y="291" font-size="15" fill="#16161a" text-anchor="middle">Evaporate R through openings</text>
+<path d="M152 316 h16 l-8 14 z" fill="#1f6feb"/>
+<rect x="30" y="338" width="260" height="52" rx="8" fill="#f6f6f8" stroke="#c9c9d2" />
+<text x="160" y="369" font-size="15" fill="#16161a" text-anchor="middle">Repeat for G and B</text>
+<rect x="320" y="95" width="260" height="66" rx="8" fill="#f07a13" stroke="none" />
+<text x="450" y="123" font-size="19" fill="#ffffff" text-anchor="middle" font-weight="700">Photo patterning</text>
+<text x="450" y="148" font-size="15" fill="#ffffff" text-anchor="middle">LG Display, Visionox</text>
+<rect x="320" y="182" width="260" height="52" rx="8" fill="#f6f6f8" stroke="#c9c9d2" />
+<text x="450" y="213" font-size="15" fill="#16161a" text-anchor="middle">Coat R over whole glass</text>
+<path d="M442 238 h16 l-8 14 z" fill="#f07a13"/>
+<rect x="320" y="260" width="260" height="52" rx="8" fill="#f6f6f8" stroke="#c9c9d2" />
+<text x="450" y="291" font-size="15" fill="#16161a" text-anchor="middle">Protect pixels, expose, etch</text>
+<path d="M442 316 h16 l-8 14 z" fill="#f07a13"/>
+<rect x="320" y="338" width="260" height="52" rx="8" fill="#f6f6f8" stroke="#c9c9d2" />
+<text x="450" y="369" font-size="15" fill="#16161a" text-anchor="middle">Repeat for G and B</text>
+<rect x="610" y="95" width="260" height="66" rx="8" fill="#139e57" stroke="none" />
+<text x="740" y="123" font-size="19" fill="#ffffff" text-anchor="middle" font-weight="700">Inkjet printing</text>
+<text x="740" y="148" font-size="15" fill="#ffffff" text-anchor="middle">TCL CSOT</text>
+<rect x="610" y="182" width="260" height="52" rx="8" fill="#f6f6f8" stroke="#c9c9d2" />
+<text x="740" y="213" font-size="15" fill="#16161a" text-anchor="middle">Jet R, G, B ink into pixels</text>
+<path d="M732 238 h16 l-8 14 z" fill="#139e57"/>
+<rect x="610" y="260" width="260" height="52" rx="8" fill="#f6f6f8" stroke="#c9c9d2" />
+<text x="740" y="291" font-size="15" fill="#16161a" text-anchor="middle">Dry the solvent</text>
+<path d="M732 316 h16 l-8 14 z" fill="#139e57"/>
+<rect x="610" y="338" width="260" height="52" rx="8" fill="#f6f6f8" stroke="#c9c9d2" />
+<text x="740" y="369" font-size="15" fill="#16161a" text-anchor="middle">Evaporate remaining layers</text>
+<text x="160" y="430" font-size="15" fill="#e5383b" text-anchor="middle" font-weight="700">Limit: mask sag and alignment</text>
+<text x="450" y="430" font-size="15" fill="#e5383b" text-anchor="middle" font-weight="700">Limit: solvent damage, more exposure</text>
+<text x="740" y="430" font-size="15" fill="#e5383b" text-anchor="middle" font-weight="700">Limit: drying uniformity</text>
+</svg>

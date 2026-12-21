@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 395" width="900" height="395" font-family="Pretendard, Arial, sans-serif">
+<rect x="0" y="0" width="900" height="395" rx="0" fill="#ffffff" stroke="none" />
+<text x="32" y="44" font-size="27" fill="#16161a" text-anchor="start" font-weight="700">Generation 8.6 class capacity and investment</text>
+<text x="32" y="70" font-size="17" fill="#55555f" text-anchor="start">Announced or reported figures; bar colour shows the patterning method</text>
+<text x="190" y="133" font-size="17" fill="#16161a" text-anchor="end" font-weight="700">Samsung Display</text>
+<rect x="210" y="112" width="180" height="34" rx="4" fill="#1f6feb" stroke="none" />
+<text x="400" y="135" font-size="15" fill="#16161a" text-anchor="start">15K (reported)</text>
+<text x="868" y="135" font-size="15" fill="#55555f" text-anchor="end">KRW 4.1 trillion</text>
+<text x="190" y="195" font-size="17" fill="#16161a" text-anchor="end" font-weight="700">BOE</text>
+<rect x="210" y="174" width="384" height="34" rx="4" fill="#1f6feb" stroke="none" />
+<text x="604" y="197" font-size="15" fill="#16161a" text-anchor="start">32K (design)</text>
+<text x="868" y="197" font-size="15" fill="#55555f" text-anchor="end">CNY 63 billion</text>
+<text x="190" y="257" font-size="17" fill="#16161a" text-anchor="end" font-weight="700">Visionox</text>
+<rect x="210" y="236" width="384" height="34" rx="4" fill="#f07a13" stroke="none" />
+<text x="604" y="259" font-size="15" fill="#16161a" text-anchor="start">32K (design)</text>
+<text x="868" y="259" font-size="15" fill="#55555f" text-anchor="end">CNY 55 billion</text>
+<text x="190" y="319" font-size="17" fill="#16161a" text-anchor="end" font-weight="700">TCL CSOT</text>
+<rect x="210" y="298" width="270.0" height="34" rx="4" fill="#139e57" stroke="none" />
+<text x="490.0" y="321" font-size="15" fill="#16161a" text-anchor="start">22.5K (plan)</text>
+<text x="868" y="321" font-size="15" fill="#55555f" text-anchor="end">CNY 29.5 billion</text>
+<text x="210" y="372" font-size="15" fill="#55555f" text-anchor="start">Glass substrates per month. LG Display has not announced a FLiPP mass production line.</text>
+</svg>

@@ -30,6 +30,14 @@ export const CHANNEL_URL = 'https://www.youtube.com/@displaynowtv';
 
 export const VIDEOS: Video[] = [
   {
+    id: 'dfo_r7rfRQs',
+    title: '노트북 OLED마저? 중국 디스플레이 3사의 대반격, 삼성은 버틸까',
+    duration: '7:26',
+    date: '2026-12-20',
+    thumb: '/videos/laptop-oled-china.webp',
+    titleEn: 'Laptop OLED Too? China\'s Three Panel Makers Strike Back',
+  },
+  {
     id: 'jBJJWFL1vxo',
     title: '삼성·LG 로봇 얼굴, 지금 어디까지 왔나?',
     duration: '6:45',
