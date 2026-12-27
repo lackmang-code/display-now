@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 598" width="900" height="598" font-family="Pretendard, Arial, sans-serif">
+<rect x="0" y="0" width="900" height="598" rx="0" fill="#ffffff" stroke="none" />
+<text x="32" y="44" font-size="27" fill="#16161a" text-anchor="start" font-weight="700">What sits between the OLED and the quantum dots</text>
+<text x="32" y="70" font-size="17" fill="#55555f" text-anchor="start">The organic film and the filler drop out of the light path</text>
+<text x="32" y="112" font-size="19" fill="#16161a" text-anchor="start" font-weight="700">Bonded structure</text>
+<text x="32" y="135" font-size="15" fill="#55555f" text-anchor="start">KR 10-3017336, filed 2021</text>
+<rect x="32" y="478" width="270" height="44" rx="0" fill="#2f6fe4" stroke="#ffffff" />
+<text x="167.0" y="505.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Blue OLED</text>
+<rect x="32" y="450" width="270" height="28" rx="0" fill="#3a3a44" stroke="#ffffff" />
+<text x="167.0" y="469.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Cathode</text>
+<rect x="32" y="422" width="270" height="28" rx="0" fill="#7d8aa5" stroke="#ffffff" />
+<text x="167.0" y="441.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Inorganic film</text>
+<rect x="32" y="356" width="270" height="66" rx="0" fill="#f3d9a4" stroke="#ffffff" />
+<text x="167.0" y="394.0" font-size="15" fill="#16161a" text-anchor="middle" font-weight="700">Organic film</text>
+<rect x="32" y="328" width="270" height="28" rx="0" fill="#7d8aa5" stroke="#ffffff" />
+<text x="167.0" y="347.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Inorganic film</text>
+<rect x="32" y="262" width="270" height="66" rx="0" fill="#e4e4ea" stroke="#ffffff" />
+<text x="167.0" y="300.0" font-size="15" fill="#16161a" text-anchor="middle" font-weight="700">Filler</text>
+<rect x="32" y="234" width="270" height="28" rx="0" fill="#5d6a86" stroke="#ffffff" />
+<text x="167.0" y="253.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Capping layer</text>
+<rect x="32" y="190" width="270" height="44" rx="0" fill="#25b45a" stroke="#ffffff" />
+<text x="167.0" y="217.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Quantum dot layer</text>
+<rect x="32" y="154" width="270" height="36" rx="0" fill="#dbe8f5" stroke="#ffffff" />
+<text x="167.0" y="177.0" font-size="15" fill="#16161a" text-anchor="middle" font-weight="700">Upper substrate</text>
+<line x1="316" y1="234" x2="316" y2="450" stroke="#f07a13" stroke-width="3" />
+<line x1="309" y1="234" x2="323" y2="234" stroke="#f07a13" stroke-width="3" />
+<line x1="309" y1="450" x2="323" y2="450" stroke="#f07a13" stroke-width="3" />
+<text x="330" y="339.0" font-size="15" fill="#16161a" text-anchor="start" font-weight="700">Five layers</text>
+<text x="330" y="358.0" font-size="15" fill="#16161a" text-anchor="start" font-weight="700">in between</text>
+<text x="482" y="112" font-size="19" fill="#16161a" text-anchor="start" font-weight="700">Direct structure</text>
+<text x="482" y="135" font-size="15" fill="#55555f" text-anchor="start">KR 10-2025-0152746, filed 2024</text>
+<rect x="482" y="478" width="270" height="44" rx="0" fill="#2f6fe4" stroke="#ffffff" />
+<text x="617.0" y="505.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Blue OLED</text>
+<rect x="482" y="450" width="270" height="28" rx="0" fill="#3a3a44" stroke="#ffffff" />
+<text x="617.0" y="469.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Cathode</text>
+<rect x="482" y="422" width="270" height="28" rx="0" fill="#7d8aa5" stroke="#ffffff" />
+<text x="617.0" y="441.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Inorganic film (single)</text>
+<rect x="482" y="378" width="270" height="44" rx="0" fill="#25b45a" stroke="#ffffff" />
+<text x="617.0" y="405.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Quantum dot layer</text>
+<rect x="482" y="350" width="270" height="28" rx="0" fill="#5d6a86" stroke="#ffffff" />
+<text x="617.0" y="369.0" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="700">Inorganic capping</text>
+<line x1="766" y1="422" x2="766" y2="450" stroke="#f07a13" stroke-width="3" />
+<line x1="759" y1="422" x2="773" y2="422" stroke="#f07a13" stroke-width="3" />
+<line x1="759" y1="450" x2="773" y2="450" stroke="#f07a13" stroke-width="3" />
+<text x="780" y="433.0" font-size="15" fill="#16161a" text-anchor="start" font-weight="700">One layer,</text>
+<text x="780" y="452.0" font-size="15" fill="#16161a" text-anchor="start" font-weight="700">10-1000 nm</text>
+<text x="32" y="558" font-size="15" fill="#55555f" text-anchor="start">Drawn by DESK from Samsung Display patents. Not to scale. Samsung Display has not</text>
+<text x="32" y="579" font-size="15" fill="#55555f" text-anchor="start">said that either patent is Nano Gap.</text>
+</svg>

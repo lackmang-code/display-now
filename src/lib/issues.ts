@@ -90,6 +90,35 @@ export const SHOW_PUBLISH_DATE = false;
 
 export const ISSUES: IssueMeta[] = [
   {
+    no: 20,
+    publishedAt: '2026-12-29',
+    weekStart: '2026-12-21',
+    // 헤드는 데스크 나노갭 편. 표지는 디플 롱폼(J_wc-D_2nA0, 7:23, 12/27 공개) — 헤드 기사 내용 전체라 전편을 건다.
+    headline: '삼성 QD-OLED 나노갭, 5,200니트 TV의 조건',
+    deck: '삼성디스플레이가 CES 2027에서 최대 밝기 5,200니트의 TV용 QD-OLED를 공개합니다. 청색 OLED와 퀀텀닷 사이의 간격을 줄인 나노갭이 어떻게 화면을 밝게 하는지, 발표 자료와 특허로 풀었습니다.',
+    coverVideo: {
+      youtubeId: 'J_wc-D_2nA0',
+      poster: '/videos/qd-oled-nano-gap.webp',
+      title: '세계에서 가장 밝은 OLED TV CES 2027 공개, 삼성은 어떻게 만들었나',
+    },
+    coverNote: '나노갭의 원리를 그림으로 푼 DISPLAY NOW 영상입니다(7분 23초, 디플 편). 나레이션은 AI 합성 음성이고, 썸네일 배경은 AI로 만든 그림입니다.',
+    headSlug: '2026-12-29-qd-oled-nano-gap',
+    // 영문 호 표지는 같은 배경에 영어 문구를 얹은 썸네일.
+    coverImage: '/videos/qd-oled-nano-gap-cover-en.webp',
+    headlineEn: 'Samsung QD-OLED Nano Gap: What a 5,200-Nit TV Requires',
+    deckEn: 'Samsung Display is bringing a QD-OLED for TVs with a peak brightness of 5,200 nits to CES 2027. Using the company\'s announcement and its patents, we explain how Nano Gap, a smaller distance between the blue OLED and the quantum dots, makes the screen brighter.',
+    coverNoteEn: 'From our DISPLAY NOW video explaining how Nano Gap works (7:23, DEEPLE\'s piece; Korean narration with English subtitles). The narration is an AI-synthesized voice and the thumbnail background is AI-generated.',
+    // 맨 위는 데스크 두 편 → 테커 → 클레임 → 피어 심층 → 브리핑.
+    slugs: [
+      '2026-12-29-qd-oled-nano-gap',
+      '2026-12-29-desk-weekly-roundup',
+      '2026-12-29-touch-mesh-pattern',
+      '2026-12-29-oledos-grayscale-driving',
+      '2026-12-29-tunable-cascaded-lcpg-beam-steering',
+      '2026-12-29-paper-week21-brief',
+    ],
+  },
+  {
     no: 19,
     publishedAt: '2026-12-22',
     weekStart: '2026-12-14',

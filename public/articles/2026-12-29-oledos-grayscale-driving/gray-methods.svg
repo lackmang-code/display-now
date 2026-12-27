@@ -1,0 +1,85 @@
+<svg viewBox="0 0 1000 640" xmlns="http://www.w3.org/2000/svg" font-family="'IBM Plex Sans KR', Inter, system-ui, sans-serif">
+<rect width="1000" height="640" fill="#fff"/>
+<text x="40" y="44" font-size="24" fill="#151a22" text-anchor="start" font-weight="700">Three ways to make gray levels in one frame</text>
+<text x="330" y="84" font-size="17" fill="#5b6474" text-anchor="start" font-weight="700">Low gray</text>
+<text x="670" y="84" font-size="17" fill="#5b6474" text-anchor="start" font-weight="700">High gray</text>
+<text x="40" y="158" font-size="20" fill="#151a22" text-anchor="start" font-weight="700">(a) Amplitude</text>
+<text x="40" y="184" font-size="16" fill="#5b6474" text-anchor="start" font-weight="400">Analog: change</text>
+<text x="40" y="206" font-size="16" fill="#5b6474" text-anchor="start" font-weight="400">the current</text>
+<path d="M330,230 L626,230" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M615.9,234.3 L626,230 L615.9,225.7" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M330,230 L330,106" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M334.3,116.1 L330,106 L325.7,116.1" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M670,230 L966,230" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M955.9,234.3 L966,230 L955.9,225.7" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M670,230 L670,106" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M674.3,116.1 L670,106 L665.7,116.1" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<text x="40" y="328" font-size="20" fill="#151a22" text-anchor="start" font-weight="700">(b) Time</text>
+<text x="40" y="354" font-size="16" fill="#5b6474" text-anchor="start" font-weight="400">Digital: change</text>
+<text x="40" y="376" font-size="16" fill="#5b6474" text-anchor="start" font-weight="400">the on-time</text>
+<path d="M330,400 L626,400" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M615.9,404.3 L626,400 L615.9,395.7" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M330,400 L330,276" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M334.3,286.1 L330,276 L325.7,286.1" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M670,400 L966,400" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M955.9,404.3 L966,400 L955.9,395.7" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M670,400 L670,276" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M674.3,286.1 L670,276 L665.7,286.1" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<text x="40" y="498" font-size="20" fill="#151a22" text-anchor="start" font-weight="700">(c) Hybrid</text>
+<text x="40" y="524" font-size="16" fill="#5b6474" text-anchor="start" font-weight="400">Change both</text>
+<text x="40" y="546" font-size="16" fill="#5b6474" text-anchor="start" font-weight="400"></text>
+<path d="M330,570 L626,570" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M615.9,574.3 L626,570 L615.9,565.7" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M330,570 L330,446" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M334.3,456.1 L330,446 L325.7,456.1" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M670,570 L966,570" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M955.9,574.3 L966,570 L955.9,565.7" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M670,570 L670,446" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<path d="M674.3,456.1 L670,446 L665.7,456.1" stroke="#5b6474" stroke-width="1.6" fill="none"/>
+<rect x="331" y="202" width="280" height="28" fill="#3b6ea5" stroke="none" stroke-width="1.4"/>
+<rect x="671" y="132" width="280" height="98" fill="#3b6ea5" stroke="none" stroke-width="1.4"/>
+<path d="M349.7,400 V296" stroke="#c7ccd4" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<rect x="331.0" y="302" width="18.7" height="98" fill="#d9822b" stroke="none" stroke-width="1.4"/>
+<text x="340.33333333333337" y="420" font-size="15" fill="#5b6474" text-anchor="middle" font-weight="400">1</text>
+<path d="M387.0,400 V296" stroke="#c7ccd4" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<text x="368.33333333333337" y="420" font-size="15" fill="#5b6474" text-anchor="middle" font-weight="400">2</text>
+<path d="M461.7,400 V296" stroke="#c7ccd4" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<rect x="387.0" y="302" width="74.7" height="98" fill="#d9822b" stroke="none" stroke-width="1.4"/>
+<text x="424.3333333333333" y="420" font-size="15" fill="#5b6474" text-anchor="middle" font-weight="400">4</text>
+<path d="M611.0,400 V296" stroke="#c7ccd4" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<text x="536.3333333333333" y="420" font-size="15" fill="#5b6474" text-anchor="middle" font-weight="400">8</text>
+<path d="M689.7,400 V296" stroke="#c7ccd4" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<rect x="671.0" y="302" width="18.7" height="98" fill="#d9822b" stroke="none" stroke-width="1.4"/>
+<text x="680.3333333333333" y="420" font-size="15" fill="#5b6474" text-anchor="middle" font-weight="400">1</text>
+<path d="M727.0,400 V296" stroke="#c7ccd4" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<rect x="689.7" y="302" width="37.3" height="98" fill="#d9822b" stroke="none" stroke-width="1.4"/>
+<text x="708.3333333333333" y="420" font-size="15" fill="#5b6474" text-anchor="middle" font-weight="400">2</text>
+<path d="M801.7,400 V296" stroke="#c7ccd4" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<text x="764.3333333333333" y="420" font-size="15" fill="#5b6474" text-anchor="middle" font-weight="400">4</text>
+<path d="M951.0,400 V296" stroke="#c7ccd4" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<rect x="801.7" y="302" width="149.3" height="98" fill="#d9822b" stroke="none" stroke-width="1.4"/>
+<text x="876.3333333333333" y="420" font-size="15" fill="#5b6474" text-anchor="middle" font-weight="400">8</text>
+<path d="M349.7,570 V466" stroke="#c7ccd4" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<rect x="331.0" y="530" width="18.7" height="40" fill="#5f8f5a" stroke="none" stroke-width="1.4"/>
+<text x="340.33333333333337" y="590" font-size="15" fill="#5b6474" text-anchor="middle" font-weight="400">1</text>
+<path d="M387.0,570 V466" stroke="#c7ccd4" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<rect x="349.7" y="472" width="37.3" height="98" fill="#5f8f5a" stroke="none" stroke-width="1.4"/>
+<text x="368.33333333333337" y="590" font-size="15" fill="#5b6474" text-anchor="middle" font-weight="400">2</text>
+<path d="M461.7,570 V466" stroke="#c7ccd4" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<text x="424.3333333333333" y="590" font-size="15" fill="#5b6474" text-anchor="middle" font-weight="400">4</text>
+<path d="M611.0,570 V466" stroke="#c7ccd4" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<text x="536.3333333333333" y="590" font-size="15" fill="#5b6474" text-anchor="middle" font-weight="400">8</text>
+<path d="M689.7,570 V466" stroke="#c7ccd4" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<rect x="671.0" y="472" width="18.7" height="98" fill="#5f8f5a" stroke="none" stroke-width="1.4"/>
+<text x="680.3333333333333" y="590" font-size="15" fill="#5b6474" text-anchor="middle" font-weight="400">1</text>
+<path d="M727.0,570 V466" stroke="#c7ccd4" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<rect x="689.7" y="530" width="37.3" height="40" fill="#5f8f5a" stroke="none" stroke-width="1.4"/>
+<text x="708.3333333333333" y="590" font-size="15" fill="#5b6474" text-anchor="middle" font-weight="400">2</text>
+<path d="M801.7,570 V466" stroke="#c7ccd4" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<rect x="727.0" y="472" width="74.7" height="98" fill="#5f8f5a" stroke="none" stroke-width="1.4"/>
+<text x="764.3333333333333" y="590" font-size="15" fill="#5b6474" text-anchor="middle" font-weight="400">4</text>
+<path d="M951.0,570 V466" stroke="#c7ccd4" stroke-width="1" fill="none" stroke-dasharray="3 4"/>
+<rect x="801.7" y="472" width="149.3" height="98" fill="#5f8f5a" stroke="none" stroke-width="1.4"/>
+<text x="876.3333333333333" y="590" font-size="15" fill="#5b6474" text-anchor="middle" font-weight="400">8</text>
+<text x="40" y="626" font-size="16" fill="#151a22" text-anchor="start" font-weight="400">Horizontal axis: one frame. Vertical axis: OLED current. Numbers: binary-weighted subframes.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 548" width="900" height="548" font-family="Pretendard, Arial, sans-serif">
+<rect x="0" y="0" width="900" height="548" rx="0" fill="#ffffff" stroke="none" />
+<text x="32" y="44" font-size="27" fill="#16161a" text-anchor="start" font-weight="700">QD-OLED TV peak brightness, 2023 to 2027</text>
+<text x="32" y="70" font-size="17" fill="#55555f" text-anchor="start">From making more light to losing less of it</text>
+<line x1="32" y1="400" x2="868" y2="400" stroke="#c9c9d2" stroke-width="2" />
+<rect x="66" y="296.2" width="100" height="103.8" rx="3" fill="#2f6fe4" stroke="none" />
+<text x="116" y="284.2" font-size="19" fill="#16161a" text-anchor="middle" font-weight="700">2,000+</text>
+<text x="116" y="426" font-size="17" fill="#16161a" text-anchor="middle" font-weight="700">2023</text>
+<text x="116" y="450" font-size="15" fill="#55555f" text-anchor="middle">New blue</text>
+<text x="116" y="470" font-size="15" fill="#55555f" text-anchor="middle">material, AI</text>
+<rect x="233" y="244.2" width="100" height="155.8" rx="3" fill="#2f6fe4" stroke="none" />
+<text x="283" y="232.2" font-size="19" fill="#16161a" text-anchor="middle" font-weight="700">3,000+</text>
+<text x="283" y="426" font-size="17" fill="#16161a" text-anchor="middle" font-weight="700">2024</text>
+<text x="283" y="450" font-size="15" fill="#55555f" text-anchor="middle">Drive tech,</text>
+<text x="283" y="470" font-size="15" fill="#55555f" text-anchor="middle">AI</text>
+<rect x="400" y="192.3" width="100" height="207.7" rx="3" fill="#2f6fe4" stroke="none" />
+<text x="450" y="180.3" font-size="19" fill="#16161a" text-anchor="middle" font-weight="700">4,000+</text>
+<text x="450" y="426" font-size="17" fill="#16161a" text-anchor="middle" font-weight="700">2025</text>
+<text x="450" y="450" font-size="15" fill="#55555f" text-anchor="middle">Drive tech,</text>
+<text x="450" y="470" font-size="15" fill="#55555f" text-anchor="middle">new organics</text>
+<rect x="567" y="166.3" width="100" height="233.7" rx="3" fill="#2f6fe4" stroke="none" />
+<text x="617" y="154.3" font-size="19" fill="#16161a" text-anchor="middle" font-weight="700">4,500</text>
+<text x="617" y="426" font-size="17" fill="#16161a" text-anchor="middle" font-weight="700">2026</text>
+<text x="617" y="450" font-size="15" fill="#55555f" text-anchor="middle">Five-layer</text>
+<text x="617" y="470" font-size="15" fill="#55555f" text-anchor="middle">blue OLED</text>
+<rect x="734" y="130.0" width="100" height="270.0" rx="3" fill="#f07a13" stroke="none" />
+<text x="784" y="118.0" font-size="19" fill="#16161a" text-anchor="middle" font-weight="700">5,200</text>
+<text x="784" y="426" font-size="17" fill="#16161a" text-anchor="middle" font-weight="700">2027</text>
+<text x="784" y="450" font-size="15" fill="#55555f" text-anchor="middle">Nano Gap</text>
+<text x="32" y="508" font-size="15" fill="#55555f" text-anchor="start">Peak brightness in nits by model year, as announced by Samsung Display. Conditions differ:</text>
+<text x="32" y="529" font-size="15" fill="#55555f" text-anchor="start">2023 and 2025 are the sum of red, green and blue; 2026 is at 3% OPR; 2024 and 2027 state no condition.</text>
+</svg>

@@ -30,6 +30,14 @@ export const CHANNEL_URL = 'https://www.youtube.com/@displaynowtv';
 
 export const VIDEOS: Video[] = [
   {
+    id: 'J_wc-D_2nA0',
+    title: '세계에서 가장 밝은 OLED TV CES 2027 공개, 삼성은 어떻게 만들었나',
+    duration: '7:23',
+    date: '2026-12-27',
+    thumb: '/videos/qd-oled-nano-gap.webp',
+    titleEn: "The World's Brightest OLED TV Comes to CES 2027: How Did Samsung Do It?",
+  },
+  {
     id: 'dfo_r7rfRQs',
     title: '노트북 OLED마저? 중국 디스플레이 3사의 대반격, 삼성은 버틸까',
     duration: '7:26',
@@ -76,23 +84,6 @@ export const VIDEOS: Video[] = [
     date: '2026-11-16',
     thumb: '/videos/pwm-flicker-macbook.webp',
     titleEn: 'OLED MacBook Pro and Headache Reports: What Is PWM Dimming?',
-  },
-  {
-    id: 'S2RDoUf0U4U',
-    title: '내가 찍은 영상이 유튜브 방송이 되기까지',
-    duration: '7:32',
-    date: '2026-11-14',
-    thumb: '/videos/video-data-to-youtube.webp',
-    titleEn: 'How the Video I Filmed Becomes a YouTube Broadcast',
-    en: { id: 'B8v8D8HsgwQ', title: 'How the Video I Filmed Becomes a YouTube Broadcast', thumb: '/videos/video-data-to-youtube-en.webp' },
-  },
-  {
-    id: 'DnWvhOUgxLI',
-    title: '지문을 소리로 읽는다고? 초음파 지문센서의 원리',
-    duration: '9:32',
-    date: '2026-11-06',
-    thumb: '/videos/ultrasonic-fingerprint.webp',
-    titleEn: 'Reading Fingerprints with Sound: How Ultrasonic Fingerprint Sensors Work',
   },
   {
     id: 'fX3DIFYgt3k',

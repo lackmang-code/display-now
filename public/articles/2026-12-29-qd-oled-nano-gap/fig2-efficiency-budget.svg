@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 472" width="900" height="472" font-family="Pretendard, Arial, sans-serif">
+<rect x="0" y="0" width="900" height="472" rx="0" fill="#ffffff" stroke="none" />
+<text x="32" y="44" font-size="27" fill="#16161a" text-anchor="start" font-weight="700">What a 20% efficiency gain can pay for</text>
+<text x="32" y="70" font-size="17" fill="#55555f" text-anchor="start">It covers the brightness step or the size step, not both</text>
+<line x1="260" y1="100" x2="260" y2="372" stroke="#c9c9d2" stroke-width="1" />
+<text x="260" y="394" font-size="15" fill="#55555f" text-anchor="middle">0.00</text>
+<line x1="375.0" y1="100" x2="375.0" y2="372" stroke="#c9c9d2" stroke-width="1" />
+<text x="375.0" y="394" font-size="15" fill="#55555f" text-anchor="middle">0.25</text>
+<line x1="490.0" y1="100" x2="490.0" y2="372" stroke="#c9c9d2" stroke-width="1" />
+<text x="490.0" y="394" font-size="15" fill="#55555f" text-anchor="middle">0.50</text>
+<line x1="605.0" y1="100" x2="605.0" y2="372" stroke="#c9c9d2" stroke-width="1" />
+<text x="605.0" y="394" font-size="15" fill="#55555f" text-anchor="middle">0.75</text>
+<line x1="720.0" y1="100" x2="720.0" y2="372" stroke="#c9c9d2" stroke-width="1" />
+<text x="720.0" y="394" font-size="15" fill="#55555f" text-anchor="middle">1.00</text>
+<line x1="835.0" y1="100" x2="835.0" y2="372" stroke="#c9c9d2" stroke-width="1" />
+<text x="835.0" y="394" font-size="15" fill="#55555f" text-anchor="middle">1.25</text>
+<text x="244" y="130" font-size="16" fill="#16161a" text-anchor="end" font-weight="700">2026 baseline</text>
+<text x="244" y="150" font-size="15" fill="#55555f" text-anchor="end">4,500 nit, 77-inch</text>
+<rect x="260" y="112" width="460.0" height="44" rx="3" fill="#8d8d98" stroke="none" />
+<text x="708.0" y="141" font-size="17" fill="#ffffff" text-anchor="end" font-weight="700">1.00</text>
+<text x="244" y="196" font-size="16" fill="#16161a" text-anchor="end" font-weight="700">Brighter only</text>
+<text x="244" y="216" font-size="15" fill="#55555f" text-anchor="end">5,200 nit, 77-inch</text>
+<rect x="260" y="178" width="443.0" height="44" rx="3" fill="#2f6fe4" stroke="none" />
+<text x="690.9629629629629" y="207" font-size="17" fill="#ffffff" text-anchor="end" font-weight="700">0.96</text>
+<text x="244" y="262" font-size="16" fill="#16161a" text-anchor="end" font-weight="700">Larger only</text>
+<text x="244" y="282" font-size="15" fill="#55555f" text-anchor="end">4,500 nit, 83-inch</text>
+<rect x="260" y="244" width="445.4" height="44" rx="3" fill="#2f6fe4" stroke="none" />
+<text x="693.401135660876" y="273" font-size="17" fill="#ffffff" text-anchor="end" font-weight="700">0.97</text>
+<text x="244" y="328" font-size="16" fill="#16161a" text-anchor="end" font-weight="700">Brighter and larger</text>
+<text x="244" y="348" font-size="15" fill="#55555f" text-anchor="end">5,200 nit, 83-inch</text>
+<rect x="260" y="310" width="514.7" height="44" rx="3" fill="#f07a13" stroke="none" />
+<text x="762.6857567636789" y="339" font-size="17" fill="#ffffff" text-anchor="end" font-weight="700">1.12</text>
+<line x1="720" y1="96" x2="720" y2="372" stroke="#e5383b" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="547.5" y="420" font-size="15" fill="#16161a" text-anchor="middle">Relative power for the lit area (2026 baseline = 1.00)</text>
+<text x="32" y="452" font-size="15" fill="#55555f" text-anchor="start">DESK calculation: luminance x area / efficiency, with the full 20% gain and the same lit-area ratio.</text>
+</svg>

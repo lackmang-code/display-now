@@ -1,0 +1,58 @@
+<svg viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg" font-family="'IBM Plex Sans KR', Inter, system-ui, sans-serif">
+<rect width="1000" height="520" fill="#fff"/>
+<text x="40" y="44" font-size="24" fill="#151a22" text-anchor="start" font-weight="700">Two ways to make analog gray levels accurate</text>
+<text x="40" y="88" font-size="19" fill="#151a22" text-anchor="start" font-weight="700">(a) Data voltage compression</text>
+<text x="40" y="113" font-size="16" fill="#5b6474" text-anchor="start" font-weight="400">Two capacitors divide the data voltage</text>
+<text x="62" y="196" font-size="17" fill="#151a22" text-anchor="start" font-weight="700">Data</text>
+<path d="M60,210 H130 M130,190 V230 M140,190 V230 M140,210 H230" stroke="#151a22" stroke-width="2" fill="none"/>
+<text x="135" y="180" font-size="17" fill="#151a22" text-anchor="middle" font-weight="700">C1</text>
+<path d="M190,210 V250 M168,250 H212 M168,260 H212 M190,260 V290 M172,290 H208 M180,297 H200" stroke="#151a22" stroke-width="2" fill="none"/>
+<circle cx="190" cy="210" r="4" fill="#151a22"/>
+<text x="222" y="262" font-size="17" fill="#151a22" text-anchor="start" font-weight="700">C2</text>
+<text x="240" y="216" font-size="17" fill="#151a22" text-anchor="start" font-weight="700">Gate</text>
+<path d="M330,170 H370" stroke="#3b6ea5" stroke-width="3" fill="none"/>
+<path d="M430,335.0 H470" stroke="#b3261e" stroke-width="2.4" fill="none"/>
+<path d="M370,170 L430,335.0" stroke="#b9bfc9" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+<path d="M330,225 H370" stroke="#3b6ea5" stroke-width="3" fill="none"/>
+<path d="M430,340.5 H470" stroke="#b3261e" stroke-width="2.4" fill="none"/>
+<path d="M370,225 L430,340.5" stroke="#b9bfc9" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+<path d="M330,280 H370" stroke="#3b6ea5" stroke-width="3" fill="none"/>
+<path d="M430,346.0 H470" stroke="#b3261e" stroke-width="2.4" fill="none"/>
+<path d="M370,280 L430,346.0" stroke="#b9bfc9" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+<path d="M330,335 H370" stroke="#3b6ea5" stroke-width="3" fill="none"/>
+<path d="M430,351.5 H470" stroke="#b3261e" stroke-width="2.4" fill="none"/>
+<path d="M370,335 L430,351.5" stroke="#b9bfc9" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+<path d="M330,390 H370" stroke="#3b6ea5" stroke-width="3" fill="none"/>
+<path d="M430,357.0 H470" stroke="#b3261e" stroke-width="2.4" fill="none"/>
+<path d="M370,390 L430,357.0" stroke="#b9bfc9" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+<text x="350" y="152" font-size="16" fill="#3b6ea5" text-anchor="middle" font-weight="700">Data range</text>
+<text x="450" y="390" font-size="16" fill="#b3261e" text-anchor="middle" font-weight="700">Gate range</text>
+<text x="40" y="440" font-size="17" fill="#151a22" text-anchor="start" font-weight="700">Gate range = data range &#215; C1 / (C1 + C2)</text>
+<text x="40" y="468" font-size="17" fill="#151a22" text-anchor="start" font-weight="400">Example: C1 : C2 = 1 : 9 gives 1/10</text>
+<text x="560" y="88" font-size="19" fill="#151a22" text-anchor="start" font-weight="700">(b) Threshold compensation</text>
+<text x="560" y="113" font-size="16" fill="#5b6474" text-anchor="start" font-weight="400">Pixels receive the same gate voltage</text>
+<path d="M570,390 L755,390" stroke="#151a22" stroke-width="2" fill="none"/>
+<path d="M744.9,394.3 L755,390 L744.9,385.7" stroke="#151a22" stroke-width="2" fill="none"/>
+<path d="M570,390 L570,150" stroke="#151a22" stroke-width="2" fill="none"/>
+<path d="M574.3,160.1 L570,150 L565.7,160.1" stroke="#151a22" stroke-width="2" fill="none"/>
+<text x="660" y="418" font-size="17" fill="#151a22" text-anchor="middle" font-weight="700">Before</text>
+<path d="M584.0,390.0 L587.2,390.0 L590.4,390.0 L593.6,390.0 L596.8,390.0 L600.0,390.0 L603.2,390.0 L606.4,389.3 L609.6,388.0 L612.8,386.0 L616.0,383.3 L619.2,379.9 L622.4,375.9 L625.6,371.1 L628.8,365.6 L632.0,359.4 L635.2,352.5 L638.4,345.0 L641.6,336.7 L644.8,327.7 L648.0,318.1 L651.2,307.7 L654.4,296.6 L657.6,284.9 L660.8,272.4 L664.0,259.3 L667.2,245.5 L670.4,230.9 L673.6,215.7 L676.8,199.8 L680.0,183.1 L683.2,165.8 L686.4,147.8" stroke="#3b6ea5" stroke-width="3" fill="none"/>
+<path d="M606.0,390.0 L609.2,390.0 L612.4,390.0 L615.6,390.0 L618.8,390.0 L622.0,390.0 L625.2,390.0 L628.4,389.3 L631.6,388.0 L634.8,386.0 L638.0,383.3 L641.2,379.9 L644.4,375.9 L647.6,371.1 L650.8,365.6 L654.0,359.4 L657.2,352.5 L660.4,345.0 L663.6,336.7 L666.8,327.7 L670.0,318.1 L673.2,307.7 L676.4,296.6 L679.6,284.9 L682.8,272.4 L686.0,259.3 L689.2,245.5 L692.4,230.9 L695.6,215.7 L698.8,199.8 L702.0,183.1 L705.2,165.8 L708.4,147.8" stroke="#b3261e" stroke-width="3" fill="none"/>
+<path d="M678,390 V160" stroke="#5b6474" stroke-width="1.4" fill="none" stroke-dasharray="4 4"/>
+<circle cx="678" cy="193.6" r="5" fill="#3b6ea5"/>
+<circle cx="678" cy="290.9" r="5" fill="#b3261e"/>
+<path d="M790,390 L975,390" stroke="#151a22" stroke-width="2" fill="none"/>
+<path d="M964.9,394.3 L975,390 L964.9,385.7" stroke="#151a22" stroke-width="2" fill="none"/>
+<path d="M790,390 L790,150" stroke="#151a22" stroke-width="2" fill="none"/>
+<path d="M794.3,160.1 L790,150 L785.7,160.1" stroke="#151a22" stroke-width="2" fill="none"/>
+<text x="880" y="418" font-size="17" fill="#151a22" text-anchor="middle" font-weight="700">After</text>
+<path d="M812.0,390.0 L815.2,390.0 L818.4,390.0 L821.6,390.0 L824.8,390.0 L828.0,390.0 L831.2,390.0 L834.4,389.3 L837.6,388.0 L840.8,386.0 L844.0,383.3 L847.2,379.9 L850.4,375.9 L853.6,371.1 L856.8,365.6 L860.0,359.4 L863.2,352.5 L866.4,345.0 L869.6,336.7 L872.8,327.7 L876.0,318.1 L879.2,307.7 L882.4,296.6 L885.6,284.9 L888.8,272.4 L892.0,259.3 L895.2,245.5 L898.4,230.9 L901.6,215.7 L904.8,199.8 L908.0,183.1 L911.2,165.8 L914.4,147.8" stroke="#3b6ea5" stroke-width="3" fill="none"/>
+<path d="M818.0,390.0 L821.2,390.0 L824.4,390.0 L827.6,390.0 L830.8,390.0 L834.0,390.0 L837.2,390.0 L840.4,389.3 L843.6,388.0 L846.8,386.0 L850.0,383.3 L853.2,379.9 L856.4,375.9 L859.6,371.1 L862.8,365.6 L866.0,359.4 L869.2,352.5 L872.4,345.0 L875.6,336.7 L878.8,327.7 L882.0,318.1 L885.2,307.7 L888.4,296.6 L891.6,284.9 L894.8,272.4 L898.0,259.3 L901.2,245.5 L904.4,230.9 L907.6,215.7 L910.8,199.8 L914.0,183.1 L917.2,165.8 L920.4,147.8" stroke="#b3261e" stroke-width="3" fill="none"/>
+<path d="M898,390 V160" stroke="#5b6474" stroke-width="1.4" fill="none" stroke-dasharray="4 4"/>
+<circle cx="898" cy="232.8" r="5" fill="#3b6ea5"/>
+<circle cx="898" cy="259.3" r="5" fill="#b3261e"/>
+<text x="582" y="160" font-size="15" fill="#5b6474" text-anchor="start" font-weight="400">Current</text>
+<text x="802" y="160" font-size="15" fill="#5b6474" text-anchor="start" font-weight="400">Current</text>
+<text x="560" y="452" font-size="17" fill="#151a22" text-anchor="start" font-weight="400">Blue and red: two pixels with different</text>
+<text x="560" y="478" font-size="17" fill="#151a22" text-anchor="start" font-weight="400">threshold voltages.</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg viewBox="0 0 1000 520" xmlns="http://www.w3.org/2000/svg" font-family="'IBM Plex Sans KR', Inter, system-ui, sans-serif">
+<rect width="1000" height="520" fill="#fff"/>
+<text x="40" y="44" font-size="24" fill="#151a22" text-anchor="start" font-weight="700">Same gray levels, different gate-voltage steps</text>
+<text x="40" y="88" font-size="19" fill="#151a22" text-anchor="start" font-weight="700">(a) Conventional OLED: TFT</text>
+<text x="40" y="113" font-size="16" fill="#5b6474" text-anchor="start" font-weight="400">Low mobility, gradual slope</text>
+<path d="M110,420 L460,420" stroke="#151a22" stroke-width="2" fill="none"/>
+<path d="M449.9,424.3 L460,420 L449.9,415.7" stroke="#151a22" stroke-width="2" fill="none"/>
+<path d="M110,420 L110,140" stroke="#151a22" stroke-width="2" fill="none"/>
+<path d="M114.3,150.1 L110,140 L105.7,150.1" stroke="#151a22" stroke-width="2" fill="none"/>
+<text x="460" y="448" font-size="16" fill="#151a22" text-anchor="end" font-weight="400">Gate voltage</text>
+<text x="122" y="150" font-size="16" fill="#151a22" text-anchor="start" font-weight="400">OLED current</text>
+<path d="M110,374.0 H313.4 V420" stroke="#b9bfc9" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+<path d="M110,328.0 H347.4 V420" stroke="#b9bfc9" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+<path d="M110,282.0 H367.8 V420" stroke="#b9bfc9" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+<path d="M110,236.0 H382.4 V420" stroke="#b9bfc9" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+<path d="M110,190.0 H393.8 V420" stroke="#b9bfc9" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+<path d="M180.0,420.0 L209.1,417.1 L227.6,414.2 L241.3,411.4 L252.1,408.5 L261.0,405.6 L268.6,402.8 L275.3,399.9 L281.2,397.0 L286.5,394.1 L291.3,391.2 L295.7,388.4 L299.7,385.5 L303.5,382.6 L307.0,379.8 L310.3,376.9 L313.4,374.0 L316.3,371.1 L319.1,368.2 L321.7,365.4 L324.2,362.5 L326.6,359.6 L328.8,356.8 L331.0,353.9 L333.1,351.0 L335.1,348.1 L337.1,345.2 L338.9,342.4 L340.7,339.5 L342.5,336.6 L344.2,333.8 L345.8,330.9 L347.4,328.0 L348.9,325.1 L350.4,322.2 L351.9,319.4 L353.3,316.5 L354.6,313.6 L356.0,310.8 L357.3,307.9 L358.6,305.0 L359.8,302.1 L361.0,299.2 L362.2,296.4 L363.4,293.5 L364.5,290.6 L365.6,287.8 L366.7,284.9 L367.8,282.0 L368.8,279.1 L369.8,276.2 L370.8,273.4 L371.8,270.5 L372.8,267.6 L373.7,264.8 L374.7,261.9 L375.6,259.0 L376.5,256.1 L377.4,253.2 L378.2,250.4 L379.1,247.5 L379.9,244.6 L380.8,241.8 L381.6,238.9 L382.4,236.0 L383.2,233.1 L383.9,230.2 L384.7,227.4 L385.5,224.5 L386.2,221.6 L386.9,218.8 L387.7,215.9 L388.4,213.0 L389.1,210.1 L389.8,207.2 L390.5,204.4 L391.1,201.5 L391.8,198.6 L392.5,195.8 L393.1,192.9 L393.8,190.0" stroke="#3b6ea5" stroke-width="4" fill="none"/>
+<rect x="313.3773665879999" y="413" width="80.38807434901224" height="14" fill="#3b6ea5" stroke="none" stroke-width="1.4"/>
+<text x="353.57140376250607" y="472" font-size="17" fill="#3b6ea5" text-anchor="middle" font-weight="700">Wide voltage range</text>
+<text x="100" y="380" font-size="15" fill="#5b6474" text-anchor="end" font-weight="400">Gray 1</text>
+<text x="100" y="195" font-size="15" fill="#5b6474" text-anchor="end" font-weight="400">Gray 5</text>
+<text x="540" y="88" font-size="19" fill="#151a22" text-anchor="start" font-weight="700">(b) OLEDoS: silicon MOSFET</text>
+<text x="540" y="113" font-size="16" fill="#5b6474" text-anchor="start" font-weight="400">High mobility, steep slope</text>
+<path d="M610,420 L960,420" stroke="#151a22" stroke-width="2" fill="none"/>
+<path d="M949.9,424.3 L960,420 L949.9,415.7" stroke="#151a22" stroke-width="2" fill="none"/>
+<path d="M610,420 L610,140" stroke="#151a22" stroke-width="2" fill="none"/>
+<path d="M614.3,150.1 L610,140 L605.7,150.1" stroke="#151a22" stroke-width="2" fill="none"/>
+<text x="960" y="448" font-size="16" fill="#151a22" text-anchor="end" font-weight="400">Gate voltage</text>
+<text x="622" y="150" font-size="16" fill="#151a22" text-anchor="start" font-weight="400">OLED current</text>
+<path d="M610,374.0 H718.5 V420" stroke="#b9bfc9" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+<path d="M610,328.0 H728.3 V420" stroke="#b9bfc9" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+<path d="M610,282.0 H734.2 V420" stroke="#b9bfc9" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+<path d="M610,236.0 H738.4 V420" stroke="#b9bfc9" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+<path d="M610,190.0 H741.7 V420" stroke="#b9bfc9" stroke-width="1.2" fill="none" stroke-dasharray="4 4"/>
+<path d="M680.0,420.0 L688.4,417.1 L693.7,414.2 L697.7,411.4 L700.8,408.5 L703.4,405.6 L705.6,402.8 L707.5,399.9 L709.2,397.0 L710.7,394.1 L712.1,391.2 L713.4,388.4 L714.5,385.5 L715.6,382.6 L716.6,379.8 L717.6,376.9 L718.5,374.0 L719.3,371.1 L720.1,368.2 L720.9,365.4 L721.6,362.5 L722.3,359.6 L722.9,356.8 L723.6,353.9 L724.2,351.0 L724.7,348.1 L725.3,345.2 L725.8,342.4 L726.4,339.5 L726.9,336.6 L727.4,333.8 L727.8,330.9 L728.3,328.0 L728.7,325.1 L729.2,322.2 L729.6,319.4 L730.0,316.5 L730.4,313.6 L730.8,310.8 L731.1,307.9 L731.5,305.0 L731.9,302.1 L732.2,299.2 L732.6,296.4 L732.9,293.5 L733.2,290.6 L733.5,287.8 L733.9,284.9 L734.2,282.0 L734.5,279.1 L734.8,276.2 L735.0,273.4 L735.3,270.5 L735.6,267.6 L735.9,264.8 L736.2,261.9 L736.4,259.0 L736.7,256.1 L736.9,253.2 L737.2,250.4 L737.4,247.5 L737.7,244.6 L737.9,241.8 L738.1,238.9 L738.4,236.0 L738.6,233.1 L738.8,230.2 L739.1,227.4 L739.3,224.5 L739.5,221.6 L739.7,218.8 L739.9,215.9 L740.1,213.0 L740.3,210.1 L740.5,207.2 L740.7,204.4 L740.9,201.5 L741.1,198.6 L741.3,195.8 L741.5,192.9 L741.7,190.0" stroke="#b3261e" stroke-width="4" fill="none"/>
+<rect x="718.4742403619231" y="413" width="23.188867600676645" height="14" fill="#b3261e" stroke="none" stroke-width="1.4"/>
+<text x="730.0686741622615" y="472" font-size="17" fill="#b3261e" text-anchor="middle" font-weight="700">Narrow voltage range</text>
+<text x="600" y="380" font-size="15" fill="#5b6474" text-anchor="end" font-weight="400">Gray 1</text>
+<text x="600" y="195" font-size="15" fill="#5b6474" text-anchor="end" font-weight="400">Gray 5</text>
+<text x="40" y="504" font-size="17" fill="#151a22" text-anchor="start" font-weight="400">A steeper transistor needs a finer gate voltage for every gray level.</text>
+</svg>

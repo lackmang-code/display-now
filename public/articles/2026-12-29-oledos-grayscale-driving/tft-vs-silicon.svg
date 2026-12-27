@@ -1,0 +1,44 @@
+<svg viewBox="0 0 1000 470" xmlns="http://www.w3.org/2000/svg" font-family="'IBM Plex Sans KR', Inter, system-ui, sans-serif">
+<rect width="1000" height="470" fill="#fff"/>
+<text x="40" y="44" font-size="24" fill="#151a22" text-anchor="start" font-weight="700">Pixel transistor: thin film on glass and MOSFET in a silicon wafer</text>
+<text x="40" y="88" font-size="19" fill="#151a22" text-anchor="start" font-weight="700">(a) Thin-film transistor (TFT) on glass</text>
+<text x="40" y="113" font-size="16" fill="#5b6474" text-anchor="start" font-weight="400">Three terminals: gate, source, drain</text>
+<rect x="60" y="300" width="380" height="70" fill="#e6eef6" stroke="#9db4cc" stroke-width="1.4"/>
+<text x="250" y="342" font-size="17" fill="#151a22" text-anchor="middle" font-weight="400">Glass substrate</text>
+<rect x="60" y="284" width="380" height="16" fill="#f1f2f4" stroke="#c9ced6" stroke-width="1.4"/>
+<rect x="130" y="264" width="240" height="20" fill="#d9822b" stroke="none" stroke-width="1.4"/>
+<text x="250" y="279" font-size="15" fill="#fff" text-anchor="middle" font-weight="700">Semiconductor film</text>
+<rect x="190" y="250" width="120" height="14" fill="#f1f2f4" stroke="#c9ced6" stroke-width="1.4"/>
+<rect x="190" y="224" width="120" height="26" fill="#c7ccd4" stroke="none" stroke-width="1.4"/>
+<rect x="136" y="224" width="28" height="40" fill="#8b94a3" stroke="none" stroke-width="1.4"/>
+<path d="M150,224 V190" stroke="#151a22" stroke-width="2" fill="none"/>
+<text x="150" y="180" font-size="16" fill="#151a22" text-anchor="middle" font-weight="400">Source</text>
+<rect x="336" y="224" width="28" height="40" fill="#8b94a3" stroke="none" stroke-width="1.4"/>
+<path d="M350,224 V190" stroke="#151a22" stroke-width="2" fill="none"/>
+<text x="350" y="180" font-size="16" fill="#151a22" text-anchor="middle" font-weight="400">Drain</text>
+<path d="M250,224 V190" stroke="#151a22" stroke-width="2" fill="none"/>
+<text x="250" y="180" font-size="16" fill="#151a22" text-anchor="middle" font-weight="400">Gate</text>
+<text x="40" y="420" font-size="17" fill="#151a22" text-anchor="start" font-weight="400">No body terminal: the channel is a film</text>
+<text x="40" y="444" font-size="17" fill="#151a22" text-anchor="start" font-weight="400">on an insulator.</text>
+<text x="530" y="88" font-size="19" fill="#151a22" text-anchor="start" font-weight="700">(b) MOSFET in a silicon wafer</text>
+<text x="530" y="113" font-size="16" fill="#5b6474" text-anchor="start" font-weight="400">Four terminals: gate, source, drain, body</text>
+<rect x="550" y="264" width="410" height="106" fill="#eceef1" stroke="#b9bfc9" stroke-width="1.4"/>
+<rect x="580" y="264" width="320" height="76" fill="#f8e3cc" stroke="#d9822b" stroke-width="1.4"/>
+<text x="735" y="326" font-size="17" fill="#9a5512" text-anchor="middle" font-weight="700">Well (body)</text>
+<rect x="610" y="264" width="60" height="24" fill="#8b94a3" stroke="none" stroke-width="1.4"/>
+<path d="M640,264 V190" stroke="#151a22" stroke-width="2" fill="none"/>
+<text x="640" y="180" font-size="16" fill="#151a22" text-anchor="middle" font-weight="400">Source</text>
+<rect x="800" y="264" width="60" height="24" fill="#8b94a3" stroke="none" stroke-width="1.4"/>
+<path d="M830,264 V190" stroke="#151a22" stroke-width="2" fill="none"/>
+<text x="830" y="180" font-size="16" fill="#151a22" text-anchor="middle" font-weight="400">Drain</text>
+<rect x="670" y="250" width="130" height="14" fill="#f1f2f4" stroke="#c9ced6" stroke-width="1.4"/>
+<rect x="670" y="224" width="130" height="26" fill="#c7ccd4" stroke="none" stroke-width="1.4"/>
+<path d="M735,224 V190" stroke="#151a22" stroke-width="2" fill="none"/>
+<text x="735" y="180" font-size="16" fill="#151a22" text-anchor="middle" font-weight="400">Gate</text>
+<path d="M882,264 V190" stroke="#b3261e" stroke-width="2.6" fill="none"/>
+<rect x="870" y="264" width="24" height="16" fill="#b3261e" stroke="none" stroke-width="1.4"/>
+<text x="900" y="180" font-size="16" fill="#b3261e" text-anchor="middle" font-weight="700">Body</text>
+<text x="755" y="360" font-size="16" fill="#5b6474" text-anchor="middle" font-weight="400">Silicon wafer</text>
+<text x="530" y="420" font-size="17" fill="#b3261e" text-anchor="start" font-weight="700">Body effect: the source-body voltage</text>
+<text x="530" y="444" font-size="17" fill="#b3261e" text-anchor="start" font-weight="700">shifts the threshold voltage.</text>
+</svg>
